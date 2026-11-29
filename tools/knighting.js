@@ -19,6 +19,8 @@
  *     受付に戻ったあと（受付に戻る時刻と 2026-12-15 の遅いほうから）は、「日本の国籍の書類による確かめ」を受ける印（DOCUMENT）も見る。
  *     2026-11-26 に利用者が求め、Claude が決めた。書類の確かめそのものは運営者が非公開のリポジトリで行い、ここは画像を見ない。
  *     コメントには、運営者が結果の一行を記すまで、書類の確かめは済んでいないと書く（documentDue と addDocument）
+ *     同じ時からは、「会って話をする確かめ」を受ける印（MEETING）も見る。2026-11-30 に利用者が求め、Claude が決めた。会うのは運営者で、
+ *     ここは会う日時も場所も扱わない。コメントには、運営者が結果の一行を記すまで、会って話をする確かめは済んでいないと書く（addMeeting）
  *   - 訂正へのリンクが https の URL で、受けない先（CLOSED）を指さないこと（文字の上だけで見る。リンクは開かない）
  *   - 何を誤り、どう正したかが書かれていること
  *
@@ -94,6 +96,13 @@ const DOCUMENT = '受付に戻ったあとの「日本の国籍の書類によ�
 const DOCUMENT_LABEL = '日本の国籍の書類による確かめを受ける印がある';
 const DOCUMENT_DAYS = 7;
 const DOCUMENT_PENDING = '日本の国籍の書類による確かめは、まだ済んでいません。運営者が、願い出ごとに作る非公開のリポジトリにこの issue を開いたアカウントを招き、戸籍の証明書の画像を見て、結果の一行（確かめた／確かめられなかった）をこの issue に記すまで、叙任を決めません。画像はこの issue に貼りません。個人番号（マイナンバー）と、個人番号の見えるものは送りません。電子メールは使いません。非公開のリポジトリは、作った日から ' + DOCUMENT_DAYS + ' 日以内に削除します（叙任の規程「日本の国籍の書類による確かめ」）。';
+/* 会って話をする確かめ（受付に戻ったあと。効く時は書類の確かめと同じ documentDue）。2026-11-30 に利用者が求め、Claude が決めた。
+ * 叙任は、四つを確かめた会った場で口で行う（2026-11-30 に利用者が決めた）。会うのは運営者だけが非公開のリポジトリで日時と場所を決めて行い、この確認は日時も場所も扱わず、印のあるなしと、結果が記されるまで済んでいないことだけを書く。 */
+const MEETING = '受付に戻ったあとの「会って話をする確かめ」を受けます';
+const MEETING_LABEL = '会って話をする確かめを受ける印がある';
+const MEETING_DAYS = 7;
+const MEETING_MAX_DAYS = 30;
+const MEETING_PENDING = '会って話をする確かめは、まだ済んでいません。書類の確かめのあと、運営者が、願い出ごとに作る非公開のリポジトリにこの issue を開いたアカウントを招き、日本の国内の人目のある公共の場所で、日本時間の 10 時から 17 時のあいだに会う日時と場所を、そこでだけ決めます。会って四つを確かめられたときだけ、その場で騎士の呼び名を口で贈って叙任し、式典はせず、物も渡しません。結果の一行（確かめた／確かめられなかった）は、会った日から ' + MEETING_DAYS + ' 日以内にこの issue に記します。会う日時と場所はこの issue に書きません。電子メールと電話は使いません。非公開のリポジトリは、会った日から ' + MEETING_DAYS + ' 日以内、会わなかったときも作った日から ' + MEETING_MAX_DAYS + ' 日以内に削除します（叙任の規程「会って話をする確かめ」）。';
 const PAUSE_FROM = '2026-11-12T00:00:00+09:00';
 /* 参加のハードル（2026-12-15 から）。2026-11-19 に利用者がハードルを最大限に上げると決め、Claude が条件を選んだ。 */
 const HURDLE_FROM = '2026-12-15';
@@ -524,6 +533,18 @@ function addDocument(result, form, opened, reopen = REOPEN) {
   return result;
 }
 
+/* 純：会って話をする確かめの行を、確かめた結果に足す（documentDue のときだけ。効く時は書類の確かめと同じ）。足すのは印のあるなしの行と、
+ * 運営者が結果を記すまで済んでいないという印（result.meeting）だけで、会う日時も場所も扱わない。 */
+function addMeeting(result, form, opened, reopen = REOPEN) {
+  if (!documentDue(opened, reopen)) return result;
+  const oath = (form && form['誓い']) || '';
+  const has = oath.split('\n').some((l) => /^- \[[xX]\] /.test(l) && l.includes(MEETING));
+  result.rows.push([MEETING_LABEL, has, has ? '' : '受付に戻ったあと、この印のない願い出は受けません']);
+  result.meeting = true;
+  result.ok = result.rows.every((r) => r[1]);
+  return result;
+}
+
 /* 純：前の願い出からの日数の行を、確かめた結果に足す（HURDLE_FROM から）。前の願い出の一覧は GitHub の API から読むので、check とは分けてある。 */
 const INTERVAL_LABEL = '同じアカウントの前の願い出から ' + INTERVAL_DAYS + ' 日たっている';
 function addInterval(result, previous, opened, number, reopen = REOPEN) {
@@ -588,7 +609,7 @@ function comment(result) {
 ${rows}
 
 ${verdict}
-${result.earliest ? '叙任を決められるのは、早くて ' + result.earliest + '（日本時間）です。' + (result.quota ? '前の叙任の日を数えずに ' + QUOTA_YEARS + ' 年が過ぎるまで、次の叙任をしません（叙任の規程「参加のハードルの続き」）。\n' : '願い出の issue を開いた日を数えずに ' + WAIT_DAYS + ' 日が過ぎるまで、叙任を決めません（叙任の規程「参加のハードル」）。\n') : ''}${result.document ? DOCUMENT_PENDING + '\n' : ''}この確認は何も決めません。叙任を決めるのは運営者です。この確認は、訂正へのリンクを開きません。運営者は、リンク先が願い出た人自身の誤りの訂正であると読めるかを確かめます（叙任の規程「運営者が確かめること」）。
+${result.earliest ? '叙任を決められるのは、早くて ' + result.earliest + '（日本時間）です。' + (result.quota ? '前の叙任の日を数えずに ' + QUOTA_YEARS + ' 年が過ぎるまで、次の叙任をしません（叙任の規程「参加のハードルの続き」）。\n' : '願い出の issue を開いた日を数えずに ' + WAIT_DAYS + ' 日が過ぎるまで、叙任を決めません（叙任の規程「参加のハードル」）。\n') : ''}${result.document ? DOCUMENT_PENDING + '\n' : ''}${result.meeting ? MEETING_PENDING + '\n' : ''}この確認は何も決めません。叙任を決めるのは運営者です。この確認は、訂正へのリンクを開きません。運営者は、リンク先が願い出た人自身の誤りの訂正であると読めるかを確かめます（叙任の規程「運営者が確かめること」）。
 これは創作であり、遊びです。称号に法的な効力はありません。
 `;
 }
@@ -670,6 +691,7 @@ async function main() {
   const form = parse(issue.body);
   const result = check(form, opened);
   addDocument(result, form, opened, reopen);
+  addMeeting(result, form, opened, reopen);
   if (jstDay(opened) >= HURDLE_FROM) addInterval(result, await previousApplications(issue.user && issue.user.login), opened, n, reopen);
   if (jstDay(opened) >= STRICT_FROM) {
     const login = issue.user && issue.user.login;
@@ -684,7 +706,7 @@ async function main() {
   console.log(result.ok ? '整っている' : '整っていない');
 }
 
-module.exports = { DOCUMENT, DOCUMENT_LABEL, DOCUMENT_DAYS, DOCUMENT_PENDING, documentDue, addDocument, STRICT_FROM, OWN, PUBLISHED_FIELD, PUBLISHED_DAYS, ACCOUNT_YEARS, QUOTA_YEARS, REFUSED_LABEL, VENUES, venueOf, realDay, publishedProblem, yearsAfter, accountProblem, refusedProblem, lastKnighted, quotaEarliest,
+module.exports = { DOCUMENT, DOCUMENT_LABEL, DOCUMENT_DAYS, DOCUMENT_PENDING, documentDue, addDocument, MEETING, MEETING_LABEL, MEETING_DAYS, MEETING_MAX_DAYS, MEETING_PENDING, addMeeting, STRICT_FROM, OWN, PUBLISHED_FIELD, PUBLISHED_DAYS, ACCOUNT_YEARS, QUOTA_YEARS, REFUSED_LABEL, VENUES, venueOf, realDay, publishedProblem, yearsAfter, accountProblem, refusedProblem, lastKnighted, quotaEarliest,
   ACCOUNT_LABEL, addAccount, REFUSED_ROW, addRefused, addQuota, refusedApplications, accountCreated, githubApi, FINDING, FINDING_POINTS, READ_UNSETTLED, findingProblem, JAPANESE_FROM, JAPANESE, ABROAD_FROM, ABROAD, HURDLE_FROM, AGE, PLACES_FIELD, PLACE_WORDS, PLACES_MIN, INTERVAL_DAYS, WAIT_DAYS, placesNamed, intervalProblem, INTERVAL_LABEL, addInterval, earliestDecision, previousApplications, LABEL, formMarkers, formLike, target, PAUSE_FROM, REOPEN, reopenProblem, PAUSE_TEXT, PAUSE_TEXT_EN, paused, pauseComment, FORM, PAUSE_TITLE, PAUSE_BODY, PAUSE_BODY_EN, pauseBody, github, main, MARK, PRESENCE_FROM, PRESENCE, NATIONALITY_FROM, NATIONALITY, PREMISE_FROM, PREMISE, FOREIGN_FROM, FOREIGN, DATED, CLOSED, linkProblem, requiredOaths, parse, check, comment, jstDay };
 
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
