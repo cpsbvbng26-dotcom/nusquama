@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated: 2026-11-26.
+Last updated: 2026-11-30.
 
 This is an English translation. The [Japanese version](./privacy.md) governs; if the two differ, the Japanese version applies.
 
@@ -78,6 +78,23 @@ Section D.4 of the same terms grants a license to use users' content for trainin
 GitHub's documentation says that a deleted repository can in some cases be restored within 90 days of deletion. It also says that deleting a private repository deletes all of its forks.
 The operator does not restore a deleted repository.
 
+## What meeting in person involves
+
+After applications reopen, before knighting is decided, the operator meets the applicant in Japan and checks by talking in person ([Rules on Knighting](./knighting.en.md), "Meeting and talking in person").
+It takes effect on the later of the day applications reopen and 2026-12-15.
+While applications are paused, this check is not carried out, and no date or place of meeting is arranged.
+What is handled is only the date and place of the meeting, agreed in a private repository that the operator creates for each application.
+Only the account that opened the application issue is invited to that repository. Neither email, nor telephone, nor any other service is used.
+The date and place of the meeting are used only for meeting.
+The operator deletes that repository within 7 days after the day of the meeting. If there is no meeting, it is deleted within 30 days of its creation. The operator does not restore it.
+Nothing the operator sees or hears at the meeting is recorded anywhere. The place, the time, appearance and companions are not recorded either.
+This check also asks for no real name, address, contact details, school or workplace, and no identity document with a photograph of the face.
+The operator records no photograph, video or sound. The original of the certificate is only looked at, and not copied.
+Only one line, "確かめた" (checked) or "確かめられなかった" (could not be checked) with its date, is recorded in the public application issue.
+When the applicant is knighted at the meeting, all that is newly recorded is the knighting comment and the row of the roll of knights, as before. The date of knighting on the roll is the day of the meeting.
+The date and place of the meeting are placed in a private GitHub (United States) repository that the applicant writes in. As with the image of the document check of Japanese nationality, the operator treats this as provision to a third party in a foreign country (Act on the Protection of Personal Information, Article 28), and receives consent by a tick in the form.
+Claude does not open or read this repository.
+
 ## What a report of a mistake involves
 
 Reports of mistakes in the King's texts are received as public issues on GitHub (United States), through the form [誤りの知らせ (Report a mistake)](https://github.com/cpsbvbng26-dotcom/nusquama/issues/new?template=error.yml).
@@ -97,6 +114,7 @@ This limit does not apply to requests about removal, correction, withdrawal, rig
 
 To decide on knighting, to keep the roll, to answer requests, to check reported mistakes and record them in the King's errata, and, from 2026-12-01, to check that a person who reports a mistake is in Japan. Nothing else.
 The image seen in "Checking Japanese nationality by document" after applications reopen is used, as part of deciding on knighting, only to check that the applicant holds Japanese nationality.
+The date and place agreed for "Meeting and talking in person" after applications reopen are used, as part of deciding on knighting, only for checking in person.
 Article 21(1) of Japan's Act on the Protection of Personal Information reads: 「個人情報取扱事業者は、個人情報を取得した場合は、あらかじめその利用目的を公表している場合を除き、速やかに、その利用目的を、本人に通知し、又は公表しなければならない。」 This page publishes that purpose in advance.
 
 ## Providing data to others, and businesses in other countries
@@ -128,6 +146,7 @@ The automatic check does not copy the body of an issue into the record of its ru
 On a request to delete, the operator deletes the issue, or empties its body and removes the earlier versions from its edit history too.
 The history of the repository, and copies already made by others, may still hold an entry.
 The image of the document check after applications reopen is deleted, with the whole private repository, within 7 days of the day the repository was created. That GitHub can in some cases restore it within 90 days after deletion is set out in "What the document check of Japanese nationality involves". The operator does not restore it.
+The date and place of the meeting in person after applications reopen are deleted, with the whole private repository, within 7 days after the day of the meeting, and in any case within 30 days of the day the repository was created. The operator does not restore it.
 When an issue is opened or written to, GitHub sends a notification to the accounts set to receive that activity.
 Depending on the settings of the person who receives it, a notification also arrives by email. An email notification holds a copy of the content of the issue.
 The accounts that receive it may include the operator's.
@@ -141,6 +160,7 @@ The only personal data handled is what is in the public issues and on the roll o
 GitHub's notifications may carry a copy of the content of an issue to the holders of the accounts that receive them (see "How long data is kept" above). The operator may be one of them.
 Apart from this, the operator gathers the data nowhere else and makes no other copy.
 After applications reopen, the operator also looks at an image of a family register certificate for the document check. The image is placed in a private repository that admits only the operator and the invited account, and is deleted within 7 days of the day the repository was created. The operator does not download or copy the image, and gives it to no language model ("What the document check of Japanese nationality involves").
+After applications reopen, the date and place of the meeting in person are agreed, likewise, in a private repository that admits only the operator and the invited account. Nothing seen or heard at the meeting is recorded, and no photograph, video or sound is recorded ("What meeting in person involves").
 Only the operator's GitHub account, which owns the repository, can change the roll and the site.
 That account uses two-factor authentication.
 Every change to the roll and the site is kept in the public history of the repository and goes in only after passing the checks.
