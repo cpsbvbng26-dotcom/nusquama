@@ -46,8 +46,9 @@ On the day of a commemorative issue, the King reads again the mistakes so far, c
 
 ## The form of knighting
 
-Knighting is done entirely online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the [roll of knights](KNIGHTS.en.md).
-There is no knighting ceremony and no conferral in person. No letter, badge, certificate or other object is sent.
+Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the [roll of knights](KNIGHTS.en.md).
+After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ([Rules on Knighting](policies/knighting.en.md), "Meeting and talking in person"). While applications are paused, no one is knighted.
+There is no knighting ceremony. No letter, badge, certificate or other object is handed over or sent.
 What Nusquama gives to people is only the name of knight ([Rules on Knighting](policies/knighting.en.md), "What knighting is").
 From 2026-12-15, only people who hold Japanese nationality may apply for knighting (Rules on Knighting, "Holding Japanese nationality").
 After applications reopen, the operator checks Japanese nationality by an image of a family register certificate, in addition to the tick in the form. The image is received in a private repository and deleted within 7 days (Rules on Knighting, "Checking Japanese nationality by document").
@@ -229,7 +230,8 @@ Some things will not grow, even in ten years.
 - Applications from people who hold Italian nationality will not be accepted.
 - Applications from people who hold the nationality of a country that restricts accepting foreign titles will not be accepted.
 - From 2026-12-15, applications from people who do not hold Japanese nationality will not be accepted.
-- Knighting will not be done outside the online form.
+- Applications, records and the roll of knights will not be done outside the online form.
+- Knighting will not be done outside the meeting of "Meeting and talking in person".
 
 Some things will go on.
 

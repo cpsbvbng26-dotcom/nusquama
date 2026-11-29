@@ -1,6 +1,6 @@
 # Rules on Knighting
 
-Last updated: 2026-11-26.
+Last updated: 2026-11-30.
 
 This is an English translation. The [Japanese version](./knighting.md) governs; if the two differ, the Japanese version applies.
 
@@ -11,8 +11,11 @@ It brings no legal effect, status, privilege or honour.
 Knighting does not confer a decoration, honour or rank of knighthood of any country.
 Knighting is free. It is never given in exchange for money, goods or services (Basic Law, Article 6).
 Knighting issues no document or object, such as a letter of appointment, a certificate or an insignia. It only puts an account name on the roll.
-Knighting is done entirely online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the roll of knights in the repository and on the site.
-There is no knighting ceremony and no conferral in person. No letter or object is sent either.
+Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the roll of knights in the repository and on the site.
+After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ("Meeting and talking in person"). No one is knighted outside the meeting.
+There is no knighting ceremony. No letter, insignia, certificate or other object is handed over or sent. At the meeting too, nothing is handed over and nothing is received.
+While applications are paused, no one is knighted. Knighting at the meeting takes effect on the later of the day applications reopen and 2026-12-15. Until then, nothing about how knighting is done changes.
+The owner decided on 2026-11-30 that knighting is done at the meeting. Claude decided the details on the same day.
 What Nusquama gives to people is only the name of knight. No other title, rank, decoration, insignia, certificate or nationality is given, under whatever name or form.
 
 ## Relation to Article 6 of the Basic Law
@@ -24,6 +27,7 @@ The added conditions are age, the country of residence, the country where the ap
 From 2026-11-24, the condition in "Never having been outside Japan" is also one of the added conditions.
 From 2026-12-15, the condition in "Holding Japanese nationality" is also one of the added conditions.
 After applications reopen, the condition in "Checking Japanese nationality by document" is also one of the added conditions.
+After applications reopen, the condition in "Meeting and talking in person" is also one of the added conditions.
 From 2026-11-29, the rule in "Countries and regions where knighting would not conform to the law" is also one of the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation" are also among the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation (continued)" are also among the added conditions.
@@ -293,6 +297,98 @@ It cannot exclude a forged document or another person's certificate.
 So the handling of an untrue tick does not change. If a tick turns out to be untrue, or the applicant turns out to have shown a forged document or another person's document, it is handled under "What is not allowed" in the Terms of Use: the operator removes the name from the roll as soon as the operator learns of it, and may also refuse further applications from the same GitHub account.
 The content of the change and the date it takes effect were shown on 2026-11-26 under "Changes and ending" in the Terms of Use.
 
+## Meeting and talking in person
+
+After applications reopen, the operator meets the applicant in Japan and checks by talking in person. When the check succeeds, the knighting is done there.
+This check, and knighting at the meeting, take effect on the later of the day applications reopen and 2026-12-15.
+While applications are paused, this check is not carried out and no one is knighted. No date or place of meeting is arranged either.
+This section does not decide that applications reopen. Reopening still requires the row of checks in "Pause in receiving applications".
+This check is in addition to the conditions of the other sections. It removes none of them.
+The owner asked for this check on 2026-11-30. The owner also decided on the same day that knighting is done at the meeting. Claude decided the details on the same day. The reason is not to accept the account holder and the certificate on images and the applicant's own declaration alone.
+
+### The order
+
+This check is carried out after the result of "Checking Japanese nationality by document" has been recorded as "確かめた" (checked).
+The meeting is not held before the earliest day on which knighting may be decided ("Barriers to participation", item 4; "Barriers to participation (continued)", item 5).
+At the meeting, the operator checks the four things in "What is checked" below.
+Only when all four are checked, and every other condition and the document check are met and recorded, does the operator decide on the knighting and knight the applicant there.
+If any of the four could not be checked, no one is knighted.
+
+### Who meets
+
+The operator in person meets the applicant in person.
+The applicant is 18 or older, as "Barriers to participation" requires.
+Each may bring up to one adult companion.
+No one else meets in their place.
+
+### Where and when
+
+The meeting is in Japan, in a public place where other people are around. Examples are inside a station, inside a public facility, and a café open to anyone.
+There is no meeting in a home, lodging, a car, a private room or a karaoke room.
+The meeting is only between 10:00 and 17:00 Japan time.
+
+### How the date and place are agreed
+
+After recording the result of "Checking Japanese nationality by document", the operator creates one private GitHub repository for each application.
+Only the GitHub account that opened the application issue is invited to it. The invitation is noted in the application issue.
+The date and place of the meeting are agreed only in that repository. They are not written in the public application issue.
+Neither email, nor telephone, nor any other service is used.
+No contact details are asked for or exchanged, and no new contact is published.
+The operator deletes this repository within 7 days after the day of the meeting. If there is no meeting, it is deleted within 30 days of its creation.
+If no date and place are agreed within 30 days of its creation, the result is "確かめられなかった" (could not be checked). The same applies when no place both can reach is found.
+The operator does not restore a deleted repository.
+Claude does not create, open or read this repository. Only the operator carries out this check and the knighting at the meeting.
+
+### What is checked
+
+At the meeting, the following four things are checked. The result is "確かめた" (checked) only when all four are checked.
+
+1. On their own device, the applicant shows a screen signed in to the GitHub account that opened the application issue. The operator does not touch the device.
+2. The applicant shows the original of the certificate seen in "Checking Japanese nationality by document", with the same parts covered by paper as in the image. The operator looks at the title of the certificate, the date of issue, the statement certified by the mayor, and that there is no mark of removal. The operator takes no photograph, does not touch it and makes no copy.
+3. The applicant explains, in their own words, the error and the correction named in the application.
+4. The applicant confirms aloud that the ticks on the oaths in the form are their own.
+
+### Knighting at the meeting
+
+Knighting at the meeting is done only by the operator giving the name of knight by word of mouth.
+There is no knighting ceremony. There is no ritual of taking an oath either.
+No letter, insignia, certificate or other object is handed over or sent.
+What is given is only the name of knight ("What knighting is").
+At the meeting too, nothing is handed over and nothing is received (Basic Law, Article 6).
+
+### What is not done
+
+No real name, address, contact details, school or workplace is asked for.
+No identity document with a photograph of the face is asked for.
+The operator records no photograph, video or sound.
+No money or goods change hands. Neither pays for the other's food or drink.
+Each pays their own way, travel included. Nusquama pays nothing and receives nothing (Basic Law, Article 6; the [Terms of Use](./terms.en.md), "Fees").
+No one is knighted outside the meeting.
+
+### Safety
+
+Either may end the talk at any time without giving a reason.
+If the talk ends before the four things are checked, the result is "確かめられなかった" (could not be checked).
+If the operator judges that continuing is not safe, the result is also "確かめられなかった" (could not be checked).
+When the result is "could not be checked", no one is knighted.
+
+### What is recorded of the meeting
+
+Within 7 days after the day of the meeting, the operator records one line in the public application issue.
+The line is either "会って話をする確かめ：確かめた（日付）" (meeting in person: checked (date)) or "会って話をする確かめ：確かめられなかった（日付）" (meeting in person: could not be checked (date)).
+When the applicant was knighted, within the same 7 days the operator writes, after that line, the knighting comment with a link to the row of the roll, and adds the row to the roll of knights ("The roll").
+The date of knighting on the roll is the day of the meeting. The row of the roll is the record of the knighting.
+The place, the time, appearance, companions and anything seen or heard are recorded nowhere.
+What appears on the roll of knights does not change.
+An application that could not be checked is declined ("What is declined").
+
+### What the meeting shows
+
+This check shows only that a person able to use the account showed an original that matches the image, and explained the correction.
+It does not exclude a forged original.
+The handling of an untrue tick, and of showing a forged document or another person's document, does not change (Terms of Use, "What is not allowed").
+The content of the change and the date it takes effect were shown on 2026-11-30 under "Changes and ending" in the Terms of Use.
+
 ## Countries that restrict foreign titles
 
 From 2026-11-22, a person who holds the nationality of any of the 18 countries in the table below may not apply, even if they live in Japan, and even if they also hold another nationality. Claude decided this on 2026-11-12.
@@ -385,6 +481,8 @@ From 2026-12-15, also tick the box that you hold Japanese nationality ("Holding 
 
 After applications reopen, also tick the box that you accept "Checking Japanese nationality by document", and place an image of your family register certificate in the private repository the operator invites you to ("Checking Japanese nationality by document").
 
+After applications reopen, also tick the box that the applicant accepts "Meeting and talking in person". The date and place are agreed only in the private repository the operator invites the applicant to ("Meeting and talking in person").
+
 ## What the operator checks
 
 - That the link is public and reads as a correction.
@@ -395,6 +493,7 @@ After applications reopen, also tick the box that you accept "Checking Japanese 
 - That the linked correction does not state clearly that the applicant lives outside Japan, is outside Japan at the time of applying, holds Italian nationality or the nationality of a country under "Countries that restrict foreign titles", or is under 16. If it does, the operator asks the applicant, and does not knight them unless it is confirmed that they meet the conditions.
 - From 2026-12-15, that the linked correction does not state clearly that the applicant does not hold Japanese nationality. If it does, the operator asks the applicant, and does not knight them unless it is confirmed that they hold Japanese nationality ("Holding Japanese nationality").
 - After applications reopen, that the result of "Checking Japanese nationality by document" is "確かめた" (checked). The operator does not decide on knighting until that line is recorded in the application issue.
+- After applications reopen, that the four things of "Meeting and talking in person" were checked at the meeting. The operator decides on knighting, and knights the applicant, only at the meeting where they were checked.
 
 The operator does not judge whether the correction itself is right. The operator judges only that a correction was made.
 
@@ -406,11 +505,13 @@ From 2026-12-15, the automatic check also checks the tick that the applicant is 
 From 2026-12-15, the automatic check also checks the tick that the original text with the error is a text the applicant wrote, the day the correction was published, whether the link to the correction has the form of a place that keeps the earlier version, the day the account was created, and declined applications from the same account ("Barriers to participation (continued)").
 From 2026-12-15, the automatic check also checks the tick that the applicant holds Japanese nationality ("Holding Japanese nationality").
 After applications reopen, the automatic check also checks the tick that the applicant accepts "Checking Japanese nationality by document", and writes that the document check is not done until the operator records its result. The automatic check does not see the image.
+After applications reopen, the automatic check also checks the tick that the applicant accepts "Meeting and talking in person", and writes that the meeting is not done until the operator records its result. The automatic check does not handle the date or place of the meeting.
 The automatic check decides nothing. The operator decides on knighting.
 
 ## What is not checked
 
 The operator does not check country of residence, age or real name, and asks for no identity document with a photograph of the face.
+After applications reopen, "Meeting and talking in person" also asks for no real name, address or contact details, and no identity document with a photograph of the face.
 Nationality is checked only after applications reopen, and only in the form of "Checking Japanese nationality by document".
 Nusquama gives no nationality. Knights are not its people.
 Age, country of residence, the country where the applicant is when applying, and not holding Italian nationality or the nationality of a country under "Countries that restrict foreign titles" are taken from the applicant's own declaration, by the ticks in the form.
@@ -439,6 +540,7 @@ No knighthood is given for:
 - From 2026-12-15, an application that does not meet the conditions in "Barriers to participation (continued)".
 - From 2026-12-15, an application without the tick for "Holding Japanese nationality".
 - After applications reopen, an application whose "Checking Japanese nationality by document" was not confirmed.
+- After applications reopen, an application whose "Meeting and talking in person" was not confirmed.
 
 When declining, the operator writes only one fixed sentence in the issue ("This does not meet the conditions for knighting."), and comments on no one. The issue is deleted if the applicant asks.
 From 2026-12-15, the issue of a declined application gets the label 断った (declined). No application for knighting is ever received again from that account ("Barriers to participation (continued)").
@@ -448,6 +550,7 @@ An application closed during the pause, and an application declined only because
 
 Those knighted are entered on the [roll of knights](../KNIGHTS.en.md) in the order of their knighting.
 On knighting, the operator posts a comment on the application issue with a link to the row of the roll, and closes the issue as completed.
+After applications reopen, after knighting at the meeting, the operator posts this comment and adds the row to the roll within 7 days after the day of the meeting. The date of knighting on the roll is the day of the meeting ("Meeting and talking in person").
 There is only one rank, "knight", with nothing above or below it (Basic Law, Article 7).
 The roll gives each knight by account name only. A knight is called "Knight" followed by the account name, with no other title or adornment added.
 
