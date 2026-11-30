@@ -1784,7 +1784,7 @@ console.log('\n62. 法令の点検の続き：取り寄せた周辺の文と、�
     const sec = i < 0 ? '' : a.slice(i, j);
     const heads = [...a.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
     /* 2026-11-12 の二度目の見落としの節（67）はこの節のすぐ後に、三度目の見落としの節（68）、五度目の見落としの節（69）、六度目の見落としの節（70）、七度目の見落としの節（71）、八度目の見落としの節（73）、十一度目の見落としの節（74）、公開の頁の書き方の節（76）、十三度目の見落としの節（77）、十四度目の見落としの節（78）、十五度目の見落としの節（79）、十六度目の見落としの節（80）、運営理念・声明の節（81）、形を保って詰める節（82）、名称と商標の節（89）、参加のハードルの節（90）、日本の外に出たことがないことの節（94）、参加の条件を七つ厳しくする節（96）、イタリアの法令で授けることがどこまで罪になるかの節（99）、日本の国籍の書類による確かめの節（100）はその後に置く。並びは一通りに固める。 */
-    if (heads.slice(-30).join('|') !== '2026-11-12 の続き：取り寄せた周辺の文|2026-11-12 の続き：二度目の見落とし|2026-11-12 の続き：三度目の見落とし|2026-11-12 の続き：五度目の見落とし|2026-11-12 の続き：六度目の見落とし|2026-11-12 の続き：七度目の見落とし|2026-11-12 の続き：八度目の見落とし|2026-11-12 の続き：十一度目の見落とし|2026-11-13：公開の頁の書き方|2026-11-13：十三度目の見落とし|2026-11-13：十四度目の見落とし|2026-11-13：十五度目の見落とし|2026-11-13：十六度目の見落とし|2026-11-13：運営理念・声明|2026-11-14：形を保って詰める|2026-11-14：突き合わせの受付|2026-11-15：十八度目の点検|2026-11-15：点検の答え|2026-11-15：自動化を固める|2026-11-18：名称と商標|2026-11-19：参加のハードル|2026-11-23：日本の外に出たことがないこと|2026-11-24：参加の条件を七つ厳しくする|2026-11-26：イタリアの法令で、授けることがどこまで罪になるか|2026-11-26：日本の国籍の書類による確かめ|2026-11-30：会って話をする確かめと、会った場での叙任|2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること|調べた法令|取り寄せられなかった文|弁護士の確認') bad.push('記録の節の並び');
+    if (heads.slice(-31).join('|') !== '2026-11-12 の続き：取り寄せた周辺の文|2026-11-12 の続き：二度目の見落とし|2026-11-12 の続き：三度目の見落とし|2026-11-12 の続き：五度目の見落とし|2026-11-12 の続き：六度目の見落とし|2026-11-12 の続き：七度目の見落とし|2026-11-12 の続き：八度目の見落とし|2026-11-12 の続き：十一度目の見落とし|2026-11-13：公開の頁の書き方|2026-11-13：十三度目の見落とし|2026-11-13：十四度目の見落とし|2026-11-13：十五度目の見落とし|2026-11-13：十六度目の見落とし|2026-11-13：運営理念・声明|2026-11-14：形を保って詰める|2026-11-14：突き合わせの受付|2026-11-15：十八度目の点検|2026-11-15：点検の答え|2026-11-15：自動化を固める|2026-11-18：名称と商標|2026-11-19：参加のハードル|2026-11-23：日本の外に出たことがないこと|2026-11-24：参加の条件を七つ厳しくする|2026-11-26：イタリアの法令で、授けることがどこまで罪になるか|2026-11-26：日本の国籍の書類による確かめ|2026-11-30：会って話をする確かめと、会った場での叙任|2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること|2026-11-30：法の詰めと、SNS の断り|調べた法令|取り寄せられなかった文|弁護士の確認') bad.push('記録の節の並び');
     const t0 = sec.indexOf('\n### 確かめ直した表\n'), t1 = sec.indexOf('\n### ', t0 + 5);
     const table = t0 < 0 ? '' : sec.slice(t0, t1);
     const rows = table.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| 箇所 |') && !l.startsWith('| --- |')).map((l) => l.replace(/^\| | \|$/g, '').split(' | '));
@@ -7501,8 +7501,8 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
       if (!new RegExp('^(?:最終更新：' + DAY + '。|Last updated: ' + DAY + '\\.)$', 'm').test(String(x[f]))) bad.push(f + 'の最終更新の日');
     }
     /* 五、点検の記録の節：判定の数、効力の日、採らなかった案、弁護士の文、調べた法令の行。 */
-    const a = String(x[AUD]), i = a.indexOf(HEAD), j = a.indexOf('\n## 調べた法令\n');
-    if (i < 0 || j < i) return bad.concat(['点検の記録の節がないか、調べた法令の後にある']);
+    const a = String(x[AUD]), i = a.indexOf(HEAD), j = i < 0 ? -1 : a.indexOf('\n## ', i + HEAD.length - 1), k = a.indexOf('\n## 調べた法令\n');
+    if (i < 0 || j < i || k < j) return bad.concat(['点検の記録の節がないか、調べた法令の後にある']);
     const s = a.slice(i, j);
     const rows = s.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| 箇所 ') && !l.startsWith('| --- '));
     const count = (v) => rows.filter((r) => r.split(' | ')[4] === v).length;
@@ -7510,7 +7510,7 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
     if (!m || +m[1] !== count('漏れ') || +m[2] !== count('問題なし') || +m[3] !== rows.length || count('表現') + count('誤り') + count('根拠不足') !== 0) bad.push('記録の判定の数');
     need('記録', s, ['この節は、受付に戻すことを決めるものではありません。', 'issue で叙任の願い出を受けない定めは、2026-11-30（日本時間）から効きます。', '受付を止めているので、この定めが効いても、願い出ることのできる人は変わりません。',
       'リアルで合法的な接点の条件は、受付に戻ったあとに効きます。', '- リポジトリの issue の機能そのものを切る案。', '2026-11-30 に Claude が決めました。', 'この節も、弁護士の確認は受けていません。']);
-    need('記録の調べた法令', a.slice(j), ['2026-11-30 の「リアルで合法的な接点と、issue での願い出を閉じること」では、民法第548条の4、個人情報保護法第21条を読み直しました。']);
+    need('記録の調べた法令', a.slice(k), ['2026-11-30 の「リアルで合法的な接点と、issue での願い出を閉じること」では、民法第548条の4、個人情報保護法第21条を読み直しました。']);
     return bad;
   }
   const now = verdict(real);
@@ -7563,7 +7563,7 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
     ['適法性の説明に前の事実を戻す', mut('policies/legality.md', '求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。', '願い出・求め・知らせを、GitHub の issue で受ける。')],
     ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 4 件、問題なし 2 件で、合わせて 6 件です。', '判定は、漏れ 3 件、問題なし 3 件で、合わせて 6 件です。')],
     ['記録の効力の日を変える', mut(AUD, 'issue で叙任の願い出を受けない定めは、2026-11-30（日本時間）から効きます。', 'issue で叙任の願い出を受けない定めは、受付に戻ったあとに効きます。')],
-    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 調べた法令', '\n## 調べた法令')],
+    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 2026-11-30：法の詰めと、SNS の断り', '\n## 2026-11-30：法の詰めと、SNS の断り')],
     ['記録の調べた法令の行を外す', mut(AUD, '2026-11-30 の「リアルで合法的な接点と、issue での願い出を閉じること」では、民法第548条の4、個人情報保護法第21条を読み直しました。\n', '')],
   ];
   const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
@@ -7590,6 +7590,108 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
       && calls.some(([m, u]) => m === 'PUT' && /\/issues\/9\/lock$/.test(u)) && !calls.some(([, u]) => /\/users\/|labels=/.test(u));
     return good ? null : JSON.stringify(calls.map(([m, u]) => m + ' ' + u.replace('https://api.github.com/repos/example/nusquama', '')));
   }]);
+}
+
+console.log('\n103. 法の詰めと、SNS の断り（2026-11-30）：免責事項の「SNS について」と、どの頁の下の欄に同じ断り（SNS だけは緩く運用し、投稿は規程と検査の外、食い違えばサイトが正、規程や約束の一部でない、法令は SNS でも守る）。SNS の名もリンクも書かない。景品表示法第5条第3号と個人情報保護法第26条の点、年表、記録');
+{
+  /* 2026-11-30（日本時間）に利用者が「サイトを法的に最大限ガチガチにして」「SNS はルーズであることも明記して SNS だけはね」と求め、Claude が書いた
+   * （点検の記録「2026-11-30：法の詰めと、SNS の断り」）。断りの文は、どの頁の下の欄と免責事項で一字一句同じにする。 */
+  const AUD = 'docs/legal-audit-2026-11-12.md', HEAD = '\n## 2026-11-30：法の詰めと、SNS の断り\n', DAY = '2026-11-30', SITE = 'site/*.html';
+  const SNS_JA = ['SNS だけは、緩く運用しています。', '運営者の SNS の投稿は、このサイトの規程と検査の対象の外にあり、このサイトほど厳密には確かめていません。', 'SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。', 'SNS の投稿は、このサイトの規程や約束の一部ではありません。', '緩いのは確かめの厳密さのことで、法令は SNS でも守ります。'];
+  const SNS_EN = ['Only social media is run loosely.', "The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.", 'Where a social media post and this site differ, this site prevails.', "Social media posts form no part of this site's terms or commitments.", 'The looseness concerns only how strictly posts are checked; the law is observed on social media too.'];
+  /* SNS の名とその所在。断りにもその周りにも書かない。 */
+  const NAMES = /twitter|x\.com|instagram|facebook|threads\.net|bsky|bluesky|mastodon|misskey|note\.com|youtube|tiktok|linkedin|ツイッター|インスタ|フェイスブック|ユーチューブ|ティックトック/i;
+  const files = ['build.js', 'policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'policies/privacy.md', 'policies/privacy.en.md', 'README.md', AUD];
+  const real = Object.fromEntries(files.map((f) => [f, read(f)]));
+  const pages = walk(path.join(ROOT, 'site')).filter((f) => /\.html$/.test(f)).sort();
+  real[SITE] = pages.map((f) => '\n=== ' + f + '\n' + read('site/' + f)).join('');
+  const sec = (t, h) => { const s = String(t), i = s.indexOf('\n## ' + h + '\n'); if (i < 0) return ''; const j = s.indexOf('\n## ', i + h.length + 4); return s.slice(i, j < 0 ? undefined : j); };
+  const unent = (s) => String(s).replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  function verdict(x) {
+    const bad = [];
+    const need = (f, t, list) => list.forEach((s) => { if (!String(t).includes(s)) bad.push(f + '：' + s.slice(0, 40)); });
+    /* 一、免責事項の節（日本語と英語）。文は一つずつ一行に置き、作り方の開示の前に置く。 */
+    const dj = sec(x['policies/disclaimer.md'], 'SNS について'), de = sec(x['policies/disclaimer.en.md'], 'Social media');
+    if (!dj || !de) return bad.concat(['免責事項に SNS の節がない（日本語か英語）']);
+    need('免責事項「SNS について」', dj, SNS_JA.map((s) => '\n' + s + '\n').concat([DAY + ' に利用者が求め、Claude が書きました。']));
+    need('英語の免責事項「Social media」', de, SNS_EN.map((s) => '\n' + s + '\n').concat(['The owner asked for this on ' + DAY + ', and Claude wrote it.']));
+    const dji = String(x['policies/disclaimer.md']).indexOf('\n## SNS について\n'), djm = String(x['policies/disclaimer.md']).indexOf('\n## 作り方の開示\n');
+    const dei = String(x['policies/disclaimer.en.md']).indexOf('\n## Social media\n'), dem = String(x['policies/disclaimer.en.md']).indexOf('\n## How this was made\n');
+    if (!(dji > 0 && djm > dji && dei > 0 && dem > dei)) bad.push('免責事項の節の並び（SNS の節は作り方の開示の前）');
+    if (NAMES.test(dj + de) || /https?:\/\//.test(dj + de)) bad.push('免責事項の SNS の節に、SNS の名か所在がある');
+    /* 二、下の欄の文（build.js）と、生成したどの頁の下の欄。 */
+    const b = String(x['build.js']);
+    const cj = (/^const SNS = '([^']*)';$/m.exec(b) || [])[1], ce = (/^const SNS_EN = "([^"]*)";$/m.exec(b) || [])[1];
+    if (cj !== SNS_JA.join('')) bad.push('build.js の下の欄の SNS の文が、免責事項の文と違う');
+    if (ce !== SNS_EN.join(' ')) bad.push('build.js の英語の下の欄の SNS の文が、免責事項の文と違う');
+    if (!b.includes('<p>${SEPARATE}</p>\n<p>${esc(SNS)}</p>`}') || !b.includes('<p>${SEPARATE_EN}</p>\n<p>${esc(SNS_EN)}</p>` :')) bad.push('build.js が下の欄に SNS の文を置かない');
+    const blocks = String(x[SITE]).split('\n=== ').slice(1).map((blk) => { const n = blk.indexOf('\n'); return [blk.slice(0, n), blk.slice(n + 1)]; });
+    const withFooter = blocks.filter(([, h]) => h.includes('<footer>'));
+    if (withFooter.length < 400) bad.push('下の欄のある頁が少なすぎる（' + withFooter.length + '）');
+    const missing = withFooter.filter(([f, h]) => { const ft = unent(h.slice(h.lastIndexOf('<footer>'))); return !(/\.en\.html$/.test(f) ? ft.includes('<p>' + SNS_EN.join(' ') + '</p>') : ft.includes('<p>' + SNS_JA.join('') + '</p>') || ft.includes('<p>' + SNS_EN.join(' ') + '</p>')); }).map(([f]) => f);
+    if (missing.length) bad.push('下の欄に SNS の断りのない頁：' + missing.slice(0, 3).join('・') + (missing.length > 3 ? ' ほか' : ''));
+    const named = withFooter.filter(([, h]) => NAMES.test(h.slice(h.lastIndexOf('<footer>')))).map(([f]) => f);
+    if (named.length) bad.push('下の欄に SNS の名か所在がある：' + named.slice(0, 3).join('・'));
+    /* 三、適法性の説明と個人情報の取り扱い（日本語と英語）。 */
+    need('適法性の説明', x['policies/legality.md'], ['- **点検で足したこと（2026-11-30）**：第5条第3号は、前の二号のほかに、商品や役務の取引に関する事項について一般消費者に誤認されるおそれがある表示で、内閣総理大臣が指定するものを禁じる（景品表示法第5条第3号）。', 'ヌスクァマは、商品も役務も供給せず、広告を載せず、ほかの事業者に頼まれた表示も載せない。', '法令は SNS でも守る（[免責事項](./disclaimer.md)「SNS について」）。']);
+    need('英語の適法性の説明', x['policies/legality.en.md'], ['- **Added in the review (2026-11-30)**: Article 5(iii) prohibits', 'Nusquama supplies no goods or services, carries no advertisement, and carries no representation made at the request of another business.', 'the law is observed on social media too ([Disclaimer](./disclaimer.en.md), "Social media").']);
+    need('個人情報の取り扱い', sec(x['policies/privacy.md'], '漏えいなどが起きたとき'), ['委員会への報告は個人情報保護法第26条第1項、本人への知らせは同条第2項によります。']);
+    need('英語の個人情報の取り扱い', sec(x['policies/privacy.en.md'], 'If a leak or the like occurs'), ['The report to the Commission is made under Article 26(1) of the Act on the Protection of Personal Information, and the notice to the persons concerned under Article 26(2).']);
+    for (const f of ['policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'policies/privacy.md', 'policies/privacy.en.md']) {
+      if (!new RegExp('^(?:最終更新：' + DAY + '。|Last updated: ' + DAY + '\\.)$', 'm').test(String(x[f]))) bad.push(f + 'の最終更新の日');
+    }
+    /* 四、年表の行。 */
+    const tl = String(x['README.md']).split('\n').filter((l) => l.startsWith('| ' + DAY + '（日本時間） | 規程を法令ごとに読み直し、免責事項に「SNS について」を足して'));
+    if (tl.length !== 1) bad.push('年表の行');
+    else need('年表の行', tl[0], ['SNS の名もリンクも書かない。', '個人情報保護法第26条', '景品表示法第5条第3号', 'No social media name or link is given.', 'the law is observed on social media too']);
+    /* 五、点検の記録の節。 */
+    const a = String(x[AUD]), i = a.indexOf(HEAD), j = i < 0 ? -1 : a.indexOf('\n## ', i + HEAD.length - 1), k = a.indexOf('\n## 調べた法令\n');
+    if (i < 0 || j < i || k < j) return bad.concat(['点検の記録の節がないか、調べた法令の後にある']);
+    const s = a.slice(i, j);
+    const rows = s.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| 箇所 ') && !l.startsWith('| --- '));
+    const count = (v) => rows.filter((r) => r.split(' | ')[4] === v).length;
+    const m = /判定は、漏れ (\d+) 件、表現 (\d+) 件、問題なし (\d+) 件で、合わせて (\d+) 件です。/.exec(s);
+    if (!m || +m[1] !== count('漏れ') || +m[2] !== count('表現') || +m[3] !== count('問題なし') || +m[4] !== rows.length) bad.push('記録の判定の数');
+    const T = JSON.parse(read('verification/statutes-texts.json'));
+    for (const r of rows) for (const law of r.split(' | ')[1].split('、')) if (!/^なし/.test(law) && !T[law]) bad.push('記録の表が、記した条文にない条を挙げる：' + law);
+    need('記録', s, ['受付は止めたままです。', '- SNS の名とリンクを書く案。', '- 刑法の公記号の偽造の条を挙げる案。条文を取り寄せておらず、取り寄せていない文を引かないためです。', DAY + ' に Claude が決めました。', 'この節も、弁護士の確認は受けていません。']);
+    need('記録の調べた法令', a.slice(k), ['2026-11-30 の「法の詰めと、SNS の断り」では、景品表示法第5条、個人情報保護法第26条・第38条、消費者契約法第8条・第8条の3・第10条、民法第548条の4、民事訴訟法第11条を読み直しました。']);
+    return bad;
+  }
+  const now = verdict(real);
+  ok('免責事項の「SNS について」と、どの頁の下の欄の断りが一字一句同じで（日本語と英語）、SNS の名も所在も書かず、景品表示法第5条第3号と個人情報保護法第26条の点、年表、記録（判定の数・挙げた条は記した条文にある）がそろう（2026-11-30 に示した）', now.length === 0, now.join(' / '));
+  const mut = (f, a, b) => { const v = String(real[f] || ''); if (!(typeof a === 'string' ? v.includes(a) : a.test(v))) throw new Error('検査 103 の壊し方が当たらない：' + f + '：' + String(a).slice(0, 30)); return Object.assign({}, real, { [f]: v.replace(a, b) }); };
+  const breaks = [
+    ['免責事項から一文を外す', mut('policies/disclaimer.md', 'SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。\n', '')],
+    ['免責事項から法令を守る文を外す', mut('policies/disclaimer.md', '緩いのは確かめの厳密さのことで、法令は SNS でも守ります。\n', '')],
+    ['免責事項の文を弱める', mut('policies/disclaimer.md', 'SNS の投稿は、このサイトの規程や約束の一部ではありません。', 'SNS の投稿は、このサイトの規程の一部ではありません。')],
+    ['英語の免責事項から食い違いの文を外す', mut('policies/disclaimer.en.md', 'Where a social media post and this site differ, this site prevails.\n', '')],
+    ['英語の免責事項から法令の文を外す', mut('policies/disclaimer.en.md', '; the law is observed on social media too.', '.')],
+    ['免責事項に SNS の所在を足す', mut('policies/disclaimer.md', 'SNS だけは、緩く運用しています。\n', 'SNS だけは、緩く運用しています。\n運営者の SNS は https://x.com/example です。\n')],
+    ['免責事項の SNS の節を作り方の開示の後に置く', mut('policies/disclaimer.md', /\n## SNS について\n[\s\S]*?(?=\n## 作り方の開示\n)/, '')],
+    ['下の欄の文を一字変える', mut('build.js', "法令は SNS でも守ります。';", "法令は SNS でもおおむね守ります。';")],
+    ['英語の下の欄の文を一字変える', mut('build.js', 'the law is observed on social media too.";', 'the law is mostly observed on social media too.";')],
+    ['下の欄に SNS の文を置かない', mut('build.js', '<p>${SEPARATE}</p>\n<p>${esc(SNS)}</p>`}', '<p>${SEPARATE}</p>`}')],
+    ['英語の下の欄に置かない', mut('build.js', '<p>${SEPARATE_EN}</p>\n<p>${esc(SNS_EN)}</p>` :', '<p>${SEPARATE_EN}</p>` :')],
+    ['生成した頁の一つから下の欄の断りを外す', mut(SITE, /(\n=== knights\.html\n[\s\S]*?)<p>SNS だけは、緩く運用しています。[^<]*<\/p>/, '$1')],
+    ['生成した英語の頁の一つから下の欄の断りを外す', mut(SITE, /(\n=== knights\.en\.html\n[\s\S]*?)<p>Only social media is run loosely\.[^<]*<\/p>/, '$1')],
+    ['生成した頁の下の欄に SNS の名を足す', mut(SITE, /(\n=== errata\.html\n[\s\S]*?<footer>)/, '$1<p>Instagram</p>')],
+    ['適法性の説明から第3号の点を外す', mut('policies/legality.md', 'ヌスクァマは、商品も役務も供給せず、広告を載せず、ほかの事業者に頼まれた表示も載せない。', '')],
+    ['英語の適法性の説明から点を外す', mut('policies/legality.en.md', 'Nusquama supplies no goods or services, carries no advertisement, and carries no representation made at the request of another business.', '')],
+    ['個人情報の取り扱いから第26条を外す', mut('policies/privacy.md', '委員会への報告は個人情報保護法第26条第1項、本人への知らせは同条第2項によります。\n', '')],
+    ['英語の個人情報の取り扱いの項を変える', mut('policies/privacy.en.md', 'under Article 26(2).', 'under Article 26(3).')],
+    ['免責事項の最終更新を戻す', mut('policies/disclaimer.md', '最終更新：2026-11-30。', '最終更新：2026-11-14。')],
+    ['年表の行を外す', mut('README.md', /\n\| 2026-11-30（日本時間） \| 規程を法令ごとに読み直し[^\n]*/, '')],
+    ['年表の行から SNS の名を書かない文を外す', mut('README.md', 'SNS の名もリンクも書かない。適法性の説明に', '適法性の説明に')],
+    ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 2 件、表現 1 件、問題なし 5 件で、合わせて 8 件です。', '判定は、漏れ 1 件、表現 1 件、問題なし 6 件で、合わせて 8 件です。')],
+    ['記録の表に記していない条を挙げる', mut(AUD, '| 個人情報保護法 第26条 |', '| 個人情報保護法 第26条の2 |')],
+    ['記録から公記号の案を外す', mut(AUD, '- 刑法の公記号の偽造の条を挙げる案。条文を取り寄せておらず、取り寄せていない文を引かないためです。\n', '')],
+    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 調べた法令', '\n## 調べた法令')],
+    ['記録の調べた法令の行を外す', mut(AUD, '2026-11-30 の「法の詰めと、SNS の断り」では、景品表示法第5条、個人情報保護法第26条・第38条、消費者契約法第8条・第8条の3・第10条、民法第548条の4、民事訴訟法第11条を読み直しました。\n', '')],
+  ];
+  const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
+  ok('壊して確かめる：免責事項（三つの文・所在・節の並び、英語の二つ）・下の欄の文（日本語と英語）・下の欄に置くこと（日本語と英語）・生成した頁（日本語と英語の断り・SNS の名）・適法性の説明（日本語と英語）・個人情報の取り扱い（日本語と英語）・最終更新・年表（行・名を書かない文）・記録（判定の数・記していない条・公記号・弁護士・調べた法令）のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
+    missed.length === 0, missed.join(' / '));
 }
 
 /* 非同期の確かめ（PENDING）を、同期の検査がすべて済んだ後に順に動かしてから集計する（2026-11-19、検査 90）。 */
