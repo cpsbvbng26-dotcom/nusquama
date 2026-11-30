@@ -124,8 +124,10 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 ## 騎士になるには
 
 1. 自分の誤りを一つ、公に訂正する。論文の正誤表でも、ブログの追記でも、コードの修正でもよい。
-2. 受付に戻ってから、その訂正への公開のリンクを添えて、叙任の願い出の様式で issue を開く。
-3. 王が訂正を確かめ、[正誤表騎士団の名簿](KNIGHTS.md)に名を加える。
+2. 運営者と、オンラインの外で、法令に反しない形で既に知り合っている（[叙任の規程](policies/knighting.md)「リアルで合法的な接点」）。
+3. 受付に戻ったあと、運営者が規程の条件を運営者の側で確かめ、確かめ終えた人だけを[正誤表騎士団の名簿](KNIGHTS.md)に加え、官報の記事にする。
+
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです（[叙任の規程](policies/knighting.md)「issue での願い出を閉じる」）。
 
 2026-11-12 から、願い出の受付を止めています（[叙任の規程](policies/knighting.md)「受付の停止」）。2026-11-22 0 時（日本時間）からも止めたままで、受付に戻る日は決めていません。受付を止めているあいだは、願い出の様式を置いていません。このあいだに開かれた願い出は、自動の確認が閉じます。
 2026-11-22 から、願い出ることができるのは、日本に住み、願い出のときに日本にいる人に限ります。イタリアの国籍を持つ人は、ほかの国籍と重ねて持っていても、願い出ることができません。
@@ -135,7 +137,7 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 2026-11-24 から、願い出ることができるのは、生まれてから一度も日本の外に出たことがない人に限ります（[叙任の規程](policies/knighting.md)「日本の外に出たことがないこと」）。
 2026-12-15 から、願い出ることができるのは、日本の国籍を持つ人に限ります（[叙任の規程](policies/knighting.md)「日本の国籍を持つこと」）。
 受付に戻ったあとは、日本の国籍を、様式の印に加えて、運営者が戸籍の証明書の画像で確かめます。画像は非公開のリポジトリで受けて 7 日以内に削除し、個人番号は受け取りません（[叙任の規程](policies/knighting.md)「日本の国籍の書類による確かめ」）。
-願い出・記録・騎士の名簿は、すべてオンラインで行います（[叙任の規程](policies/knighting.md)「叙任とは」）。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません。日時と場所は非公開のリポジトリでだけ決めます（[叙任の規程](policies/knighting.md)「会って話をする確かめ」）。受付を止めているあいだは、叙任をしません。
+記録と騎士の名簿は、オンラインで行います（[叙任の規程](policies/knighting.md)「叙任とは」）。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません。日時と場所は非公開のリポジトリでだけ決めます（[叙任の規程](policies/knighting.md)「会って話をする確かめ」）。受付を止めているあいだは、叙任をしません。
 2026-11-29 から、叙任することがその国や地域の法令に適合しないと運営者が判断した国と地域の国籍を持つ人、そこに住む人、願い出のときにそこにいる人も、願い出ることができません（[叙任の規程](policies/knighting.md)「法令に適合しない国と地域」）。
 ヌスクァマは個人で運営しているため、参加のハードルを極端に高くしています。
 2026-12-15 から、受付に戻ったあとも、18 歳未満の人は願い出ることができません。同じ GitHub のアカウントからの願い出は、前の願い出から 365 日のあいだ受けません（[叙任の規程](policies/knighting.md)「参加のハードル」）。
@@ -237,6 +239,7 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 | 2026-11-26（日本時間） | 2026-12-15 から、叙任を願い出ることができるのは日本の国籍を持つ人に限ると叙任の規程に書き、利用規約で予告する。叙任はすべてオンラインで行い、式典も書状や物の送付もないと、叙任の規程・利用規約・適法性の説明・国の仕組みに書く。確かめるのは様式の印による本人の申告だけで、書類も、ほかに持つ国籍も尋ねない。騎士の名簿は変えない。受付は止めたまま。2026-11-26 に利用者が決め、細かな定めは Claude が決めました | From 2026-12-15, the Rules on Knighting limit applications to people who hold Japanese nationality, and the Terms of Use give notice of it. The Rules on Knighting, the Terms of Use, the Legality Statement and the Institutions say that knighting is done entirely online, with no ceremony and no letter or object sent. Only the applicant's own declaration by a tick in the form is checked; no document and no other nationality is asked for. The roll of knights does not change. Applications stay paused. The owner decided this on 2026-11-26, and Claude decided the details |
 | 2026-11-26（日本時間） | 受付に戻ったあと（受付に戻る日と 2026-12-15 の遅いほうから）、日本の国籍を、様式の印に加えて、運営者が戸籍の個人事項証明書の画像で確かめると叙任の規程に書き、利用規約で予告する。画像は願い出ごとに作る非公開のリポジトリで受け、7 日以内に削除し、issue には結果の一行だけを記す。氏名と本籍は隠したものだけを受け、旅券・住民票・個人番号カードは受けず、個人番号は受け取らない。電子メールは使わない。Claude は画像を見ない。受付は止めたまま。2026-11-26 に利用者が求め、Claude が決めました | After applications reopen (from the later of the day they reopen and 2026-12-15), the Rules on Knighting have the operator check Japanese nationality by an image of a personal record certificate of the family register, in addition to the tick in the form, and the Terms of Use give notice of it. The image is received in a private repository created for each application and deleted within 7 days, and only a one-line result is recorded in the issue. Only images with the name and permanent domicile masked are accepted; no passport, certificate of residence or Individual Number Card is accepted, and no Individual Number is received. Email is not used. Claude does not see the images. Applications stay paused. The owner asked for this on 2026-11-26, and Claude decided it |
 | 2026-11-30（日本時間） | 受付に戻ったあと（受付に戻る日と 2026-12-15 の遅いほうから）、運営者が願い出た人と日本の国内で会い、話をして確かめ、確かめられたときはその場で騎士の呼び名を口で贈って叙任すると、叙任の規程「会って話をする確かめ」に書き、利用規約で予告する。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない。願い出・記録・騎士の名簿は、これまでどおりオンラインで行う。会うのは人目のある公共の場所で、日本時間の 10 時から 17 時のあいだだけとし、日時と場所は願い出ごとの非公開のリポジトリでだけ決めて、会った日から 7 日以内（会わなかったときも作った日から 30 日以内）に削除する。確かめるのは、アカウントにログインした画面、書類の確かめで見た証明書の原本、訂正の説明、誓いの印が本人のものであることの四つで、写真・動画・音声は記録しない。issue には、会った日から 7 日以内に、結果の一行と叙任のコメントを記し、名簿に行を足す。電子メールと電話は使わない。Claude はリポジトリを開かない。受付は止めたまま。2026-11-30 に利用者が求め、叙任を会った場で行うことも利用者が決めました。細かな定めは Claude が決めました | After applications reopen (from the later of the day they reopen and 2026-12-15), the Rules on Knighting ("Meeting and talking in person") have the operator meet the applicant in Japan and check by talking in person, and, when the check succeeds, knight the applicant there by giving the name of knight by word of mouth; the Terms of Use give notice of it. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent. Applications, records and the roll of knights stay online. The meeting is in a public place where other people are around, only between 10:00 and 17:00 Japan time; the date and place are agreed only in a private repository for each application, deleted within 7 days after the meeting (and in any case within 30 days of its creation). Four things are checked: a screen signed in to the account, the original of the certificate seen in the document check, an explanation of the correction, and that the ticks on the oaths are the applicant's own. No photograph, video or sound is recorded. Within 7 days after the meeting, the one-line result and the knighting comment are recorded in the issue, and the row is added to the roll. Email and telephone are not used. Claude does not open the repository. Applications stay paused. The owner asked for this on 2026-11-30 and also decided that knighting is done at the meeting. Claude decided the details |
+| 2026-11-30（日本時間） | 受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ると、叙任の規程「リアルで合法的な接点」に書き、利用規約で予告する。オンラインだけの知り合い、接点を作るために会うこと、会って話をする確かめの場は、接点に数えない。ほかの条件はどれも外さない。同じ日から、叙任の願い出を GitHub の issue では受けず、受付に戻ったあとも様式を issue の様式の一覧に戻さないと、叙任の規程「issue での願い出を閉じる」に書く。issue で届いた叙任の願い出は、受付に戻ったあとも、自動の確認が題と本文を断りに替えて閉じる。受付に戻ったあとは、運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを名簿に足し、官報の記事にする。確かめの細目と issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書く。求め・誤りの知らせ・名簿は変えない。受付は止めたまま。2026-11-30 に利用者が求め、Claude が決めました | After applications reopen as well, the Rules on Knighting ("A real, lawful connection") limit knighting to people whom the operator already knows outside the internet, in a way that breaks no law; the Terms of Use give notice of it. Acquaintance only online, meeting in order to make a connection, and the meeting of "Meeting and talking in person" do not count as the connection. None of the other conditions is removed. From the same day, the Rules on Knighting ("Applications in issues are closed") have applications for knighting not received in GitHub issues, and the form not put back in the list of issue forms after applications reopen. An application for knighting that arrives in an issue is closed by the automatic check, which replaces its title and body with a note, also after applications reopen. After applications reopen, the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll, and writes it up as an article in the gazette. The details of the checks, and how the conditions tied to issues are read, will be written into the rules when applications reopen. Requests, reports of mistakes and the roll do not change. Applications stay paused. The owner asked for this on 2026-11-30, and Claude decided it |
 
 ---
 
@@ -803,7 +806,8 @@ Source: https://nusquama.vercel.app/institutions.html
 
 ## 叙任の形
 
-願い出・記録・騎士の名簿は、すべてオンラインで行います。願い出は GitHub の issue で受け、叙任したことは、その issue へのコメントと、[騎士の名簿](KNIGHTS.md)に記します。
+記録と騎士の名簿は、オンラインで行います。叙任したことは、[騎士の名簿](KNIGHTS.md)と官報に記します。
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、運営者とオンラインの外で合法的な接点のある人だけを、運営者の側で確かめて叙任します（[叙任の規程](policies/knighting.md)「リアルで合法的な接点」「issue での願い出を閉じる」）。
 受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います（[叙任の規程](policies/knighting.md)「会って話をする確かめ」）。受付を止めているあいだは、叙任をしません。
 叙任の式典はしません。書状・徽章・証書などの物を、渡さず、送りません。
 ヌスクァマが人に贈るのは、騎士の呼び名だけです（[叙任の規程](policies/knighting.md)「叙任とは」）。
@@ -987,7 +991,9 @@ Source: https://nusquama.vercel.app/institutions.html
 - イタリアの国籍を持つ人の願い出は受けません。
 - 外国の称号を受けることを縛る国の国籍を持つ人の願い出は受けません。
 - 2026-12-15 から、日本の国籍を持たない人の願い出は受けません。
-- 願い出・記録・騎士の名簿を、オンラインの外で行いません。
+- 記録と騎士の名簿を、オンラインの外で行いません。
+- 叙任の願い出を、GitHub の issue では受けません。
+- 運営者とオンラインの外で合法的な接点の無い人を、叙任しません。
 - 叙任を、会って話をする確かめの場の外で行いません。
 
 続けるものもあります。
@@ -1012,7 +1018,7 @@ Source: https://nusquama.vercel.app/press.html
 
 - 一言：誤りを領土にする、どこにもない国。
 - 一文：無何有騎士王国ヌスクァマは、王が自分の誤りを正誤表に記すたびに版図が広がる、遊びの創作の国です。
-- 一段落：ヌスクァマは、ラテン語の nusquam（どこにも…ない）から名を取った、創作の国です。王は騎士王ネモ一世ただ一人で、自分の誤りを消さずに、日付を付けて記します。記した誤りの数が、この国の版図です。自分の誤りを一つ公に正した人は、叙任の規程の条件を満たすときにだけ、無償で騎士の名簿に載ることができます。願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。受付に戻ったときも、願い出ることができるのは、日本に住み、願い出のときに日本にいる 16 歳以上の人に限ります。イタリアの国籍を持つ人と、外国の称号を受けることを縛る国の国籍を持つ人は、願い出ることができません。2026-11-24 から、生まれてから一度も日本の外に出たことがない人に限ります。2026-12-15 から、日本の国籍を持つ人に限ります。願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。称号に法的な効力はなく、お金は一切動きません。2026-12-15 からは、受付に戻ったあとも、願い出ることができるのは 18 歳以上の人に限り、叙任は一年に 1 人までです。ヌスクァマは個人で運営しているため、参加のハードルを極端に高くしています。同じ 2026-12-15 から、叙任は 2 年に 1 人までとし、訂正は自分が書いた文の誤りを前の版が残る場で正して 180 日以上前に公開したものに、アカウントは 2 年以上前に作られたものに限り、断った願い出のアカウントからは二度と受けません。
+- 一段落：ヌスクァマは、ラテン語の nusquam（どこにも…ない）から名を取った、創作の国です。王は騎士王ネモ一世ただ一人で、自分の誤りを消さずに、日付を付けて記します。記した誤りの数が、この国の版図です。自分の誤りを一つ公に正した人は、叙任の規程の条件を満たすときにだけ、無償で騎士の名簿に載ることができます。願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。受付に戻ったときも、願い出ることができるのは、日本に住み、願い出のときに日本にいる 16 歳以上の人に限ります。イタリアの国籍を持つ人と、外国の称号を受けることを縛る国の国籍を持つ人は、願い出ることができません。2026-11-24 から、生まれてから一度も日本の外に出たことがない人に限ります。2026-12-15 から、日本の国籍を持つ人に限ります。記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。称号に法的な効力はなく、お金は一切動きません。2026-12-15 からは、受付に戻ったあとも、願い出ることができるのは 18 歳以上の人に限り、叙任は一年に 1 人までです。ヌスクァマは個人で運営しているため、参加のハードルを極端に高くしています。同じ 2026-12-15 から、叙任は 2 年に 1 人までとし、訂正は自分が書いた文の誤りを前の版が残る場で正して 180 日以上前に公開したものに、アカウントは 2 年以上前に作られたものに限り、断った願い出のアカウントからは二度と受けません。
 
 ## 添える文
 
@@ -1048,7 +1054,7 @@ Source: https://nusquama.vercel.app/press.html
 
 ミクロネーションの wiki や集まりで、ヌスクァマを英語で紹介するときの文です。英語の頁に、この文の英語の版があります。最初の文で、創作であることを断ります。
 
-これは創作であり、娯楽のための遊びです。無何有騎士王国ヌスクァマ（Regnum Nusquamae）は、2026 年 11 月 7 日に建国を宣した、創作のミクロネーションです。国家ではなく、領土も主権も主張せず、国家としての承認を求めません。王は騎士王ネモ一世ただ一人で、自分の誤りを消さずに、日付を付けて正誤表に記します。誤りを一つ記すたびに、版図が一区画広がります。自分の誤りを一つ公に正した人は、叙任の規程に沿って、無償で騎士の名簿に載ることができます。願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。2026-11-22 から、願い出ることができるのは、日本に住んでいて、願い出のときに日本にいる人に限ります。イタリアの国籍を持つ人は、ほかの国籍と重ねて持っていても、願い出ることができません。外国の称号を受けることを縛る国の国籍を持つ人も同じです。2026-11-24 から、願い出ることができるのは、生まれてから一度も日本の外に出たことがない人に限ります。2026-12-15 から、願い出ることができるのは、日本の国籍を持つ人に限ります。願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。叙任は、称号を遊びとして扱う良識ある人であることを前提とします。称号に法的な効力はなく、この国の中でだけ使います。ほかの国との交流は、挨拶と互いの頁へのリンクに留め、条約を結ばず、称号を授け合わず、金銭のやりとりをしません。ヌスクァマは個人で運営しているため、参加のハードルを極端に高くしています。2026-12-15 から、新しい交流の申し出は受けません。
+これは創作であり、娯楽のための遊びです。無何有騎士王国ヌスクァマ（Regnum Nusquamae）は、2026 年 11 月 7 日に建国を宣した、創作のミクロネーションです。国家ではなく、領土も主権も主張せず、国家としての承認を求めません。王は騎士王ネモ一世ただ一人で、自分の誤りを消さずに、日付を付けて正誤表に記します。誤りを一つ記すたびに、版図が一区画広がります。自分の誤りを一つ公に正した人は、叙任の規程に沿って、無償で騎士の名簿に載ることができます。願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。2026-11-22 から、願い出ることができるのは、日本に住んでいて、願い出のときに日本にいる人に限ります。イタリアの国籍を持つ人は、ほかの国籍と重ねて持っていても、願い出ることができません。外国の称号を受けることを縛る国の国籍を持つ人も同じです。2026-11-24 から、願い出ることができるのは、生まれてから一度も日本の外に出たことがない人に限ります。2026-12-15 から、願い出ることができるのは、日本の国籍を持つ人に限ります。記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。叙任は、称号を遊びとして扱う良識ある人であることを前提とします。称号に法的な効力はなく、この国の中でだけ使います。ほかの国との交流は、挨拶と互いの頁へのリンクに留め、条約を結ばず、称号を授け合わず、金銭のやりとりをしません。ヌスクァマは個人で運営しているため、参加のハードルを極端に高くしています。2026-12-15 から、新しい交流の申し出は受けません。
 
 ## 界隈の言い回しとの対応
 
@@ -1246,7 +1252,7 @@ Source: https://nusquama.vercel.app/mission.html
 ## 第 8 条（叙任と、叙任しない国と地域）
 
 1. 叙任の願い出の受付は、2026-11-12 から現在まで止めています。受付に戻る日は、現在、決めていません（[叙任の規程](policies/knighting.md)「受付の停止」）。
-2. 2026-11-22 から、願い出ることができるのは、日本に住んでいて、願い出のときに日本にいる人に限ります（叙任の規程「願い出ることができる人」）。2026-11-24 から、生まれてから一度も日本の外に出たことがない人に限ります（叙任の規程「日本の外に出たことがないこと」）。2026-12-15 から、日本の国籍を持つ人に限ります（叙任の規程「日本の国籍を持つこと」）。願い出・記録・騎士の名簿は、すべてオンラインで行います（叙任の規程「叙任とは」）。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません（叙任の規程「会って話をする確かめ」）。
+2. 2026-11-22 から、願い出ることができるのは、日本に住んでいて、願い出のときに日本にいる人に限ります（叙任の規程「願い出ることができる人」）。2026-11-24 から、生まれてから一度も日本の外に出たことがない人に限ります（叙任の規程「日本の外に出たことがないこと」）。2026-12-15 から、日本の国籍を持つ人に限ります（叙任の規程「日本の国籍を持つこと」）。記録と騎士の名簿は、オンラインで行います（叙任の規程「叙任とは」）。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません（叙任の規程「会って話をする確かめ」）。
 3. 2026-11-22 から、叙任の規程が国籍で除く国の国籍を持つ人は、日本に住んでいても、ほかの国籍と重ねて持っていても、願い出ることができません。国籍で除く国は、現在、19 か国です。イタリアと、叙任の規程「外国の称号を縛る国」の表の 18 か国です。表の国のほかにも、国籍を持つ国の法令が同じ節の三つの型のどれかに当たる人は、願い出ることができません。
 4. そのほか、2026-11-29 から、叙任することがその国や地域の法令に適合しないと運営者が判断した国と地域の国籍を持つ人、そこに住む人、願い出のときにそこにいる人も、願い出ることができず、叙任しません。運営者がそう判断したときは、その国や地域と理由を、叙任の規程に書き足します（叙任の規程「法令に適合しない国と地域」）。
 5. 叙任しない国と地域の数は、法令の変化や運営者の判断によって増えることがあります。
@@ -1263,7 +1269,7 @@ Source: https://nusquama.vercel.app/mission.html
 
 1. 個人データは、[個人情報の取り扱い](policies/privacy.md)に沿って扱います。
 2. 本名・住所・所属・連絡先は求めません。
-3. 叙任の願い出と誤りの知らせは、GitHub（米国）の公開の issue で受けます。
+3. 誤りの知らせは、GitHub（米国）の公開の issue で受けます。2026-11-30 から、叙任の願い出は issue では受けません（叙任の規程「issue での願い出を閉じる」）。
 4. 16 歳未満の人は、叙任を願い出ることができません。
 5. 2026-12-15 から、18 歳未満の人も、叙任を願い出ることができません（[叙任の規程](policies/knighting.md)「参加のハードル」）。
 
@@ -1342,7 +1348,7 @@ Source: https://nusquama.vercel.app/policies/terms.html
 称号は、この国の中でだけ使います。
 この国の中とは、このリポジトリとサイト、そして運営者がこの国を紹介するために自ら書いた記事や投稿（[README](../README.md)「ほかの場所」に挙げたもの）を指します。
 ヌスクァマは、勲章・記章・制服・証書などの物を作らず、配りません。
-願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。受付を止めているあいだは、叙任をしません。
+記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。受付を止めているあいだは、叙任をしません。
 官公職・位階勲等・学位・その他法令により定められた称号と誤認されるように使うことは、してはいけません。
 履歴書・論文・名刺・公的な書類・商取引・広告に、ヌスクァマの称号を書いてはいけません。
 2026-11-22 から、騎士の呼び名は、ヌスクァマに関わることにだけ使います。
@@ -1432,6 +1438,9 @@ Source: https://nusquama.vercel.app/policies/terms.html
 
 次の予告は、2026-11-30 に示したものです。2026-11-30 に利用者が求め、叙任を会った場で行うことも利用者が決めました。細かな定めは Claude が決めました。
 予告：受付に戻ったあとの叙任の願い出では、運営者が願い出た人と日本の国内で会い、話をして確かめ、確かめられたときはその場で、騎士の呼び名を口で贈る形で叙任します。効力を生じるのは、受付に戻る日と 2026-12-15 の、遅いほうの日です。受付を止めているあいだは、この確かめを行わず、叙任もしません。確かめるのは、願い出たアカウントにログインした画面、書類の確かめで見た証明書の原本、訂正の説明、誓いの印が本人のものであることの四つで、四つのすべてを確かめ、ほかのすべての条件と書類の確かめが記されているときだけ叙任します。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません。会うのは日本の国内の人目のある公共の場所で、日本時間の 10 時から 17 時のあいだだけです。日時と場所は、運営者が願い出ごとに作り、願い出たアカウントだけを招く非公開のリポジトリでだけ決め、会った日から 7 日以内、会わなかったときも作った日から 30 日以内に削除します。電子メールと電話は使わず、連絡先も、本名・住所・身分証も尋ねません。写真・動画・音声は記録しません。金銭や物品は受け渡さず、それぞれが自分の分を払います。願い出の issue には、会った日から 7 日以内に、確かめたかどうかと日付の一行と、叙任したときは叙任のコメントを記し、名簿に行を足します。名簿の叙任の日は、会った日です。確かめられなかった願い出は断ります。騎士の名簿のこれまでの行は変えず、騎士に会うことを求めません（[叙任の規程](./knighting.md)「会って話をする確かめ」。2026-11-30 に示しました）。
+次の二つの定めも、2026-11-30 に示したものです。どちらも、2026-11-30 に利用者が求め、Claude が決めました。
+予告：受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ります。オンラインだけの知り合いは当たりません。受付を止めているあいだは、この条件が効く場面はありません（[叙任の規程](./knighting.md)「リアルで合法的な接点」）。
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです。受付に戻ったあとは、運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを騎士の名簿に足し、官報の記事にします。受付を止めているので、この定めが効力を生じても、願い出ることのできる人は変わりません（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。
 
 どの変更によっても、料金は生じません。
 王が国を続けられなくなったときは、予告なく国を凍結することがあります（[国の仕組み](../INSTITUTIONS.md)「凍結」）。凍結しても、名簿・正誤表・規程は公開に残し、削除・訂正・辞退の求めにはできる限り応えます。
@@ -1455,7 +1464,7 @@ Source: https://nusquama.vercel.app/policies/terms.html
 
 ## GitHub と Vercel の規約
 
-ヌスクァマは、米国の二つのサービスの上で動いています。願い出と求めは GitHub の issue で受け、サイトは Vercel が配信します。
+ヌスクァマは、米国の二つのサービスの上で動いています。求めは GitHub の issue で受け（2026-11-30 から、叙任の願い出は issue では受けません）、サイトは Vercel が配信します。
 それぞれの規約も、この規約と並んで適用されます。この規約は GitHub や Vercel を拘束せず、GitHub や Vercel との争いは、それぞれの規約に従います。
 二つのサービスの規約は、2026-11-09 に原文で読みました。GitHub の[利用規約](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)（2026-04-27 発効）、[許容される利用の方針](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies)、[プライバシーステートメント](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)（2026-04-27 発効）と、Vercel の[利用規約](https://vercel.com/legal/terms)（2026-10-19 更新）、[許容される利用の方針](https://vercel.com/legal/acceptable-use-policy)（2026-04-21 更新）、[プライバシーの通知](https://vercel.com/legal/privacy-notice)（2026-06-01 更新）です。
 ヌスクァマを使う人に関わる定めは、次のとおりです。
@@ -1480,7 +1489,7 @@ Source: https://nusquama.vercel.app/policies/disclaimer.html
 
 # 免責事項
 
-最終更新：2026-11-14。
+最終更新：2026-11-30。
 
 この頁は、ヌスクァマが約束しないことと、ヌスクァマが何でないかを、一か所にまとめたものです。
 この頁は、[利用規約](./terms.md)の一部です。この頁と利用規約の本文が食い違う場合は、利用規約の本文が適用されます。
@@ -1532,7 +1541,7 @@ Source: https://nusquama.vercel.app/policies/disclaimer.html
 
 ## 叙任の願い出について
 
-叙任の願い出は、公開の issue で受けます。
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。
 願い出に書かれた訂正の内容が正しいかどうかを、運営者は保証しません。
 騎士の名簿に名があることは、その人の訂正や研究や人柄を、運営者が推薦することを意味しません。
 
@@ -1594,7 +1603,9 @@ Source: https://nusquama.vercel.app/policies/privacy.html
 
 ## 叙任の願い出で扱うもの
 
-叙任の願い出は、GitHub（米国）の公開の issue で受けるものです。
+叙任の願い出は、GitHub（米国）の公開の issue で受けるものでした。
+2026-11-30 から、叙任の願い出を issue では受けません。受付に戻ったあとも同じです（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。
+受付に戻ったあとに、運営者が接点のある人について条件を運営者の側で確かめるとき、何を扱うかは、受付に戻すときにこの節に書きます。下の並びは、issue で受けるときの形として残します。
 2026-11-12 から受付を止めており、いまは叙任の願い出で情報を受け取っていません。受付を止めているあいだは、願い出の様式も置いていません（[叙任の規程](./knighting.md)「受付の停止」）。
 受付に戻ったとき、願い出では次のものを扱います。
 
@@ -1788,7 +1799,9 @@ Source: https://nusquama.vercel.app/policies/knighting.html
 叙任は、どの国の勲章・栄典・騎士の位を授けるものでもありません。
 叙任は無償です。金銭・物品・役務と引き換えにしません（王国基本法第六条）。
 叙任では、任命書・証書・記章などの書面や物を発行しません。名簿にアカウント名を載せるだけです。
-願い出・記録・騎士の名簿は、すべてオンラインで行います。願い出は GitHub の issue で受け、叙任したことは、その issue へのコメントと、リポジトリとサイトの騎士の名簿に記します。
+記録と騎士の名簿は、オンラインで行います。叙任したことは、リポジトリとサイトの騎士の名簿と官報に記します。
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません（「issue での願い出を閉じる」）。
+受付に戻ったあとは、運営者とオンラインの外で合法的な接点のある人だけを叙任します（「リアルで合法的な接点」）。
 受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います（「会って話をする確かめ」）。会った場の外では、叙任しません。
 叙任の式典はしません。書状・記章・証書などの物を、渡さず、送りません。会った場でも、何も渡さず、何も受け取りません。
 受付を止めているあいだは、叙任をしません。会った場で叙任する形が効力を生じるのは、受付に戻る日と 2026-12-15 の、遅いほうの日です。それまでのあいだは、叙任のしかたは何も変わりません。
@@ -1805,6 +1818,7 @@ Source: https://nusquama.vercel.app/policies/knighting.html
 2026-12-15 からは、「日本の国籍を持つこと」の条件も、足した条件に加わります。
 受付に戻ったあとは、「日本の国籍の書類による確かめ」の条件も、足した条件に加わります。
 受付に戻ったあとは、「会って話をする確かめ」の条件も、足した条件に加わります。
+受付に戻ったあとは、「リアルで合法的な接点」の条件も、足した条件に加わります。
 2026-11-29 からは、「法令に適合しない国と地域」の定めも、足した条件に加わります。
 2026-12-15 からは、「参加のハードル」の条件も、足した条件に加わります。
 2026-12-15 からは、「参加のハードルの続き」の条件も、足した条件に加わります。
@@ -1832,6 +1846,7 @@ Source: https://nusquama.vercel.app/policies/knighting.html
 2026-12-15 から、訂正は、自分が書いて公開した文の誤りを、前の版が残る場で正したもので、願い出の issue を開いた日の 180 日以上前に公開したものに限ります（「参加のハードルの続き」）。
 2026-12-15 から、願い出は、issue を開いた日の 2 年以上前に作られた GitHub のアカウントからだけ受けます。断った願い出のアカウントからは、二度と受けません（「参加のハードルの続き」）。
 2026-12-15 から、願い出ることができるのは、日本の国籍を持つ人に限ります。日本の国籍と重ねてイタリアや「外国の称号を縛る国」の国籍を持つ人は、これまでどおり願い出ることができません（「日本の国籍を持つこと」）。
+受付に戻ったあとも、叙任するのは、運営者とオンラインの外で合法的な接点のある人に限ります（「リアルで合法的な接点」）。
 
 ## 受付の停止
 
@@ -2166,6 +2181,32 @@ Claude は、このリポジトリを作らず、開かず、読みません。�
 事実でない印の扱いと、偽った書類やほかの人の書類を見せたと分かったときの扱いは、変えません（利用規約「してはいけないこと」）。
 変える内容と効力の生じる日は、2026-11-30 に、利用規約「変更と終了」で示しました。
 
+## リアルで合法的な接点
+
+受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ります。
+この接点を、この規程では「リアルで合法的な接点」と呼びます。
+オンラインだけの知り合いは、この接点に当たりません。
+接点を作るために会うことは、接点に数えません。
+「会って話をする確かめ」の場も、接点に数えません。
+この条件は、ほかの節の条件に加わります。日本の国籍、日本の外に出たことがないこと、18 歳以上、2 年に 1 人までなど、どの条件も外しません。
+受付を止めているあいだは、この条件が効く場面はありません。
+この節は、受付に戻すことを決めるものではありません。受付に戻すには、これまでどおり「受付の停止」の確かめの行が要ります。
+この条件は、2026-11-30 に利用者が求め、Claude が決めました。ヌスクァマは個人で運営しているため、運営者が前から知っている人だけに、叙任の対象を絞るためです。
+
+## issue での願い出を閉じる
+
+2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです。
+叙任の願い出の様式（`tools/knighting-form.yml`）は、issue の様式の一覧に戻しません。
+issue で届いた叙任の願い出は、自動の確認が、題と本文を断りに替えて閉じます。受付に戻ったあとも同じです。
+受付に戻ったあとは、運営者が、接点のある人について、規程の条件を運営者の側で確かめます。確かめ終えた人だけを騎士の名簿に足し、官報の記事にします。
+確かめの細目と、issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書きます。
+issue に結び付いていた条件は、願い出の issue を開いた日から数える日数、アカウントの作られた日、同じアカウントの前の願い出と断った願い出、様式の印です。「日本の国籍の書類による確かめ」と「会って話をする確かめ」のうち、願い出の issue に記す定めも含みます。
+いまは受付を止めているので、これらが効く場面はありません。
+削除・訂正・辞退の求めと、誤りの知らせは、これまでどおり GitHub の issue で受けます。安全の知らせは、これまでどおり SECURITY.md の手順で受けます。
+騎士の名簿は、これまでどおりリポジトリとサイトに置きます。
+リポジトリの issue の機能そのものを切るのは、GitHub の設定です。Claude には触れられません。
+issue での願い出を閉じることは、2026-11-30 に利用者が求め、Claude が決めました。叙任の対象を「リアルで合法的な接点」のある人に絞ると、公開の issue で誰からでも願い出を受ける道が要らなくなるためです。
+
 ## 外国の称号を縛る国
 
 2026-11-22 から、次の表の 18 か国の国籍を持つ人は、日本に住んでいても、ほかの国籍と重ねて持っていても、願い出ることができません。2026-11-12 に Claude が決めました。
@@ -2241,6 +2282,8 @@ Claude は、このリポジトリを作らず、開かず、読みません。�
 ## 願い出の手順
 
 サイトを配信する Vercel や、願い出を保管する GitHub が、置かれたものを AI のモデルの学習に使うことがあるため、個人情報が心配な方は、願い出ないでください。この利用は、[個人情報の取り扱い](./privacy.md)に書いてあります。
+
+2026-11-30 から、この節の手順では願い出を受けません（「issue での願い出を閉じる」）。この節の手順と様式の欄は、受付に戻すときに、運営者の側での確かめに読み替えるもとにします。
 
 1. 受付に戻ってから、叙任の願い出の様式で issue を開く（受付を止めているあいだは、様式を置いていない。「受付の停止」）。
 2. 訂正への公開のリンクと、何を誤りどう正したかを書く。
@@ -2318,6 +2361,8 @@ Claude は、このリポジトリを作らず、開かず、読みません。�
 - 2026-12-15 から、「日本の国籍を持つこと」の印のないもの。
 - 受付に戻ったあと、「日本の国籍の書類による確かめ」で確かめられなかったもの。
 - 受付に戻ったあと、「会って話をする確かめ」で確かめられなかったもの。
+- 2026-11-30 から、GitHub の issue で届いた叙任の願い出（「issue での願い出を閉じる」）。
+- 受付に戻ったあと、運営者と「リアルで合法的な接点」の無い人。
 
 断るときは、決めた一文（「叙任の条件に当たりません。」）だけを issue に書き、人を評しません。本人の求めがあれば、その issue を削除します。
 2026-12-15 から、断った願い出の issue には、ラベル「断った」を付けます。そのアカウントからは、二度と叙任の願い出を受けません（「参加のハードルの続き」）。
@@ -2328,6 +2373,7 @@ Claude は、このリポジトリを作らず、開かず、読みません。�
 叙任した人は、[騎士の名簿](../KNIGHTS.md)に、叙任の順に載せます。
 叙任したときは、運営者が願い出の issue に、名簿の行へのリンクを添えたコメントを書き、issue を「完了」として閉じます。
 受付に戻ったあとは、会った場で叙任したあと、会った日から 7 日以内に、このコメントを書き、名簿に行を足します。名簿の叙任の日は、会った日です（「会って話をする確かめ」）。
+受付に戻ったあとは、運営者が、確かめ終えた人だけを名簿に足し、官報の記事にします（「issue での願い出を閉じる」）。
 位は「騎士」の一つだけで、上下はありません（王国基本法第七条）。
 名簿には、騎士をアカウント名だけで記します。呼ぶときは「騎士 アカウント名」とし、ほかの呼び名や飾りの語を足しません。
 
@@ -2782,7 +2828,7 @@ Source: https://nusquama.vercel.app/policies/legality.html
 - 2026-12-15 から、18 歳未満の人の願い出も受けない（[叙任の規程](./knighting.md)「参加のハードル」）。
 - 2026-11-24 から、生まれてから一度も日本の外に出たことがない人の願い出だけを受ける。日本の外に出たことがないことは、様式の印による本人の申告で受け、旅券・書類・日付・行った国を求めない（[叙任の規程](./knighting.md)「日本の外に出たことがないこと」）。
 - 2026-12-15 から、日本の国籍を持つ人の願い出だけを受ける。日本の国籍を持つことは、様式の印による本人の申告で受け、願い出の issue では旅券・戸籍・住民票などの書類を求めない（[叙任の規程](./knighting.md)「日本の国籍を持つこと」）。受付に戻ったあとは、これに、運営者が戸籍の証明書の画像を見る確かめが加わる（[叙任の規程](./knighting.md)「日本の国籍の書類による確かめ」）。
-- 願い出・記録・騎士の名簿は、すべてオンラインで行う。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行う。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。受付を止めているあいだは、叙任をしない。
+- 記録と騎士の名簿は、オンラインで行う。2026-11-30 から、叙任の願い出を GitHub の issue では受けない。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行う。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。受付を止めているあいだは、叙任をしない。
 - これまでに叙任した人は 0 人で、騎士の名簿に騎士はいない。
 - 2026-12-15 から、叙任の願い出では、訂正を公開した日も様式で受ける。GitHub の公開の API が示すアカウントの作られた日時と、同じアカウントの断った願い出の番号と開いた時刻は、確かめのためだけに使い、残さない。誤りの知らせでは、同じアカウントの前の知らせの番号と開いた時刻を、同じく使って残さない（[叙任の規程](./knighting.md)「参加のハードルの続き」、[個人情報の取り扱い](./privacy.md)「誤りの知らせで扱うもの」）。
 - 年齢・住んでいる国・本名を確かめる書類を取らない。年齢・住んでいる国・願い出のときにいる国・国籍は、様式の誓いによる本人の申告で受ける。国籍は、受付に戻ったあと、日本の国籍の書類による確かめの形でだけ書類を見て、書類も画像も残さない。
@@ -2907,7 +2953,7 @@ Source: https://nusquama.vercel.app/policies/legality.html
 ### 電気通信事業（電気通信事業法第164条）
 
 - **要件の要旨**：電気通信役務（電気通信設備を用いて他人の通信を媒介し、その他電気通信設備を他人の通信の用に供すること）を、他人の需要に応ずるために提供する事業が、電気通信事業である（第2条第3号・第4号）。営む者は、登録（第9条）か届出（第16条第1項）をする。ただし、他人の通信を媒介する役務以外の役務を、電気通信回線設備を設置することなく提供する事業には、この法律の規定は、第164条第3項が挙げるものを除いて適用しない（第164条第1項第3号）。
-- **ヌスクァマの事実**：願い出・求め・知らせを、GitHub の issue で受ける。サイトは Vercel が配信する。運営者は電気通信回線設備を設置せず、利用者どうしの通信を媒介しない。issue は公開の書き込みで、特定の相手に宛てた通信を運ぶものではない。総務大臣の指定は受けていない。
+- **ヌスクァマの事実**：求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。サイトは Vercel が配信する。運営者は電気通信回線設備を設置せず、利用者どうしの通信を媒介しない。issue は公開の書き込みで、特定の相手に宛てた通信を運ぶものではない。総務大臣の指定は受けていない。
 - **当てはまらない理由**：issue を受けることが「他人の通信の用に供する」に当たるとしても、媒介ではなく、回線設備も設置しないので、第164条第1項第3号の事業に当たり、届出の規定は適用されないと考える。設備を他人の通信の用に供しているのは GitHub で、運営者ではないとも考えられる。総務省の参入マニュアルは、自らの情報だけを発信するサイトと問合せの受付を、事業に当たらないとする。
 - **保つための決め**：[削除・訂正・辞退の求め](./requests.md)「求め方」（窓口は GitHub だけ）。
 
@@ -2972,7 +3018,7 @@ Source: https://nusquama.vercel.app/policies/legality.html
 - **名や形を替えること**：同条は形と名称を問わない。騎士の呼び名の名や、贈る形を替えても、授けることから外れるとは、条文からは決まらない。ヌスクァマが人に贈るのは騎士の呼び名だけで、ほかの称号・位・勲章・記章・証書・国籍は贈らない（[叙任の規程](./knighting.md)「叙任とは」）。
 - **使うこと**：同条の使う者の罰は、罰金（ammenda）だけである。1981 年法律第 689 号第 32 条第 1 項は、罰金だけを定める違反を罪でなくし、行政上の制裁に替えた。同条は 1981-12-15 から効いている（Normattiva）。同条第 2 項・第 3 項の例外にも、同法第 34 条の除外の一覧にも、1951 年法律第 178 号は当たらない。条文の上では、使うことは 1981 年から罪ではなく、行政上の違反である。運営者は、2026-11-15 に利用者が決めた厳しい読み方（刑罰の罰金が残るものとして扱う）を変えない（「日本の外の法令」）。軽いほうの読みに拠って、受付を開かないためである。
 - **イタリアの中の罪**：刑法典第 6 条第 2 項は、罪となる行いの全部か一部がイタリアで起きたとき、または結果がイタリアで起きたとき、罪をイタリアで犯したものとする。
-- **オンラインであること**：願い出・記録・騎士の名簿は、すべてオンラインで行う。受付に戻ったあとは、授けることは、日本の国内で会って話をする確かめの場で、日本にいる運営者が、日本にいる日本の国籍の人に、騎士の呼び名を口で贈る形で行う（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。規程・願い出の issue・騎士の名簿はインターネットの上にあり、イタリアからも読める。叙任を受ける人は、願い出のときに日本にいる。破毀院検事総局の管轄の指針は、インターネットの名誉毀損を、第三者が読んだ時と所で成り立つ結果の罪とする判例と、情報システムへの接続では、サーバーの所在ではなく接続した所を罪の所とする合同部の判断を挙げる（[点検の記録](https://github.com/cpsbvbng26-dotcom/nusquama/blob/main/docs/legal-audit-2026-11-12.md)「2026-11-26：イタリアの法令で、授けることがどこまで罪になるか」）。名誉毀損の罪は、多くの人に伝えることを要件に持つ。授けることの罰は、受ける人に伝わることも、第三者が読むことも、要件に書いていない。イタリアから名簿が読めることが、授けることの行いの一部か結果に当たるかは、条文からも、取り寄せた指針からも決まらない。授けることをオンラインでした罪の所を決めたイタリアの裁判所の判断は、見つけていない。会った場で授けても、授ける行いは日本の中で起き、授けるのも受けるのも日本にいる人である。それでも、イタリアから名簿が読めることが結果に当たるかの一点は、会って授けることでは決まらない。第 7 条第 5 号と第 8 条の点も、授ける所が会った場に替わることで決まるのではない。受付に戻すために要る確かめの行は、変えない。
+- **オンラインであること**：記録と騎士の名簿は、オンラインで行う。2026-11-30 から、叙任の願い出を GitHub の issue では受けない。受付に戻ったあとは、授けることは、日本の国内で会って話をする確かめの場で、日本にいる運営者が、日本にいる日本の国籍の人に、騎士の呼び名を口で贈る形で行う（[叙任の規程](./knighting.md)「叙任とは」「会って話をする確かめ」）。規程・願い出の issue・騎士の名簿はインターネットの上にあり、イタリアからも読める。叙任を受ける人は、願い出のときに日本にいる。破毀院検事総局の管轄の指針は、インターネットの名誉毀損を、第三者が読んだ時と所で成り立つ結果の罪とする判例と、情報システムへの接続では、サーバーの所在ではなく接続した所を罪の所とする合同部の判断を挙げる（[点検の記録](https://github.com/cpsbvbng26-dotcom/nusquama/blob/main/docs/legal-audit-2026-11-12.md)「2026-11-26：イタリアの法令で、授けることがどこまで罪になるか」）。名誉毀損の罪は、多くの人に伝えることを要件に持つ。授けることの罰は、受ける人に伝わることも、第三者が読むことも、要件に書いていない。イタリアから名簿が読めることが、授けることの行いの一部か結果に当たるかは、条文からも、取り寄せた指針からも決まらない。授けることをオンラインでした罪の所を決めたイタリアの裁判所の判断は、見つけていない。会った場で授けても、授ける行いは日本の中で起き、授けるのも受けるのも日本にいる人である。それでも、イタリアから名簿が読めることが結果に当たるかの一点は、会って授けることでは決まらない。第 7 条第 5 号と第 8 条の点も、授ける所が会った場に替わることで決まるのではない。受付に戻すために要る確かめの行は、変えない。
 - **イタリアの国民が国外でした罪**：刑法典第 9 条第 1 項は、下限が三年以上の拘禁刑の罪などに限る。授けた者の罰の下限は六月で、届かない。
 - **外国人が国外でした罪**：同第 10 条第 1 項は国やイタリアの国民を害する罪で下限が一年以上の拘禁刑のものに、同条第 2 項は下限が三年以上のものに限り、どちらもイタリアにいることと請求などを要する。授けた者の罰の下限は六月で、どちらにも届かない。
 - **特別の法律が定める罪**：同第 7 条第 5 号は、特別の法律がイタリアの刑法の適用を定める罪を、国外でした国民にも外国人にも及ぼす。1951 年法律第 178 号第 8 条の終わりの段落は、「secondo e terzo comma」が国外で授けたときにも当たるとする。Normattiva の頁の段落で数えると、挙げるのは使う者の罰と判決の公示で、授けた者の罰の段落を挙げていない。官報の原文の段落は確かめていない。2026-11-26 に官報の頁を取り寄せたが、読み込みの頁だけが返った。この段落が第 7 条第 5 号の特別の法律に当たり、授けた者に及ぶかは、条文からは決まらない。
@@ -3182,7 +3228,7 @@ Knighting does not confer a decoration, honour or rank of knighthood (including 
 The titles are used only inside the kingdom.
 Inside the kingdom means this repository, the site, and the articles and posts the operator wrote to introduce Nusquama (listed in the [README](../README.md), in Japanese, under "ほかの場所").
 Nusquama makes and hands out no physical decorations, insignia, uniforms or certificates.
-Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). While applications are paused, no one is knighted.
+Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). While applications are paused, no one is knighted.
 The titles must not be used in a way that could be mistaken for an official post, court rank, decoration, academic degree or any other title set by law.
 Nusquama's titles must not be written on a CV, a paper, a business card, an official document, in commerce or in advertising.
 From 2026-11-22, the name of knight is used only in connection with Nusquama.
@@ -3272,6 +3318,9 @@ Notice: in applications for knighting after reopening, the operator checks that 
 
 The notice below was shown on 2026-11-30. The owner asked for it on 2026-11-30 and also decided that knighting is done at the meeting. Claude decided the details.
 Notice: in applications for knighting after reopening, the operator meets the applicant in Japan and checks by talking in person, and, when the check succeeds, knights the applicant there by giving the name of knight by word of mouth. It takes effect on the later of the day applications reopen and 2026-12-15. While applications are paused, this check is not carried out and no one is knighted. Four things are checked: a screen signed in to the applicant's account, the original of the certificate seen in the document check, an explanation of the correction, and that the ticks on the oaths are the applicant's own; the applicant is knighted only when all four are checked and every other condition and the document check are recorded. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent. The meeting is in Japan, in a public place where other people are around, only between 10:00 and 17:00 Japan time. The date and place are agreed only in a private repository that the operator creates for each application and to which only the applicant's account is invited; it is deleted within 7 days after the meeting, and in any case within 30 days of its creation. Email and telephone are not used, and no contact details, real name, address or identity document are asked for. No photograph, video or sound is recorded. No money or goods change hands, and each pays their own way. Within 7 days after the meeting, the operator records in the application issue one line, whether the check succeeded and its date, and, when the applicant was knighted, the knighting comment, and adds the row to the roll. The date of knighting on the roll is the day of the meeting. An application whose check was not confirmed is declined. The existing rows of the roll of knights do not change, and no knight is asked to meet ([Rules on Knighting](./knighting.en.md), "Meeting and talking in person"; shown on 2026-11-30).
+The two rules below were also shown on 2026-11-30. The owner asked for both on 2026-11-30, and Claude decided them.
+Notice: after applications reopen as well, only people whom the operator already knows outside the internet, in a way that breaks no law, are knighted. Acquaintance only online does not count. While applications are paused, there is no case in which this condition applies ([Rules on Knighting](./knighting.en.md), "A real, lawful connection").
+From 2026-11-30, applications for knighting are not received in GitHub issues. This stays the same after applications reopen. After applications reopen, the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll of knights, and writes it up as an article in the gazette. Applications are paused, so this rule taking effect does not change who can apply ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").
 
 No change will ever create a fee.
 When the King can no longer keep the country, the country may be frozen without notice ([Institutions](../INSTITUTIONS.en.md), "Freezing"). While it is frozen, the roll, the errata and the rules stay public, and requests for removal, correction and withdrawal are answered as far as possible.
@@ -3295,7 +3344,7 @@ This does not take away the right of a consumer, or of a person outside Japan, t
 
 ## GitHub's and Vercel's terms
 
-Nusquama runs on two services in the United States. Applications and requests are received in GitHub issues, and the site is served by Vercel.
+Nusquama runs on two services in the United States. Requests are received in GitHub issues (from 2026-11-30, applications for knighting are not received in issues), and the site is served by Vercel.
 Their own terms apply alongside these terms. These terms do not bind GitHub or Vercel, and a dispute with either follows its own terms.
 Their terms were read at their sources on 2026-11-09: GitHub's [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (effective 2026-04-27), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) (effective 2026-04-27); Vercel's [Terms of Service](https://vercel.com/legal/terms) (last updated 2026-10-19), [Acceptable Use Policy](https://vercel.com/legal/acceptable-use-policy) (last updated 2026-04-21) and [Privacy Notice](https://vercel.com/legal/privacy-notice) (last updated 2026-06-01).
 What they say that matters to people who use Nusquama:
@@ -3320,7 +3369,7 @@ Source: https://nusquama.vercel.app/policies/disclaimer.en.html
 
 # Disclaimer
 
-Last updated: 2026-11-14.
+Last updated: 2026-11-30.
 
 This is an English translation. The [Japanese version](./disclaimer.md) governs; if the two differ, the Japanese version applies.
 
@@ -3374,7 +3423,7 @@ The pages of Nusquama do not link to the operator's research pages, and the rese
 
 ## Applications for knighting
 
-Applications for knighting are received as public issues.
+From 2026-11-30, applications for knighting are not received in GitHub issues ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").
 The operator does not vouch that the correction described in an application is right.
 A name on the roll does not mean the operator recommends that person's correction, research or character.
 
@@ -3438,7 +3487,9 @@ The site is served by Vercel (United States). To serve it, Vercel may process an
 
 ## What an application for knighthood involves
 
-Applications for knighthood are meant to be received as public issues on GitHub (United States).
+Applications for knighthood were meant to be received as public issues on GitHub (United States).
+From 2026-11-30, applications for knighthood are not received in issues. This stays the same after applications reopen ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").
+What is handled when, after applications reopen, the operator checks the conditions on the operator's side for a person with the connection will be written into this section when applications reopen. The list below is kept as the form used when applications are received in issues.
 Applications have been paused since 2026-11-12, and no information is now being received through applications for knighthood. While applications are paused, the application form is not offered either ([Rules on Knighting](./knighting.en.md), "Pause in receiving applications").
 Once applications reopen, an application involves:
 
@@ -3634,7 +3685,9 @@ It brings no legal effect, status, privilege or honour.
 Knighting does not confer a decoration, honour or rank of knighthood of any country.
 Knighting is free. It is never given in exchange for money, goods or services (Basic Law, Article 6).
 Knighting issues no document or object, such as a letter of appointment, a certificate or an insignia. It only puts an account name on the roll.
-Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the roll of knights in the repository and on the site.
+Records and the roll of knights are done online. A knighting is recorded on the roll of knights in the repository and on the site, and in the gazette.
+From 2026-11-30, applications for knighting are not received in GitHub issues ("Applications in issues are closed").
+After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted ("A real, lawful connection").
 After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ("Meeting and talking in person"). No one is knighted outside the meeting.
 There is no knighting ceremony. No letter, insignia, certificate or other object is handed over or sent. At the meeting too, nothing is handed over and nothing is received.
 While applications are paused, no one is knighted. Knighting at the meeting takes effect on the later of the day applications reopen and 2026-12-15. Until then, nothing about how knighting is done changes.
@@ -3651,6 +3704,7 @@ From 2026-11-24, the condition in "Never having been outside Japan" is also one 
 From 2026-12-15, the condition in "Holding Japanese nationality" is also one of the added conditions.
 After applications reopen, the condition in "Checking Japanese nationality by document" is also one of the added conditions.
 After applications reopen, the condition in "Meeting and talking in person" is also one of the added conditions.
+After applications reopen, the condition in "A real, lawful connection" is also one of the added conditions.
 From 2026-11-29, the rule in "Countries and regions where knighting would not conform to the law" is also one of the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation" are also among the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation (continued)" are also among the added conditions.
@@ -3678,6 +3732,7 @@ From 2026-12-15, a person under 18 may not apply ("Barriers to participation").
 From 2026-12-15, the correction must fix an error in a text the applicant wrote and published, be made in a place that keeps the earlier version, and have been published at least 180 days before the day the application issue was opened ("Barriers to participation (continued)").
 From 2026-12-15, applications are received only from GitHub accounts created at least 2 years before the day the issue was opened. No application is ever received again from an account whose application was declined ("Barriers to participation (continued)").
 From 2026-12-15, only people who hold Japanese nationality may apply. A person who holds Italian nationality, or the nationality of a country under "Countries that restrict foreign titles", together with Japanese nationality still may not apply ("Holding Japanese nationality").
+After applications reopen as well, only people who have a lawful connection with the operator outside the internet are knighted ("A real, lawful connection").
 
 ## Pause in receiving applications
 
@@ -4012,6 +4067,32 @@ It does not exclude a forged original.
 The handling of an untrue tick, and of showing a forged document or another person's document, does not change (Terms of Use, "What is not allowed").
 The content of the change and the date it takes effect were shown on 2026-11-30 under "Changes and ending" in the Terms of Use.
 
+## A real, lawful connection
+
+After applications reopen as well, only people whom the operator already knows outside the internet, in a way that breaks no law, are knighted.
+These rules call this connection "a real, lawful connection".
+Acquaintance only online is not this connection.
+Meeting in order to make a connection does not count as the connection.
+The meeting of "Meeting and talking in person" does not count as the connection either.
+This condition applies in addition to the conditions of the other sections. None of the conditions is removed, such as Japanese nationality, never having been outside Japan, being 18 or older, or at most one person every 2 years.
+While applications are paused, there is no case in which this condition applies.
+This section does not decide to reopen applications. Reopening still needs the checking row of "Pause in receiving applications".
+The owner asked for this condition on 2026-11-30, and Claude decided it. Nusquama is run by one person, so the people who can be knighted are narrowed to those the operator has known from before.
+
+## Applications in issues are closed
+
+From 2026-11-30, applications for knighting are not received in GitHub issues. This stays the same after applications reopen.
+The form for applications for knighting (`tools/knighting-form.yml`) is not put back in the list of issue forms.
+An application for knighting that arrives in an issue is closed by the automatic check, which replaces its title and body with a note. This stays the same after applications reopen.
+After applications reopen, the operator checks the conditions of these rules on the operator's side for a person with the connection. Only those whose checks are complete are added to the roll of knights and written up as an article in the gazette.
+The details of the checks, and how the conditions tied to issues are read, will be written into these rules when applications reopen.
+The conditions tied to issues are the numbers of days counted from the day the application issue was opened, the day the account was created, earlier and declined applications from the same account, and the ticks on the form. They include the parts of "Checking Japanese nationality by document" and "Meeting and talking in person" that are recorded in the application issue.
+Applications are paused now, so there is no case in which these apply.
+Requests for deletion, correction or withdrawal, and reports of errors, are still received in GitHub issues. Security reports are still received by the steps in SECURITY.md.
+The roll of knights stays in the repository and on the site.
+Turning off the issue feature of the repository itself is a GitHub setting. Claude cannot reach it.
+The owner asked on 2026-11-30 for applications in issues to be closed, and Claude decided it. Once knighting is limited to people with "a real, lawful connection", there is no longer any need to receive applications from the public in open issues.
+
 ## Countries that restrict foreign titles
 
 From 2026-11-22, a person who holds the nationality of any of the 18 countries in the table below may not apply, even if they live in Japan, and even if they also hold another nationality. Claude decided this on 2026-11-12.
@@ -4087,6 +4168,8 @@ Whether use that keeps these three rules falls within what these provisions puni
 ## How to apply
 
 Vercel, which serves the site, and GitHub, which keeps the applications, may use what is placed on them to train AI models. If you are worried about your personal data, do not apply. These uses are described in [Privacy](./privacy.en.md).
+
+From 2026-11-30, applications are not received by the steps of this section ("Applications in issues are closed"). The steps of this section and the fields of the form are kept as the basis for reading them as checks on the operator's side when applications reopen.
 
 1. Once applications reopen, open an issue with the form Application for knighthood (while applications are paused, the form is not offered; "Pause in receiving applications").
 2. Give a public link to the correction, and say what was wrong and how you corrected it.
@@ -4164,6 +4247,8 @@ No knighthood is given for:
 - From 2026-12-15, an application without the tick for "Holding Japanese nationality".
 - After applications reopen, an application whose "Checking Japanese nationality by document" was not confirmed.
 - After applications reopen, an application whose "Meeting and talking in person" was not confirmed.
+- From 2026-11-30, an application for knighting that arrives in a GitHub issue ("Applications in issues are closed").
+- After applications reopen, a person who has no "real, lawful connection" with the operator.
 
 When declining, the operator writes only one fixed sentence in the issue ("This does not meet the conditions for knighting."), and comments on no one. The issue is deleted if the applicant asks.
 From 2026-12-15, the issue of a declined application gets the label 断った (declined). No application for knighting is ever received again from that account ("Barriers to participation (continued)").
@@ -4174,6 +4259,7 @@ An application closed during the pause, and an application declined only because
 Those knighted are entered on the [roll of knights](../KNIGHTS.en.md) in the order of their knighting.
 On knighting, the operator posts a comment on the application issue with a link to the row of the roll, and closes the issue as completed.
 After applications reopen, after knighting at the meeting, the operator posts this comment and adds the row to the roll within 7 days after the day of the meeting. The date of knighting on the roll is the day of the meeting ("Meeting and talking in person").
+After applications reopen, the operator adds to the roll only those whose checks are complete, and writes it up as an article in the gazette ("Applications in issues are closed").
 There is only one rank, "knight", with nothing above or below it (Basic Law, Article 7).
 The roll gives each knight by account name only. A knight is called "Knight" followed by the account name, with no other title or adornment added.
 
@@ -4636,7 +4722,7 @@ The analysis below rests on the following facts. Each can be checked in the publ
 - From 2026-12-15, it accepts no applications from people under 18 either ([Rules on Knighting](./knighting.en.md), "Barriers to participation").
 - From 2026-11-24, it accepts applications only from people who have never been outside Japan since birth. Never having been outside Japan is taken from the applicant's own declaration, by a tick in the form, and no passport, document, date or country visited is asked for ([Rules on Knighting](./knighting.en.md), "Never having been outside Japan").
 - From 2026-12-15, it accepts applications only from people who hold Japanese nationality. Holding Japanese nationality is taken from the applicant's own declaration, by a tick in the form, and in the application issue no passport, family register, certificate of residence or other document is asked for ([Rules on Knighting](./knighting.en.md), "Holding Japanese nationality"). After applications reopen, a check in which the operator looks at an image of a family register certificate is added to it ([Rules on Knighting](./knighting.en.md), "Checking Japanese nationality by document").
-- Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person", in a public place in Japan where other people are around, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). While applications are paused, no one is knighted.
+- Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person", in a public place in Japan where other people are around, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). While applications are paused, no one is knighted.
 - The number of people ever knighted is 0, and there is no knight on the roll.
 - From 2026-12-15, an application for knighting also gives, in the form, the day the correction was published. The time the account was created, as shown by GitHub's public API, and the numbers and times of opening of declined applications from the same account are used only for the check, and are not kept. For an error report, the numbers and times of opening of earlier reports from the same account are likewise used and not kept ([Rules on Knighting](./knighting.en.md), "Barriers to participation (continued)"; [Privacy](./privacy.en.md), "What a report of a mistake involves").
 - It collects no documents to check age, country of residence or real name. Age, country of residence, the country the applicant is in when applying, and nationality are taken from the applicant's own declaration, made by ticking the oaths in the form. For nationality, a document is looked at only after applications reopen, in the form of the document check of Japanese nationality, and neither the document nor the image is kept.
@@ -4761,7 +4847,7 @@ The analysis below rests on the following facts. Each can be checked in the publ
 ### Telecommunications business (Telecommunications Business Act, Article 164)
 
 - **Elements, in summary**: a telecommunications business is a business providing, to meet the demand of others, a telecommunications service, that is, relaying others' communications with telecommunications equipment or otherwise making such equipment available for others' communications (Article 2, items 3 and 4). Whoever runs one registers (Article 9) or notifies (Article 16(1)). But the Act does not apply, except for the provisions listed in Article 164(3), to a business that provides a service other than relaying others' communications without installing telecommunications circuit facilities (Article 164(1), item 3).
-- **Nusquama's facts**: applications, requests and reports are received in GitHub issues. Vercel serves the site. The operator installs no telecommunications circuit facilities and relays no communications between users; an issue is a public post, not a communication carried to a particular recipient. The operator has not been designated by the Minister.
+- **Nusquama's facts**: requests and reports are received in GitHub issues (from 2026-11-30, applications for knighting are not received in issues). Vercel serves the site. The operator installs no telecommunications circuit facilities and relays no communications between users; an issue is a public post, not a communication carried to a particular recipient. The operator has not been designated by the Minister.
 - **Why the law does not apply**: even if receiving issues were "making equipment available for others' communications", it is not relaying and no circuit facilities are installed, so it would be a business under Article 164(1), item 3, to which the notification provisions do not apply. It can also be said that GitHub, not the operator, makes the equipment available. The Ministry's entry manual (supplement) treats a website that sends only its own information, and a form receiving inquiries, as not a telecommunications business (see the review record).
 - **Rules that keep this true**: [Requests](./requests.en.md), "How to ask" (GitHub is the only channel).
 
@@ -4826,7 +4912,7 @@ On 2026-11-26, the number of people ever knighted is 0. Applications for knighti
 - **Changing the name or form**: the article does not ask about form or name. Whether changing the name of knight, or the form in which it is given, takes it outside conferring is not settled by the text. What Nusquama gives to people is only the name of knight; it gives no other title, rank, decoration, insignia, certificate or nationality ([Rules on Knighting](./knighting.en.md), "What knighting is").
 - **Using**: the article punishes use only with a fine (ammenda). Article 32(1) of Law No. 689 of 1981 takes offences punished only by a fine out of criminal law and replaces the penalty with an administrative sanction. That article has applied since 1981-12-15 (Normattiva). Law No. 178 of 1951 falls neither under the exceptions in paragraphs 2 and 3 of that article nor in the list of exclusions in Article 34 of the same law. On the texts, use has not been a crime since 1981, but an administrative violation. The operator keeps the stricter reading decided by the owner on 2026-11-15 (treating the criminal fine as remaining) ("Laws outside Japan"), so as not to open applications on the lighter reading.
 - **Crimes in Italy**: Article 6(2) of the Penal Code treats a crime as committed in Italy when the act that constitutes it occurred there in whole or in part, or its result occurred there.
-- **Being online**: applications, records and the roll of knights are all done online. After applications reopen, conferring is done at the meeting of "Meeting and talking in person" in Japan, by the operator, in Japan, giving the name of knight by word of mouth to a Japanese national in Japan ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). The rules, the application issues and the roll of knights are on the internet and can be read from Italy. The person knighted is in Japan when applying. The guidance of the Procura generale of the Court of Cassation on territorial competence cites case law that treats defamation on the internet as an offence of result, completed when and where third persons perceive it, and a ruling of the joint chambers that, for access to a computer system, places the offence where the person connects, not where the server is ([legal review](https://github.com/cpsbvbng26-dotcom/nusquama/blob/main/docs/legal-audit-2026-11-12.md), "2026-11-26：イタリアの法令で、授けることがどこまで罪になるか"). Defamation has communication to several persons among its elements. The penalty for conferring names neither reaching the recipient nor being read by third persons as an element. Whether the roll being readable from Italy is part of the act of conferring, or its result, is settled neither by the text nor by the fetched guidance. No ruling of an Italian court that settles where an online conferral is committed has been found. Even when conferring is done at the meeting, the act of conferring takes place in Japan, and both the one who confers and the one who receives are in Japan. Still, the one point of whether the roll being readable from Italy is a result is not settled by conferring in person. Nor are the points of Article 7, item 5, and Article 8 settled by the place of conferring becoming the meeting. The row of checks required for reopening does not change.
+- **Being online**: records and the roll of knights are done online, and from 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, conferring is done at the meeting of "Meeting and talking in person" in Japan, by the operator, in Japan, giving the name of knight by word of mouth to a Japanese national in Japan ([Rules on Knighting](./knighting.en.md), "What knighting is" and "Meeting and talking in person"). The rules, the application issues and the roll of knights are on the internet and can be read from Italy. The person knighted is in Japan when applying. The guidance of the Procura generale of the Court of Cassation on territorial competence cites case law that treats defamation on the internet as an offence of result, completed when and where third persons perceive it, and a ruling of the joint chambers that, for access to a computer system, places the offence where the person connects, not where the server is ([legal review](https://github.com/cpsbvbng26-dotcom/nusquama/blob/main/docs/legal-audit-2026-11-12.md), "2026-11-26：イタリアの法令で、授けることがどこまで罪になるか"). Defamation has communication to several persons among its elements. The penalty for conferring names neither reaching the recipient nor being read by third persons as an element. Whether the roll being readable from Italy is part of the act of conferring, or its result, is settled neither by the text nor by the fetched guidance. No ruling of an Italian court that settles where an online conferral is committed has been found. Even when conferring is done at the meeting, the act of conferring takes place in Japan, and both the one who confers and the one who receives are in Japan. Still, the one point of whether the roll being readable from Italy is a result is not settled by conferring in person. Nor are the points of Article 7, item 5, and Article 8 settled by the place of conferring becoming the meeting. The row of checks required for reopening does not change.
 - **Crimes by Italian citizens abroad**: Article 9(1) of the Penal Code is limited to crimes with a minimum of at least three years of imprisonment, among others. The minimum for conferring is six months, which does not reach it.
 - **Crimes by foreigners abroad**: Article 10(1) is limited to crimes against the State or an Italian citizen with a minimum of at least one year of imprisonment, and Article 10(2) to crimes with a minimum of at least three years; both also require presence in Italy and a request or similar. The minimum for conferring is six months, which reaches neither.
 - **Crimes set by special laws**: Article 7, item 5 extends Italian criminal law to citizens and foreigners abroad for crimes for which special laws provide that Italian criminal law applies. The last paragraph of Article 8 of Law No. 178 says that the "secondo e terzo comma" apply also when the conferral took place abroad. Counting the paragraphs on the Normattiva page, it names the penalty for use and the publication of the judgment, not the paragraph with the penalty for conferring. The paragraphs of the original in the Gazzetta Ufficiale have not been checked: the Gazzetta's page fetched on 2026-11-26 returned only a loading page. Whether this paragraph is a special law under Article 7, item 5 that reaches the one who confers is not settled by the text.
@@ -5608,7 +5694,8 @@ On the day of a commemorative issue, the King reads again the mistakes so far, c
 
 ## The form of knighting
 
-Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the [roll of knights](KNIGHTS.en.md).
+Records and the roll of knights are done online. A knighting is recorded on the [roll of knights](KNIGHTS.en.md) and in the gazette.
+From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted, after checks on the operator's side ([Rules on Knighting](policies/knighting.en.md), "A real, lawful connection" and "Applications in issues are closed").
 After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ([Rules on Knighting](policies/knighting.en.md), "Meeting and talking in person"). While applications are paused, no one is knighted.
 There is no knighting ceremony. No letter, badge, certificate or other object is handed over or sent.
 What Nusquama gives to people is only the name of knight ([Rules on Knighting](policies/knighting.en.md), "What knighting is").
@@ -5792,7 +5879,9 @@ Some things will not grow, even in ten years.
 - Applications from people who hold Italian nationality will not be accepted.
 - Applications from people who hold the nationality of a country that restricts accepting foreign titles will not be accepted.
 - From 2026-12-15, applications from people who do not hold Japanese nationality will not be accepted.
-- Applications, records and the roll of knights will not be done outside the online form.
+- Records and the roll of knights will not be done outside the online form.
+- Applications for knighting will not be received in GitHub issues.
+- No one without a lawful connection with the operator outside the internet will be knighted.
 - Knighting will not be done outside the meeting of "Meeting and talking in person".
 
 Some things will go on.
@@ -5819,7 +5908,7 @@ Text and numbers for anyone introducing Nusquama in an article or a post are gat
 
 - In a phrase: a kingdom that is nowhere, whose territory is its mistakes.
 - In a sentence: The Knightly Kingdom of Nusquama is a playful fiction whose domain grows each time its king records one of the King's own mistakes in the errata.
-- In a paragraph: Nusquama is a fictional kingdom named from the Latin nusquam ("nowhere"). Its only king, Nemo I, Knight-King, records the King's own mistakes with dates and never erases them. The number of recorded mistakes is the kingdom's domain. A person who has publicly corrected one of their own mistakes can be put on the roll of knights, free of charge, only if they meet the conditions of the Rules on Knighting. Applications have been paused since 2026-11-12, and no date for reopening has been set. If they reopen, only people aged 16 or over who live in Japan and are in Japan when they apply may apply. People who hold Italian nationality, or the nationality of a country that restricts accepting foreign titles, may not apply. From 2026-11-24, only people who have never been outside Japan since birth may apply. From 2026-12-15, only people who hold Japanese nationality may apply. Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over. The titles have no legal effect, and no money changes hands. From 2026-12-15, even once applications reopen, only people aged 18 or over may apply, and at most 1 person is knighted a year. Because Nusquama is run by one individual, its barriers to participation are set extremely high. From the same day, at most 1 person is knighted in 2 years; the correction must fix an error in a text the applicant wrote, be made in a place that keeps the earlier version and have been published at least 180 days earlier; the account must have been created at least 2 years earlier; and no application is ever received again from an account whose application was declined.
+- In a paragraph: Nusquama is a fictional kingdom named from the Latin nusquam ("nowhere"). Its only king, Nemo I, Knight-King, records the King's own mistakes with dates and never erases them. The number of recorded mistakes is the kingdom's domain. A person who has publicly corrected one of their own mistakes can be put on the roll of knights, free of charge, only if they meet the conditions of the Rules on Knighting. Applications have been paused since 2026-11-12, and no date for reopening has been set. If they reopen, only people aged 16 or over who live in Japan and are in Japan when they apply may apply. People who hold Italian nationality, or the nationality of a country that restricts accepting foreign titles, may not apply. From 2026-11-24, only people who have never been outside Japan since birth may apply. From 2026-12-15, only people who hold Japanese nationality may apply. Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over. The titles have no legal effect, and no money changes hands. From 2026-12-15, even once applications reopen, only people aged 18 or over may apply, and at most 1 person is knighted a year. Because Nusquama is run by one individual, its barriers to participation are set extremely high. From the same day, at most 1 person is knighted in 2 years; the correction must fix an error in a text the applicant wrote, be made in a place that keeps the earlier version and have been published at least 180 days earlier; the account must have been created at least 2 years earlier; and no application is ever received again from an account whose application was declined.
 
 ## Sentences to add
 
@@ -5855,7 +5944,7 @@ To the operator of ○○: this is Nemo I, Knight-King of Nusquama. Nusquama is 
 
 Text for introducing Nusquama in English on micronation wikis and forums. Its first sentence says that Nusquama is fiction.
 
-This is a work of fiction, written for entertainment. The Knightly Kingdom of Nusquama (Regnum Nusquamae) is a fictional micronation whose founding was declared on 7 November 2026. It is not a state: it claims no territory and no sovereignty, and it seeks no recognition as a state. Its only king, Nemo I, Knight-King, records the King's own mistakes in the errata with dates and never erases them. Each recorded mistake adds one parcel to the kingdom's domain. Anyone who has publicly corrected one of their own mistakes can be put on the roll of knights free of charge, under the Rules on Knighting. Applications have been paused since 2026-11-12, and no date for reopening has been set. From 2026-11-22, only people who live in Japan and are in Japan when they apply may apply. People who hold Italian nationality may not apply, even if they also hold another nationality, and nor may people who hold the nationality of a country that restricts accepting foreign titles. From 2026-11-24, only people who have never been outside Japan since birth may apply. From 2026-12-15, only people who hold Japanese nationality may apply. Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over. Knighting presumes a person of good sense who treats the title as play. The titles have no legal effect and are used only within the kingdom. Exchanges with other nations are limited to greetings and links to each other's pages: Nusquama makes no treaties, gives no titles in exchange, and handles no money. Because Nusquama is run by one individual, its barriers to participation are set extremely high. From 2026-12-15, no new offer of exchange is received.
+This is a work of fiction, written for entertainment. The Knightly Kingdom of Nusquama (Regnum Nusquamae) is a fictional micronation whose founding was declared on 7 November 2026. It is not a state: it claims no territory and no sovereignty, and it seeks no recognition as a state. Its only king, Nemo I, Knight-King, records the King's own mistakes in the errata with dates and never erases them. Each recorded mistake adds one parcel to the kingdom's domain. Anyone who has publicly corrected one of their own mistakes can be put on the roll of knights free of charge, under the Rules on Knighting. Applications have been paused since 2026-11-12, and no date for reopening has been set. From 2026-11-22, only people who live in Japan and are in Japan when they apply may apply. People who hold Italian nationality may not apply, even if they also hold another nationality, and nor may people who hold the nationality of a country that restricts accepting foreign titles. From 2026-11-24, only people who have never been outside Japan since birth may apply. From 2026-12-15, only people who hold Japanese nationality may apply. Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over. Knighting presumes a person of good sense who treats the title as play. The titles have no legal effect and are used only within the kingdom. Exchanges with other nations are limited to greetings and links to each other's pages: Nusquama makes no treaties, gives no titles in exchange, and handles no money. Because Nusquama is run by one individual, its barriers to participation are set extremely high. From 2026-12-15, no new offer of exchange is received.
 
 ## Terms used in the micronation community
 
@@ -6057,7 +6146,7 @@ Where this statement says "at present", it means as of the date this page was la
 ## Article 8 (Knighting, and the countries and regions where knighting is not given)
 
 1. At present, applications for knighting are not received; they have not been received since 2026-11-12. At present, no date for reopening has been set ([Rules on Knighting](policies/knighting.en.md), "Pause in receiving applications").
-2. From 2026-11-22, only people who live in Japan and are in Japan when they apply may apply (Rules on Knighting, "Who may apply"). From 2026-11-24, only people who have never been outside Japan since birth may apply (Rules on Knighting, "Never having been outside Japan"). From 2026-12-15, only people who hold Japanese nationality may apply (Rules on Knighting, "Holding Japanese nationality"). Applications, records and the roll of knights are all done online (Rules on Knighting, "What knighting is"). After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over (Rules on Knighting, "Meeting and talking in person").
+2. From 2026-11-22, only people who live in Japan and are in Japan when they apply may apply (Rules on Knighting, "Who may apply"). From 2026-11-24, only people who have never been outside Japan since birth may apply (Rules on Knighting, "Never having been outside Japan"). From 2026-12-15, only people who hold Japanese nationality may apply (Rules on Knighting, "Holding Japanese nationality"). Records and the roll of knights are done online (Rules on Knighting, "What knighting is"). From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over (Rules on Knighting, "Meeting and talking in person").
 3. From 2026-11-22, people who hold the nationality of a country that the Rules on Knighting exclude by nationality may not apply, even if they live in Japan, and even if they also hold another nationality. At present the countries excluded by nationality number 19: Italy, and the 18 countries in the table under "Countries that restrict foreign titles" in the Rules on Knighting. Beyond the countries in the table, a person whose country of nationality has a law of any of the three types in that section may not apply either.
 4. In addition, from 2026-11-29, people who hold the nationality of, live in, or are in when applying, a country or region where the operator has judged that knighting would not conform to the law of that country or region may not apply either, and are not knighted. When the operator so judges, the country or region and the reason are added to the Rules on Knighting (Rules on Knighting, "Countries and regions where knighting would not conform to the law").
 5. The number of countries and regions where knighting is not given may grow as laws change or as the operator judges.
@@ -6074,7 +6163,7 @@ Where this statement says "at present", it means as of the date this page was la
 
 1. Personal data is handled as set out in [Privacy](policies/privacy.en.md).
 2. Real names, addresses, affiliations and contact details are not asked for.
-3. Applications for knighting and reports of mistakes are received as public issues on GitHub (United States).
+3. Reports of mistakes are received as public issues on GitHub (United States). From 2026-11-30, applications for knighting are not received in issues (Rules on Knighting, "Applications in issues are closed").
 4. A person under 16 may not apply for knighting.
 5. From 2026-12-15, a person under 18 may not apply for knighting either ([Rules on Knighting](policies/knighting.en.md), "Barriers to participation").
 
