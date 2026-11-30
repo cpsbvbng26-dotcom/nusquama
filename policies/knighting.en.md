@@ -11,7 +11,9 @@ It brings no legal effect, status, privilege or honour.
 Knighting does not confer a decoration, honour or rank of knighthood of any country.
 Knighting is free. It is never given in exchange for money, goods or services (Basic Law, Article 6).
 Knighting issues no document or object, such as a letter of appointment, a certificate or an insignia. It only puts an account name on the roll.
-Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the roll of knights in the repository and on the site.
+Records and the roll of knights are done online. A knighting is recorded on the roll of knights in the repository and on the site, and in the gazette.
+From 2026-11-30, applications for knighting are not received in GitHub issues ("Applications in issues are closed").
+After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted ("A real, lawful connection").
 After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ("Meeting and talking in person"). No one is knighted outside the meeting.
 There is no knighting ceremony. No letter, insignia, certificate or other object is handed over or sent. At the meeting too, nothing is handed over and nothing is received.
 While applications are paused, no one is knighted. Knighting at the meeting takes effect on the later of the day applications reopen and 2026-12-15. Until then, nothing about how knighting is done changes.
@@ -28,6 +30,7 @@ From 2026-11-24, the condition in "Never having been outside Japan" is also one 
 From 2026-12-15, the condition in "Holding Japanese nationality" is also one of the added conditions.
 After applications reopen, the condition in "Checking Japanese nationality by document" is also one of the added conditions.
 After applications reopen, the condition in "Meeting and talking in person" is also one of the added conditions.
+After applications reopen, the condition in "A real, lawful connection" is also one of the added conditions.
 From 2026-11-29, the rule in "Countries and regions where knighting would not conform to the law" is also one of the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation" are also among the added conditions.
 From 2026-12-15, the conditions in "Barriers to participation (continued)" are also among the added conditions.
@@ -55,6 +58,7 @@ From 2026-12-15, a person under 18 may not apply ("Barriers to participation").
 From 2026-12-15, the correction must fix an error in a text the applicant wrote and published, be made in a place that keeps the earlier version, and have been published at least 180 days before the day the application issue was opened ("Barriers to participation (continued)").
 From 2026-12-15, applications are received only from GitHub accounts created at least 2 years before the day the issue was opened. No application is ever received again from an account whose application was declined ("Barriers to participation (continued)").
 From 2026-12-15, only people who hold Japanese nationality may apply. A person who holds Italian nationality, or the nationality of a country under "Countries that restrict foreign titles", together with Japanese nationality still may not apply ("Holding Japanese nationality").
+After applications reopen as well, only people who have a lawful connection with the operator outside the internet are knighted ("A real, lawful connection").
 
 ## Pause in receiving applications
 
@@ -389,6 +393,32 @@ It does not exclude a forged original.
 The handling of an untrue tick, and of showing a forged document or another person's document, does not change (Terms of Use, "What is not allowed").
 The content of the change and the date it takes effect were shown on 2026-11-30 under "Changes and ending" in the Terms of Use.
 
+## A real, lawful connection
+
+After applications reopen as well, only people whom the operator already knows outside the internet, in a way that breaks no law, are knighted.
+These rules call this connection "a real, lawful connection".
+Acquaintance only online is not this connection.
+Meeting in order to make a connection does not count as the connection.
+The meeting of "Meeting and talking in person" does not count as the connection either.
+This condition applies in addition to the conditions of the other sections. None of the conditions is removed, such as Japanese nationality, never having been outside Japan, being 18 or older, or at most one person every 2 years.
+While applications are paused, there is no case in which this condition applies.
+This section does not decide to reopen applications. Reopening still needs the checking row of "Pause in receiving applications".
+The owner asked for this condition on 2026-11-30, and Claude decided it. Nusquama is run by one person, so the people who can be knighted are narrowed to those the operator has known from before.
+
+## Applications in issues are closed
+
+From 2026-11-30, applications for knighting are not received in GitHub issues. This stays the same after applications reopen.
+The form for applications for knighting (`tools/knighting-form.yml`) is not put back in the list of issue forms.
+An application for knighting that arrives in an issue is closed by the automatic check, which replaces its title and body with a note. This stays the same after applications reopen.
+After applications reopen, the operator checks the conditions of these rules on the operator's side for a person with the connection. Only those whose checks are complete are added to the roll of knights and written up as an article in the gazette.
+The details of the checks, and how the conditions tied to issues are read, will be written into these rules when applications reopen.
+The conditions tied to issues are the numbers of days counted from the day the application issue was opened, the day the account was created, earlier and declined applications from the same account, and the ticks on the form. They include the parts of "Checking Japanese nationality by document" and "Meeting and talking in person" that are recorded in the application issue.
+Applications are paused now, so there is no case in which these apply.
+Requests for deletion, correction or withdrawal, and reports of errors, are still received in GitHub issues. Security reports are still received by the steps in SECURITY.md.
+The roll of knights stays in the repository and on the site.
+Turning off the issue feature of the repository itself is a GitHub setting. Claude cannot reach it.
+The owner asked on 2026-11-30 for applications in issues to be closed, and Claude decided it. Once knighting is limited to people with "a real, lawful connection", there is no longer any need to receive applications from the public in open issues.
+
 ## Countries that restrict foreign titles
 
 From 2026-11-22, a person who holds the nationality of any of the 18 countries in the table below may not apply, even if they live in Japan, and even if they also hold another nationality. Claude decided this on 2026-11-12.
@@ -464,6 +494,8 @@ Whether use that keeps these three rules falls within what these provisions puni
 ## How to apply
 
 Vercel, which serves the site, and GitHub, which keeps the applications, may use what is placed on them to train AI models. If you are worried about your personal data, do not apply. These uses are described in [Privacy](./privacy.en.md).
+
+From 2026-11-30, applications are not received by the steps of this section ("Applications in issues are closed"). The steps of this section and the fields of the form are kept as the basis for reading them as checks on the operator's side when applications reopen.
 
 1. Once applications reopen, open an issue with the form Application for knighthood (while applications are paused, the form is not offered; "Pause in receiving applications").
 2. Give a public link to the correction, and say what was wrong and how you corrected it.
@@ -541,6 +573,8 @@ No knighthood is given for:
 - From 2026-12-15, an application without the tick for "Holding Japanese nationality".
 - After applications reopen, an application whose "Checking Japanese nationality by document" was not confirmed.
 - After applications reopen, an application whose "Meeting and talking in person" was not confirmed.
+- From 2026-11-30, an application for knighting that arrives in a GitHub issue ("Applications in issues are closed").
+- After applications reopen, a person who has no "real, lawful connection" with the operator.
 
 When declining, the operator writes only one fixed sentence in the issue ("This does not meet the conditions for knighting."), and comments on no one. The issue is deleted if the applicant asks.
 From 2026-12-15, the issue of a declined application gets the label 断った (declined). No application for knighting is ever received again from that account ("Barriers to participation (continued)").
@@ -551,6 +585,7 @@ An application closed during the pause, and an application declined only because
 Those knighted are entered on the [roll of knights](../KNIGHTS.en.md) in the order of their knighting.
 On knighting, the operator posts a comment on the application issue with a link to the row of the roll, and closes the issue as completed.
 After applications reopen, after knighting at the meeting, the operator posts this comment and adds the row to the roll within 7 days after the day of the meeting. The date of knighting on the roll is the day of the meeting ("Meeting and talking in person").
+After applications reopen, the operator adds to the roll only those whose checks are complete, and writes it up as an article in the gazette ("Applications in issues are closed").
 There is only one rank, "knight", with nothing above or below it (Basic Law, Article 7).
 The roll gives each knight by account name only. A knight is called "Knight" followed by the account name, with no other title or adornment added.
 

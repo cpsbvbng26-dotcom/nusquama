@@ -46,7 +46,8 @@ On the day of a commemorative issue, the King reads again the mistakes so far, c
 
 ## The form of knighting
 
-Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the [roll of knights](KNIGHTS.en.md).
+Records and the roll of knights are done online. A knighting is recorded on the [roll of knights](KNIGHTS.en.md) and in the gazette.
+From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted, after checks on the operator's side ([Rules on Knighting](policies/knighting.en.md), "A real, lawful connection" and "Applications in issues are closed").
 After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth ([Rules on Knighting](policies/knighting.en.md), "Meeting and talking in person"). While applications are paused, no one is knighted.
 There is no knighting ceremony. No letter, badge, certificate or other object is handed over or sent.
 What Nusquama gives to people is only the name of knight ([Rules on Knighting](policies/knighting.en.md), "What knighting is").
@@ -230,7 +231,9 @@ Some things will not grow, even in ten years.
 - Applications from people who hold Italian nationality will not be accepted.
 - Applications from people who hold the nationality of a country that restricts accepting foreign titles will not be accepted.
 - From 2026-12-15, applications from people who do not hold Japanese nationality will not be accepted.
-- Applications, records and the roll of knights will not be done outside the online form.
+- Records and the roll of knights will not be done outside the online form.
+- Applications for knighting will not be received in GitHub issues.
+- No one without a lawful connection with the operator outside the internet will be knighted.
 - Knighting will not be done outside the meeting of "Meeting and talking in person".
 
 Some things will go on.
