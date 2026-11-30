@@ -86,6 +86,15 @@ The responsibility for anything a knight, a reader or a third party does against
 Except where the law makes the operator responsible, the operator is not responsible for such acts.
 Those of such acts that come near a law's elements, and the operator's caution, are listed in the [Legality Statement](./legality.en.md), "Acts outside the rules that come near a law's elements".
 
+## Social media
+
+Only social media is run loosely.
+The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.
+Where a social media post and this site differ, this site prevails.
+Social media posts form no part of this site's terms or commitments.
+The looseness concerns only how strictly posts are checked; the law is observed on social media too.
+The owner asked for this on 2026-11-30, and Claude wrote it.
+
 ## How this was made
 
 Nusquama's text, emblem and site were written with Claude Code (Anthropic) at the operator's request.

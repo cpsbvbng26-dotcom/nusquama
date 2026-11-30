@@ -179,6 +179,7 @@ How handling in other countries is prepared for is set out above, under "Providi
 If a leak, loss or damage of personal data occurs that the law requires to be reported, the operator reports it to the Personal Information Protection Commission.
 The persons concerned are then told too, in their application issue or on the page of the roll.
 If the operator's GitHub account is taken over and the roll is altered or erased, this is treated in the same way.
+The report to the Commission is made under Article 26(1) of the Act on the Protection of Personal Information, and the notice to the persons concerned under Article 26(2).
 
 ## Requests for disclosure, correction, suspension of use and deletion
 
