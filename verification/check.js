@@ -1784,7 +1784,7 @@ console.log('\n62. 法令の点検の続き：取り寄せた周辺の文と、�
     const sec = i < 0 ? '' : a.slice(i, j);
     const heads = [...a.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
     /* 2026-11-12 の二度目の見落としの節（67）はこの節のすぐ後に、三度目の見落としの節（68）、五度目の見落としの節（69）、六度目の見落としの節（70）、七度目の見落としの節（71）、八度目の見落としの節（73）、十一度目の見落としの節（74）、公開の頁の書き方の節（76）、十三度目の見落としの節（77）、十四度目の見落としの節（78）、十五度目の見落としの節（79）、十六度目の見落としの節（80）、運営理念・声明の節（81）、形を保って詰める節（82）、名称と商標の節（89）、参加のハードルの節（90）、日本の外に出たことがないことの節（94）、参加の条件を七つ厳しくする節（96）、イタリアの法令で授けることがどこまで罪になるかの節（99）、日本の国籍の書類による確かめの節（100）はその後に置く。並びは一通りに固める。 */
-    if (heads.slice(-29).join('|') !== '2026-11-12 の続き：取り寄せた周辺の文|2026-11-12 の続き：二度目の見落とし|2026-11-12 の続き：三度目の見落とし|2026-11-12 の続き：五度目の見落とし|2026-11-12 の続き：六度目の見落とし|2026-11-12 の続き：七度目の見落とし|2026-11-12 の続き：八度目の見落とし|2026-11-12 の続き：十一度目の見落とし|2026-11-13：公開の頁の書き方|2026-11-13：十三度目の見落とし|2026-11-13：十四度目の見落とし|2026-11-13：十五度目の見落とし|2026-11-13：十六度目の見落とし|2026-11-13：運営理念・声明|2026-11-14：形を保って詰める|2026-11-14：突き合わせの受付|2026-11-15：十八度目の点検|2026-11-15：点検の答え|2026-11-15：自動化を固める|2026-11-18：名称と商標|2026-11-19：参加のハードル|2026-11-23：日本の外に出たことがないこと|2026-11-24：参加の条件を七つ厳しくする|2026-11-26：イタリアの法令で、授けることがどこまで罪になるか|2026-11-26：日本の国籍の書類による確かめ|2026-11-30：会って話をする確かめと、会った場での叙任|調べた法令|取り寄せられなかった文|弁護士の確認') bad.push('記録の節の並び');
+    if (heads.slice(-30).join('|') !== '2026-11-12 の続き：取り寄せた周辺の文|2026-11-12 の続き：二度目の見落とし|2026-11-12 の続き：三度目の見落とし|2026-11-12 の続き：五度目の見落とし|2026-11-12 の続き：六度目の見落とし|2026-11-12 の続き：七度目の見落とし|2026-11-12 の続き：八度目の見落とし|2026-11-12 の続き：十一度目の見落とし|2026-11-13：公開の頁の書き方|2026-11-13：十三度目の見落とし|2026-11-13：十四度目の見落とし|2026-11-13：十五度目の見落とし|2026-11-13：十六度目の見落とし|2026-11-13：運営理念・声明|2026-11-14：形を保って詰める|2026-11-14：突き合わせの受付|2026-11-15：十八度目の点検|2026-11-15：点検の答え|2026-11-15：自動化を固める|2026-11-18：名称と商標|2026-11-19：参加のハードル|2026-11-23：日本の外に出たことがないこと|2026-11-24：参加の条件を七つ厳しくする|2026-11-26：イタリアの法令で、授けることがどこまで罪になるか|2026-11-26：日本の国籍の書類による確かめ|2026-11-30：会って話をする確かめと、会った場での叙任|2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること|調べた法令|取り寄せられなかった文|弁護士の確認') bad.push('記録の節の並び');
     const t0 = sec.indexOf('\n### 確かめ直した表\n'), t1 = sec.indexOf('\n### ', t0 + 5);
     const table = t0 < 0 ? '' : sec.slice(t0, t1);
     const rows = table.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| 箇所 |') && !l.startsWith('| --- |')).map((l) => l.replace(/^\| | \|$/g, '').split(' | '));
@@ -1946,8 +1946,9 @@ console.log('\n63. 叙任の願い出の受付の停止（2026-11-12 から。�
     if (!['PRESENCE_FROM', 'NATIONALITY_FROM', 'PREMISE_FROM', 'FOREIGN_FROM'].every((k) => K[k] === '2026-11-22')) bad.push('改めた規程の効力の日が 2026-11-22 でない');
     /* 停止のあいだは、リンクを開く前に止め、停止を書いて閉じる。決めは記録に拠るときだけ使う。 */
     const src = x['tools/knighting.js'];
-    const ip = src.indexOf('if (paused(opened, reopen)) {'), is = src.indexOf('const result = check(form, opened);');
-    if (!(ip > 0 && is > ip && src.slice(ip, is).includes("state: 'closed', state_reason: 'not_planned'") && src.slice(ip, is).includes('return;'))) bad.push('停止のあいだに、閉じずに確かめに進む');
+    /* 停止の枝は、issue での願い出を閉じる枝（2026-11-30。検査 102）の前で終わる。閉じる枝の文で、停止の枝の閉じ方を数えない。 */
+    const ip = src.indexOf('if (paused(opened, reopen)) {'), ic = src.indexOf('if (issueClosed(opened)) {'), is = src.indexOf('const result = check(form, opened);');
+    if (!(ip > 0 && ic > ip && is > ic && src.slice(ip, ic).includes("state: 'closed', state_reason: 'not_planned'") && src.slice(ip, ic).includes('return;'))) bad.push('停止のあいだに、閉じずに確かめに進む');
     if (!src.includes("const reopen = reopenProblem(REOPEN, record) === null ? REOPEN : null;") || src.indexOf('const reopen = reopenProblem(') > ip) bad.push('受付に戻す決めを、記録に照らさずに使う');
     const c = K.pauseComment ? K.pauseComment() : '';
     if (!(c.startsWith(K.MARK) && c.includes(K.PAUSE_TEXT) && c.includes(K.PAUSE_TEXT_EN) && K.PAUSE_TEXT.includes('授けることに関わるイタリアの法令の一点が、条文からは決まらないためです。') && K.PAUSE_TEXT.includes('受付に戻る日は決めていません。')
@@ -1960,7 +1961,7 @@ console.log('\n63. 叙任の願い出の受付の停止（2026-11-12 から。�
     need('policies/knighting.en.md', ['\n## Pause in receiving applications\n', 'The owner decided this on 2026-11-12.', 'The pause continues from 00:00 on 2026-11-22 (Japan time), and no date for reopening has been set', 'The owner asked on 2026-11-13 for legal risk to be made as small as possible, and Claude decided this.', 'Applications do not reopen merely because a date arrives.', 'Claude decided on 2026-11-13 to tie reopening to a decision recorded in the legal review', '1. Once applications reopen, open an issue']);
     need('policies/terms.md', ['2026-11-12 から、叙任の願い出を受け付けていません（[叙任の規程](./knighting.md)「受付の停止」）。', '2026-11-22 0 時（日本時間）からも、叙任の願い出の受付を止めたままにしています。受付に戻る日は決めていません。授けることに関わるイタリアの法令の一点が、条文からは決まらないためです。受付に戻すときは、戻る日を、叙任の規程とこの頁で、その日より前に示します（2026-11-13 に示しました）。']);
     need('policies/terms.en.md', ['Since 2026-11-12, applications for knighting are not received ([Rules on Knighting](./knighting.en.md), "Pause in receiving applications").', 'From 00:00 on 2026-11-22 (Japan time), applications for knighting have stayed paused, and no date for reopening has been set, because a point of Italian law concerning conferral is not settled by the texts.']);
-    need('README.md', ['2026-11-12 から、願い出の受付を止めています（[叙任の規程](policies/knighting.md)「受付の停止」）。2026-11-22 0 時（日本時間）からも止めたままで、受付に戻る日は決めていません。', '2. 受付に戻ってから、その訂正への公開のリンクを添えて、']);
+    need('README.md', ['2026-11-12 から、願い出の受付を止めています（[叙任の規程](policies/knighting.md)「受付の停止」）。2026-11-22 0 時（日本時間）からも止めたままで、受付に戻る日は決めていません。', '3. 受付に戻ったあと、運営者が規程の条件を運営者の側で確かめ、']);
     need('STORY.md', ['願い出の受付は、2026-11-12 から止めています。受付に戻る日は決めていません。']);
     need('STORY.en.md', ['Applications have been paused since 2026-11-12. No date for reopening has been set.']);
     need('PRESS.md', ['願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。受付に戻ったときも、', '無償で騎士の名簿に載ることができます。願い出の受付は、2026-11-12 から止めており、受付に戻る日は決めていません。']);
@@ -3648,7 +3649,7 @@ console.log('\n78. 受付を止めているあいだ、叙任の願い出の様�
     ['生成した頁に様式へのリンクを戻す', mut('site/policies/knighting.html', '叙任の願い出の様式で issue を開く', '<a href="https://github.com/cpsbvbng26-dotcom/nusquama/issues/new?template=knighting.yml">叙任の願い出</a>の様式で issue を開く')],
     ['ワークフローに本文の環境変数を戻す', mut(WF, '          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}', '          ISSUE_BODY: ${{ github.event.issue.body }}\n          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}')],
     ['自動の確認が様式の一覧から読む', mut(CODE, "const FORM = path.join('tools', 'knighting-form.yml');", "const FORM = path.join('.github', 'ISSUE_TEMPLATE', 'knighting.yml');")],
-    ['個人情報の取り扱いを、いまも受けている文に戻す', mut('policies/privacy.md', '叙任の願い出は、GitHub（米国）の公開の issue で受けるものです。', '叙任の願い出は、GitHub（米国）の公開の issue で受けます。')],
+    ['個人情報の取り扱いを、いまも受けている文に戻す', mut('policies/privacy.md', '叙任の願い出は、GitHub（米国）の公開の issue で受けるものでした。', '叙任の願い出は、GitHub（米国）の公開の issue で受けます。')],
     ['英語の個人情報の取り扱いから届いた願い出の扱いを外す', mut('policies/privacy.en.md', 'The operator copies nothing of what arrived to the roll or anywhere else.', '')],
     ['個人情報の取り扱いから実行の記録の文を外す', mut('policies/privacy.md', '自動の確認は、issue の本文を実行の記録（GitHub Actions のログ）に写しません。', '')],
     ['叙任の規程から様式を置かない文を外す', mut('policies/knighting.md', '受付を止めているあいだは、叙任の願い出の様式を、issue の様式の一覧に置きません。', '')],
@@ -3862,9 +3863,9 @@ console.log('\n79. 様式を通らずに開かれた issue、称号を使う場�
     + IGNORED.length + ' 通り）には GitHub の API に何も送らない。どれも題と本文を記録に写さない', bb.length === 0, bb.join(' / '));
   const bm = (a1, b1) => src0.replace(a1, b1);
   const behaviourBreaks = [
-    ['ラベルのない issue を扱わない', bm("  if (labels.length === 0 && paused(opened, reopen) && formLike(issue, markers)) return 'formlike';\n", '')],
-    ['ほかのラベルの issue も扱う', bm("if (labels.length === 0 && paused(opened, reopen) && formLike(issue, markers)) return 'formlike';", "if (paused(opened, reopen) && formLike(issue, markers)) return 'formlike';")],
-    ['停止の前の issue も扱う', bm("if (labels.length === 0 && paused(opened, reopen) && formLike(issue, markers)) return 'formlike';", "if (labels.length === 0 && formLike(issue, markers)) return 'formlike';")],
+    ['ラベルのない issue を扱わない', bm("  if (labels.length === 0 && (paused(opened, reopen) || issueClosed(opened)) && formLike(issue, markers)) return 'formlike';\n", '')],
+    ['ほかのラベルの issue も扱う', bm("if (labels.length === 0 && (paused(opened, reopen) || issueClosed(opened)) && formLike(issue, markers)) return 'formlike';", "if ((paused(opened, reopen) || issueClosed(opened)) && formLike(issue, markers)) return 'formlike';")],
+    ['停止の前の issue も扱う', bm("if (labels.length === 0 && (paused(opened, reopen) || issueClosed(opened)) && formLike(issue, markers)) return 'formlike';", "if (labels.length === 0 && formLike(issue, markers)) return 'formlike';")],
     ['題を見ない', bm('  if (markers.titles.some((t) => title.startsWith(t))) return true;\n', '')],
     ['見出しを見ない', bm('  if (lines.some((l) => markers.headings.includes(l))) return true;\n', '')],
     ['誓いを見ない', bm("  return lines.some((l) => { const m = /^- \\[[ xX]\\] (.+)$/.exec(l); return !!m && markers.oaths.includes(m[1].trim()); });", '  return false;')],
@@ -6500,8 +6501,10 @@ console.log('\n96. 参加の条件を七つ厳しくする（2026-11-24 に示�
     return calls;
   };
   PENDING.push(['自動の確認の main を試しの出来事で通す（受付に戻ったと仮に置き、外へは出さない）：' + EFFECTIVE + ' からはアカウントの作られた日（users）と断った願い出（ラベル「断った」）を読み、users の答えのほかの項目も作られた日時もコメントに写さず、断った願い出があれば受けない', async () => {
-    /* 受付に戻ったと仮に置いた写しの道具（REOPEN と、点検の記録の行の照らし合わせだけを替える）。ファイルは書き換えない。 */
-    const src = real[KC].replace('const REOPEN = null;', "const REOPEN = { at: '2026-12-01T00:00:00+09:00', record: 'x' };").replace("function reopenProblem(reopen, record, sources = JSON.parse(fs.readFileSync(path.join(ROOT, SOURCES_FILE), 'utf8')).sources) {", "function reopenProblem(reopen, record, sources = JSON.parse(fs.readFileSync(path.join(ROOT, SOURCES_FILE), 'utf8')).sources) { return null;");
+    /* 受付に戻ったと仮に置いた写しの道具（REOPEN と、点検の記録の行の照らし合わせだけを替える）。ファイルは書き換えない。
+     * 2026-11-30 からの issue での願い出を閉じる定め（検査 102）は、この写しでは遠い日に送り、受付に戻すときの読み替えのもとになる確かめの道を試す。
+     * 閉じる定めそのものは、検査 102 が元の道具で試す。 */
+    const src = real[KC].replace("const ISSUE_CLOSED_FROM = '2026-11-30T00:00:00+09:00';", "const ISSUE_CLOSED_FROM = '2999-01-01T00:00:00+09:00';").replace('const REOPEN = null;', "const REOPEN = { at: '2026-12-01T00:00:00+09:00', record: 'x' };").replace("function reopenProblem(reopen, record, sources = JSON.parse(fs.readFileSync(path.join(ROOT, SOURCES_FILE), 'utf8')).sources) {", "function reopenProblem(reopen, record, sources = JSON.parse(fs.readFileSync(path.join(ROOT, SOURCES_FILE), 'utf8')).sources) { return null;");
     const K2 = load(src, KC);
     const oaths = K2.requiredOaths();
     /* 受付に戻ったと仮に置くので、日本の国籍の書類による確かめの印（2026-11-26 に足した。検査 100）と、会って話をする確かめの印（2026-11-30 に足した。検査 101）も付け、
@@ -6878,20 +6881,20 @@ console.log('\n99. イタリアの法令で授けることがどこまで罪に�
     if (four(kp, 'その行は、次の四つの点') !== 4 || four(ke, 'That row must have confirmed, for every one of the following four points') !== 4) bad.push('確かめの点の数が「四つ」と違う');
     if (knights !== 0 && /これまでに叙任した人は 0 人/.test(x['policies/legality.md'])) bad.push('叙任した人の数');
     /* 二、オンラインで行うこと（日本語と英語）。 */
-    need('叙任の規程「叙任とは」', sec(x['policies/knighting.md'], '叙任とは'), ['願い出・記録・騎士の名簿は、すべてオンラインで行います。願い出は GitHub の issue で受け、叙任したことは、その issue へのコメントと、リポジトリとサイトの騎士の名簿に記します。', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います（「会って話をする確かめ」）。会った場の外では、叙任しません。', '叙任の式典はしません。書状・記章・証書などの物を、渡さず、送りません。会った場でも、何も渡さず、何も受け取りません。', '受付を止めているあいだは、叙任をしません。会った場で叙任する形が効力を生じるのは、受付に戻る日と 2026-12-15 の、遅いほうの日です。', 'ヌスクァマが人に贈るのは、騎士の呼び名だけです。ほかの称号・位・勲章・記章・証書・国籍は、名や形を替えても贈りません。']);
-    need('英語の叙任の規程', sec(x['policies/knighting.en.md'], 'What knighting is'), ['Applications, records and the roll of knights are all done online.', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth', 'No one is knighted outside the meeting.', 'There is no knighting ceremony. No letter, insignia, certificate or other object is handed over or sent. At the meeting too, nothing is handed over and nothing is received.', 'While applications are paused, no one is knighted.', 'What Nusquama gives to people is only the name of knight. No other title, rank, decoration, insignia, certificate or nationality is given, under whatever name or form.']);
-    need('利用規約', sec(x['policies/terms.md'], '称号の扱い'), ['願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません', '受付を止めているあいだは、叙任をしません。']);
-    need('英語の利用規約', sec(x['policies/terms.en.md'], 'Titles'), ['Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent', 'While applications are paused, no one is knighted.']);
-    need('適法性の説明', x['policies/legality.md'], ['- 願い出・記録・騎士の名簿は、すべてオンラインで行う。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行う。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない', '- これまでに叙任した人は ' + knights + ' 人で、騎士の名簿に騎士はいない。']);
-    need('英語の適法性の説明', x['policies/legality.en.md'], ['- Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting of "Meeting and talking in person", in a public place in Japan where other people are around, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent', '- The number of people ever knighted is ' + knights + ', and there is no knight on the roll.']);
-    need('国の仕組み', sec(x['INSTITUTIONS.md'], '叙任の形'), ['願い出・記録・騎士の名簿は、すべてオンラインで行います。', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います', '叙任の式典はしません。書状・徽章・証書などの物を、渡さず、送りません。', '2026-12-15 から、叙任を願い出ることができるのは、日本の国籍を持つ人に限ります']);
-    need('英語の国の仕組み', sec(x['INSTITUTIONS.en.md'], 'The form of knighting'), ['Applications, records and the roll of knights are all done online.', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth', 'There is no knighting ceremony. No letter, badge, certificate or other object is handed over or sent.', 'From 2026-12-15, only people who hold Japanese nationality may apply for knighting']);
-    need('国の仕組みの十年の見通し', sec(x['INSTITUTIONS.md'], '十年の見通し'), ['- 2026-12-15 から、日本の国籍を持たない人の願い出は受けません。', '- 願い出・記録・騎士の名簿を、オンラインの外で行いません。', '- 叙任を、会って話をする確かめの場の外で行いません。']);
-    need('英語の十年の見通し', sec(x['INSTITUTIONS.en.md'], 'Ten years ahead'), ['- From 2026-12-15, applications from people who do not hold Japanese nationality will not be accepted.', '- Applications, records and the roll of knights will not be done outside the online form.', '- Knighting will not be done outside the meeting of "Meeting and talking in person".']);
+    need('叙任の規程「叙任とは」', sec(x['policies/knighting.md'], '叙任とは'), ['記録と騎士の名簿は、オンラインで行います。叙任したことは、リポジトリとサイトの騎士の名簿と官報に記します。', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません（「issue での願い出を閉じる」）。', '受付に戻ったあとは、運営者とオンラインの外で合法的な接点のある人だけを叙任します（「リアルで合法的な接点」）。', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います（「会って話をする確かめ」）。会った場の外では、叙任しません。', '叙任の式典はしません。書状・記章・証書などの物を、渡さず、送りません。会った場でも、何も渡さず、何も受け取りません。', '受付を止めているあいだは、叙任をしません。会った場で叙任する形が効力を生じるのは、受付に戻る日と 2026-12-15 の、遅いほうの日です。', 'ヌスクァマが人に贈るのは、騎士の呼び名だけです。ほかの称号・位・勲章・記章・証書・国籍は、名や形を替えても贈りません。']);
+    need('英語の叙任の規程', sec(x['policies/knighting.en.md'], 'What knighting is'), ['Records and the roll of knights are done online. A knighting is recorded on the roll of knights in the repository and on the site, and in the gazette.', 'From 2026-11-30, applications for knighting are not received in GitHub issues ("Applications in issues are closed").', 'After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted ("A real, lawful connection").', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth', 'No one is knighted outside the meeting.', 'There is no knighting ceremony. No letter, insignia, certificate or other object is handed over or sent. At the meeting too, nothing is handed over and nothing is received.', 'While applications are paused, no one is knighted.', 'What Nusquama gives to people is only the name of knight. No other title, rank, decoration, insignia, certificate or nationality is given, under whatever name or form.']);
+    need('利用規約', sec(x['policies/terms.md'], '称号の扱い'), ['記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません', '受付を止めているあいだは、叙任をしません。']);
+    need('英語の利用規約', sec(x['policies/terms.en.md'], 'Titles'), ['Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent', 'While applications are paused, no one is knighted.']);
+    need('適法性の説明', x['policies/legality.md'], ['- 記録と騎士の名簿は、オンラインで行う。2026-11-30 から、叙任の願い出を GitHub の issue では受けない。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行う。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない', '- これまでに叙任した人は ' + knights + ' 人で、騎士の名簿に騎士はいない。']);
+    need('英語の適法性の説明', x['policies/legality.en.md'], ['- Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting of "Meeting and talking in person", in a public place in Japan where other people are around, by the operator giving the name of knight by word of mouth. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent', '- The number of people ever knighted is ' + knights + ', and there is no knight on the roll.']);
+    need('国の仕組み', sec(x['INSTITUTIONS.md'], '叙任の形'), ['記録と騎士の名簿は、オンラインで行います。叙任したことは、[騎士の名簿](KNIGHTS.md)と官報に記します。', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、運営者とオンラインの外で合法的な接点のある人だけを、運営者の側で確かめて叙任します', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います', '叙任の式典はしません。書状・徽章・証書などの物を、渡さず、送りません。', '2026-12-15 から、叙任を願い出ることができるのは、日本の国籍を持つ人に限ります']);
+    need('英語の国の仕組み', sec(x['INSTITUTIONS.en.md'], 'The form of knighting'), ['Records and the roll of knights are done online. A knighting is recorded on the [roll of knights](KNIGHTS.en.md) and in the gazette.', 'From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, only people who have a lawful connection with the operator outside the internet are knighted, after checks on the operator\'s side', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth', 'There is no knighting ceremony. No letter, badge, certificate or other object is handed over or sent.', 'From 2026-12-15, only people who hold Japanese nationality may apply for knighting']);
+    need('国の仕組みの十年の見通し', sec(x['INSTITUTIONS.md'], '十年の見通し'), ['- 2026-12-15 から、日本の国籍を持たない人の願い出は受けません。', '- 記録と騎士の名簿を、オンラインの外で行いません。', '- 叙任の願い出を、GitHub の issue では受けません。', '- 運営者とオンラインの外で合法的な接点の無い人を、叙任しません。', '- 叙任を、会って話をする確かめの場の外で行いません。']);
+    need('英語の十年の見通し', sec(x['INSTITUTIONS.en.md'], 'Ten years ahead'), ['- From 2026-12-15, applications from people who do not hold Japanese nationality will not be accepted.', '- Records and the roll of knights will not be done outside the online form.', '- Applications for knighting will not be received in GitHub issues.', '- No one without a lawful connection with the operator outside the internet will be knighted.', '- Knighting will not be done outside the meeting of "Meeting and talking in person".']);
     /* 三、日本の国籍を持つこと：様式と受付のコード。 */
     const yml = x['tools/knighting-form.yml'];
     if (!yml.includes('\n        - label: ' + LABEL_JA + ' / ' + LABEL_EN + '\n          required: false\n') || !LABEL_JA.startsWith(K.JAPANESE + '（')) bad.push('様式の日本の国籍の印（日本語と英語）');
-    need('様式', yml, ['        ' + FROM + ' から、願い出ることができるのは、日本の国籍を持つ人だけです。', '        From ' + FROM + ', only people who hold Japanese nationality may apply.', '願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、会って話をする確かめの場で、騎士の呼び名を口で贈る形で行います。式典はなく、書状や物を渡すことも送ることもありません', 'Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting in person, by giving the name of knight by word of mouth. There is no ceremony, and no letter or object is handed over or sent',
+    need('様式', yml, ['        ' + FROM + ' から、願い出ることができるのは、日本の国籍を持つ人だけです。', '        From ' + FROM + ', only people who hold Japanese nationality may apply.', '記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、会って話をする確かめの場で、騎士の呼び名を口で贈る形で行います。式典はなく、書状や物を渡すことも送ることもありません', 'Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting in person, by giving the name of knight by word of mouth. There is no ceremony, and no letter or object is handed over or sent',
       '国籍を持つ人を除き、国籍は問いません。' + FROM + ' から、日本の国籍を持つ人に限ります）。']);
     if (K.JAPANESE_FROM !== FROM || !(K.DATED || []).some((d) => d.from === FROM && d.text === K.JAPANESE)) bad.push('受付のコードが ' + FROM + ' から日本の国籍の印を求めない');
     const oaths = K.requiredOaths(yml);
@@ -6924,11 +6927,11 @@ console.log('\n99. イタリアの法令で授けることがどこまで罪に�
     need('英語の個人情報の取り扱い', sec(x['policies/privacy.en.md'], 'What an application for knighthood involves'), ['\n- The tick that the applicant holds Japanese nationality (from ' + FROM + ';', 'In the application issue, about holding Japanese nationality, only whether the box is ticked or not is handled.']);
     need('適法性の説明', x['policies/legality.md'], ['- ' + FROM + ' から、日本の国籍を持つ人の願い出だけを受ける。', '- ' + FROM + ' から、願い出は日本の国籍を持つ人に限る（[叙任の規程](./knighting.md)「日本の国籍を持つこと」）。2026-11-26 に利用者が決めた。', '単純な国籍は法的地位で、それだけでは人種に含まないとする']);
     need('英語の適法性の説明', x['policies/legality.en.md'], ['- From ' + FROM + ', it accepts applications only from people who hold Japanese nationality.', '- From ' + FROM + ', applications are limited to people who hold Japanese nationality', 'mere nationality is a legal status and is not in itself race']);
-    need('声明', x['MISSION.md'], [FROM + ' から、日本の国籍を持つ人に限ります（叙任の規程「日本の国籍を持つこと」）。願い出・記録・騎士の名簿は、すべてオンラインで行います', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません']);
-    need('英語の声明', x['MISSION.en.md'], ['From ' + FROM + ', only people who hold Japanese nationality may apply (Rules on Knighting, "Holding Japanese nationality"). Applications, records and the roll of knights are all done online', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over']);
-    if ((String(x['PRESS.md']).match(new RegExp(FROM + ' から、(願い出ることができるのは、)?日本の国籍を持つ人に限ります。願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。', 'g')) || []).length !== 2) bad.push('紹介の頁の二つの段落');
-    if ((String(x['PRESS.en.md']).match(new RegExp('From ' + FROM + ', only people who hold Japanese nationality may apply\\. Applications, records and the roll of knights are all done online\\. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over\\.', 'g')) || []).length !== 2) bad.push('英語の紹介の頁の二つの段落');
-    need('README', x['README.md'], [FROM + ' から、願い出ることができるのは、日本の国籍を持つ人に限ります（[叙任の規程](policies/knighting.md)「日本の国籍を持つこと」）。', '願い出・記録・騎士の名簿は、すべてオンラインで行います（[叙任の規程](policies/knighting.md)「叙任とは」）。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません。']);
+    need('声明', x['MISSION.md'], [FROM + ' から、日本の国籍を持つ人に限ります（叙任の規程「日本の国籍を持つこと」）。記録と騎士の名簿は、オンラインで行います（叙任の規程「叙任とは」）。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。', '受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません']);
+    need('英語の声明', x['MISSION.en.md'], ['From ' + FROM + ', only people who hold Japanese nationality may apply (Rules on Knighting, "Holding Japanese nationality"). Records and the roll of knights are done online (Rules on Knighting, "What knighting is"). From 2026-11-30, applications for knighting are not received in GitHub issues.', 'After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over']);
+    if ((String(x['PRESS.md']).match(new RegExp(FROM + ' から、(願い出ることができるのは、)?日本の国籍を持つ人に限ります。記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行い、叙任の式典はせず、物も渡しません。', 'g')) || []).length !== 2) bad.push('紹介の頁の二つの段落');
+    if ((String(x['PRESS.en.md']).match(new RegExp('From ' + FROM + ', only people who hold Japanese nationality may apply\\. Records and the roll of knights are done online\\. From 2026-11-30, applications for knighting are not received in GitHub issues\\. After applications reopen, knighting is done at the meeting of "Meeting and talking in person" in Japan, by the operator giving the name of knight by word of mouth; there is no knighting ceremony, and no object is handed over\\.', 'g')) || []).length !== 2) bad.push('英語の紹介の頁の二つの段落');
+    need('README', x['README.md'], [FROM + ' から、願い出ることができるのは、日本の国籍を持つ人に限ります（[叙任の規程](policies/knighting.md)「日本の国籍を持つこと」）。', '記録と騎士の名簿は、オンラインで行います（[叙任の規程](policies/knighting.md)「叙任とは」）。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、叙任は、日本の国内の人目のある公共の場所で会って話をする確かめの場で、運営者が騎士の呼び名を口で贈る形で行います。叙任の式典はせず、書状・記章・証書などの物を渡さず、送りません。']);
     /* 五、適法性の説明の節（日本語と英語）：中身と、数の出所。 */
     const lj = sec(x['policies/legality.md'], 'イタリアの法令で、授けることがどこまで罪になるか', '### '), le = sec(x['policies/legality.en.md'], 'How far conferring is a crime under Italian law', '### ');
     const bullets = (t) => String(t).split('\n').filter((l) => l.startsWith('- **'));
@@ -6985,7 +6988,7 @@ console.log('\n99. イタリアの法令で授けることがどこまで罪に�
     ['英語の規程から名を替えても要る文を外す', mut('policies/knighting.en.md', 'The row is required even if the name or the form of knighting is changed.', '')],
     ['規程から式典と物の文を外す', mut('policies/knighting.md', '叙任の式典はしません。書状・記章・証書などの物を、渡さず、送りません。会った場でも、何も渡さず、何も受け取りません。\n', '')],
     ['規程から会った場の外で叙任しない文を外す', mut('policies/knighting.md', '会った場の外では、叙任しません。\n', '\n')],
-    ['英語の利用規約からオンラインの文を外す', mut('policies/terms.en.md', 'Applications, records and the roll of knights are all done online. After applications reopen', 'After applications reopen')],
+    ['英語の利用規約からオンラインの文を外す', mut('policies/terms.en.md', 'Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen', 'After applications reopen')],
     ['国の仕組みから叙任の形の節を外す', mut('INSTITUTIONS.md', '\n## 叙任の形\n', '\n## 叙任のかたち\n')],
     ['様式から日本の国籍の印を外す', mut('tools/knighting-form.yml', '        - label: ' + LABEL_JA + ' / ' + LABEL_EN + '\n          required: false\n', '')],
     ['日本の国籍の印を効力の日より前に必須にする', mut('tools/knighting-form.yml', LABEL_EN + '\n          required: false\n', LABEL_EN + '\n          required: true\n')],
@@ -6997,7 +7000,7 @@ console.log('\n99. イタリアの法令で授けることがどこまで罪に�
     ['英語の予告の示した日を変える', mut('policies/terms.en.md', '"Holding Japanese nationality"; shown on 2026-11-26)', '"Holding Japanese nationality"; shown on 2026-12-15)')],
     ['年表の行を外す', mut('README.md', /\n\| 2026-11-26（日本時間） \| 2026-12-15 から、叙任を願い出ることができるのは日本の国籍を持つ人に限ると[^\n]*/, '')],
     ['個人情報の取り扱いから印のあるなしだけを扱う文を外す', mut('policies/privacy.md', '日本の国籍を持つことについて扱うのは、印があるかないかだけです。', '')],
-    ['紹介の頁の一つの段落から外す', mut('PRESS.md', '2026-12-15 から、日本の国籍を持つ人に限ります。願い出・記録・騎士の名簿は、すべてオンラインで行います。', '')],
+    ['紹介の頁の一つの段落から外す', mut('PRESS.md', '2026-12-15 から、日本の国籍を持つ人に限ります。記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。', '')],
     ['適法性の節から決まらない点を外す', mut('policies/legality.md', '受ける人を日本の国籍の人に限っても、第 7 条第 5 号の一点は決まらない。', '受ける人を日本の国籍の人に限るので、第 7 条第 5 号は及ばない。')],
     ['適法性の節で使うことを罪と書く', mut('policies/legality.md', '条文の上では、使うことは 1981 年から罪ではなく、行政上の違反である。', '使うことも罪である。')],
     ['英語の節の項を一つ外す', mut('policies/legality.en.md', /\n- \*\*Political crimes\*\*:[^\n]*/, '')],
@@ -7372,20 +7375,221 @@ console.log('\n101. 会って話をする確かめと、会った場での叙任
     ['予告を外す', mut('policies/terms.md', /\n予告：受付に戻ったあとの叙任の願い出では、運営者が願い出た人と日本の国内で会い[^\n]*/, '')],
     ['英語の予告の示した日を変える', mut('policies/terms.en.md', '"Meeting and talking in person"; shown on 2026-11-30).', '"Meeting and talking in person"; shown on 2026-12-14).')],
     ['利用規約から代わりの人を外す', mut('policies/terms.md', 'ほかの人を、本人の代わりに来させること。', '')],
-    ['利用規約に前のオンラインの文を戻す', mut('policies/terms.md', '願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは', '叙任は、すべてオンラインで行います。受付に戻ったあとは')],
+    ['利用規約に前のオンラインの文を戻す', mut('policies/terms.md', '記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは', '叙任は、すべてオンラインで行います。受付に戻ったあとは')],
     ['適法性の説明から決まらない一点を外す', mut('policies/legality.md', 'それでも、イタリアから名簿が読めることが結果に当たるかの一点は、会って授けることでは決まらない。', '会って授けるので、イタリアの法令は及ばない。')],
-    ['英語の適法性の説明に前の文を戻す', mut('policies/legality.en.md', '- Applications, records and the roll of knights are all done online. After applications reopen, knighting is done at the meeting', '- Knighting is done entirely online. There is no knighting ceremony and no conferral in person, and no letter or object is sent. After applications reopen, knighting is done at the meeting')],
+    ['英語の適法性の説明に前の文を戻す', mut('policies/legality.en.md', '- Records and the roll of knights are done online. From 2026-11-30, applications for knighting are not received in GitHub issues. After applications reopen, knighting is done at the meeting', '- Knighting is done entirely online. There is no knighting ceremony and no conferral in person, and no letter or object is sent. After applications reopen, knighting is done at the meeting')],
     ['国の仕組みに前の約束を戻す', mut('INSTITUTIONS.md', '叙任の式典はしません。書状・徽章・証書などの物を、渡さず、送りません。', '叙任の式典や、会って授けることはしません。書状・徽章・証書などの物も送りません。')],
-    ['英語の声明に前の文を戻す', mut('MISSION.en.md', 'Applications, records and the roll of knights are all done online (Rules on Knighting, "What knighting is").', 'Knighting is done entirely online (Rules on Knighting, "What knighting is").')],
-    ['紹介の頁に前の文を戻す', mut('PRESS.md', '願い出・記録・騎士の名簿は、すべてオンラインで行います。受付に戻ったあとは', '叙任は、すべてオンラインで行います。受付に戻ったあとは')],
+    ['英語の声明に前の文を戻す', mut('MISSION.en.md', 'Records and the roll of knights are done online (Rules on Knighting, "What knighting is"). From 2026-11-30, applications for knighting are not received in GitHub issues.', 'Knighting is done entirely online (Rules on Knighting, "What knighting is").')],
+    ['紹介の頁に前の文を戻す', mut('PRESS.md', '記録と騎士の名簿は、オンラインで行います。2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは', '叙任は、すべてオンラインで行います。受付に戻ったあとは')],
     ['年表の行から Claude の文を外す', mut('README.md', 'Claude はリポジトリを開かない。受付は止めたまま。', '受付は止めたまま。')],
     ['義務の表に前の義務を戻す', mut('verification/legal-matrix.json', '会って話をする確かめの場の外で授けず、そこでも口で呼び名を贈るだけにする（式典・書状や物の受け渡しと送付をしない）', 'オンラインの外で授けない（式典・会って授けること・書状や物の送付をしない）')],
     ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 7 件、表現 1 件、問題なし 1 件で、合わせて 9 件です。', '判定は、漏れ 6 件、表現 1 件、問題なし 2 件で、合わせて 9 件です。')],
     ['記録の満の日数を変える', mut(AUD, '2026-11-30 に公開すれば、満 14 日です。', '2026-11-30 に公開すれば、満 15 日です。')],
-    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 調べた法令', '\n## 調べた法令')],
+    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること', '\n## 2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること')],
   ];
   const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
   ok('壊して確かめる：受付のコード（日数二つ・効く時・印・済んでいない文・main・式典）・様式（先に必須・代わりの人・電話）・規程（効く時・時間・場所・電話・日数・Claude・端末・写真・式典・記章・飲食・身分証・安全・確かめる前の叙任・記すもの・前の約束、英語の三つ・連絡先）・個人情報の取り扱い（見聞き・第28条・英語の Claude）・予告と示した日・利用規約（代わりの人・前の文）・適法性の説明（決まらない一点・英語の前の文）・国の仕組み・声明・紹介・年表・義務の表・記録（判定の数・満の日数・弁護士）のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）', missed.length === 0, missed.join(' / '));
+}
+
+console.log('\n102. リアルで合法的な接点と、issue での願い出を閉じること（2026-11-30）：受付に戻ったあとも、運営者とオンラインの外で法令に反しない形で既に知り合っている人だけを叙任し、2026-11-30 から叙任の願い出を GitHub の issue では受けず、受付に戻ったあとも issue で届いた願い出を断りに替えて閉じ、運営者の側で確かめた人だけを名簿と官報に足す。求め・誤りの知らせ・名簿・受付の停止はそのまま');
+{
+  /* 2026-11-30（日本時間）に利用者が「リアルで合法的な接点のある方のみ受け付ける形となります」「GitHub のイシューは閉鎖して」と求め、
+   * 同じ日に「こちら側で確認して記事を追加していく」と足した。細かな定めは Claude が決めた（点検の記録「2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること」）。
+   * 受付に戻すことは決めない。受付の停止の行（検査 63・99）はそのまま。 */
+  const AUD = 'docs/legal-audit-2026-11-12.md', HEAD = '\n## 2026-11-30：リアルで合法的な接点と、issue での願い出を閉じること\n';
+  const DAY = '2026-11-30', TPL = '.github/ISSUE_TEMPLATE';
+  const files = ['tools/knighting.js', 'tools/knighting-form.yml', 'policies/knighting.md', 'policies/knighting.en.md', 'policies/privacy.md', 'policies/privacy.en.md', 'policies/terms.md', 'policies/terms.en.md',
+    'policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'INSTITUTIONS.md', 'INSTITUTIONS.en.md', 'MISSION.md', 'MISSION.en.md', 'README.md', AUD];
+  const real = Object.fromEntries(files.map((f) => [f, read(f)]));
+  /* 様式の一覧は、名と中身をまとめて一つの値にする（壊し方で様式を一つ足せるように）。 */
+  real[TPL] = fs.readdirSync(path.join(ROOT, TPL)).sort().map((n) => '=== ' + n + '\n' + read(TPL + '/' + n)).join('\n');
+  const load = (src) => { const m = { exports: {} }; new Function('module', 'exports', 'require', '__dirname', '__filename', String(src).replace(/^#![^\n]*/, ''))(m, m.exports, require, path.join(ROOT, 'tools'), path.join(ROOT, 'tools', 'knighting.js')); return m.exports; };
+  const sec = (t, h, lv = '## ') => { const i = String(t).indexOf('\n' + lv + h + '\n'); if (i < 0) return ''; const j = String(t).indexOf('\n' + lv, i + lv.length + 1); const k = String(t).indexOf('\n## ', i + lv.length + 1); const e = [j, k].filter((n) => n > 0); return String(t).slice(i, e.length ? Math.min(...e) : undefined); };
+  const OPERATOR_JA = '受付に戻ったあとは、運営者が、接点のある人について、規程の条件を運営者の側で確かめます。確かめ終えた人だけを騎士の名簿に足し、官報の記事にします。';
+  const OPERATOR_EN = "After applications reopen, the operator checks the conditions of these rules on the operator's side for a person with the connection. Only those whose checks are complete are added to the roll of knights and written up as an article in the gazette.";
+  function verdict(x) {
+    const bad = [];
+    const need = (f, t, list) => list.forEach((s) => { if (!String(t).includes(s)) bad.push(f + '：' + s.slice(0, 40)); });
+    const never = (f, t, list) => list.forEach((s) => { if (String(t).includes(s)) bad.push(f + 'に、あってはならない文：' + s.slice(0, 40)); });
+    let K;
+    try { K = load(x['tools/knighting.js']); } catch (e) { return ['受付のコードが読めない：' + e.message]; }
+    /* 一、受付のコード：閉じる時は 2026-11-30 0 時（日本時間）で、受付に戻す決めに拠らない。受付に戻ったあとも、issue で届いた願い出を確かめずに閉じる。 */
+    if (K.REOPEN !== null) bad.push('受付に戻す決めがある（この節は受付に戻すことを決めない）');
+    if (typeof K.issueClosed !== 'function' || typeof K.issueClosedComment !== 'function' || typeof K.issueClosedBody !== 'function') return bad.concat(['受付のコードに issue での願い出を閉じる定めがない']);
+    if (K.ISSUE_CLOSED_FROM !== DAY + 'T00:00:00+09:00') bad.push('閉じる時が 2026-11-30 0 時（日本時間）でない');
+    const times = [['2026-11-29T14:59:59Z', false], ['2026-11-29T15:00:00Z', true], ['2027-06-01T00:00:00Z', true], ['2099-01-01T00:00:00Z', true]];
+    if (!times.every(([t, v]) => K.issueClosed(t) === v)) bad.push('閉じる時の判定（2026-11-30 0 時の前を閉じるか、後を閉じない、または日付で終わる）');
+    if (/REOPEN|reopen/.test(String(K.issueClosed))) bad.push('閉じる時の判定が、受付に戻す決めに拠る');
+    const R1 = { at: '2026-12-20T00:00:00+09:00', record: 'x' };
+    const marked = { labels: [], title: '', body: '### 訂正への公開のリンク\n\nhttps://example.org/x\n' };
+    if (K.target(marked, '2027-01-05T00:00:00Z', R1) !== 'formlike') bad.push('受付に戻ったあと、様式の目印を持つラベルのない issue を扱わない');
+    if (K.target({ labels: [], title: '', body: 'ふつうの質問' }, '2027-01-05T00:00:00Z', R1) !== null) bad.push('様式の目印のない issue まで扱う');
+    if (K.target({ labels: [{ name: '求め' }], title: '', body: marked.body }, '2027-01-05T00:00:00Z', R1) !== null) bad.push('ほかのラベルの issue まで扱う');
+    need('閉じる断り', K.ISSUE_CLOSED_TEXT, ['2026-11-30 から、叙任の願い出を GitHub の issue では受けていません（叙任の規程「issue での願い出を閉じる」）。', '受付に戻ったあとも同じです。', 'この願い出は受けず、この issue を閉じます。']);
+    need('英語の閉じる断り', K.ISSUE_CLOSED_TEXT_EN, ['Since 2026-11-30, applications for knighting are not received in GitHub issues (Rules on Knighting, "Applications in issues are closed").', 'This stays the same after applications reopen.', 'This application is not accepted, and this issue is closed.']);
+    need('替えたあとの本文', K.issueClosedBody(), [K.MARK, '運営者が残すのは、開いた人のアカウント名と開いた日だけです', 'The operator keeps only the account name of the person who opened it and the date it was opened']);
+    const cm = K.issueClosedComment();
+    if (!(cm.startsWith(K.MARK) && cm.includes(K.ISSUE_CLOSED_TEXT) && cm.includes(K.ISSUE_CLOSED_TEXT_EN) && cm.includes('称号に法的な効力はありません。'))) bad.push('閉じるコメント');
+    if (K.PAUSE_TEXT !== '2026-11-12 から、叙任の願い出の受付を止めています（叙任の規程「受付の停止」）。授けることに関わるイタリアの法令の一点が、条文からは決まらないためです。受付に戻る日は決めていません。この願い出は受けず、この issue を閉じます。') bad.push('停止の文が変わった');
+    const src = String(x['tools/knighting.js']);
+    const ip = src.indexOf('if (paused(opened, reopen)) {'), ic = src.indexOf('if (issueClosed(opened)) {'), is = src.indexOf('const form = parse(issue.body);');
+    const branch = ic > 0 && is > ic ? src.slice(ic, is) : '';
+    if (!(ip > 0 && ic > ip && is > ic)) bad.push('main の順（停止の枝・閉じる枝・確かめ）');
+    need('閉じる枝', branch, ['issueClosedComment()', "{ title: ISSUE_CLOSED_TITLE, body: issueClosedBody() }", "{ state: 'closed', state_reason: 'not_planned' }", "{ lock_reason: 'resolved' }", 'return;']);
+    never('閉じる枝', branch, ['K.check(', 'check(form', 'addAccount', 'accountCreated', 'refusedApplications', 'previousApplications', 'parse(issue.body)']);
+    /* 二、様式の一覧：叙任の願い出の様式を置かず、求めと誤りの知らせの様式は残す。 */
+    const tpl = String(x[TPL]);
+    const formName = ((/^name: (.+)$/m.exec(x['tools/knighting-form.yml']) || [])[1] || '').trim();
+    if (!formName || tpl.includes('\nname: ' + formName + '\n') || /labels: \[[^\]]*"叙任"/.test(tpl)) bad.push('様式の一覧に叙任の願い出の様式がある');
+    if (!tpl.includes('=== error.yml\n') || !tpl.includes('=== request.yml\n') || !tpl.includes('\nname: 誤りの知らせ\n') || !tpl.includes('\nname: 削除・訂正・辞退の求め\n')) bad.push('様式の一覧から誤りの知らせか求めの様式が消えた');
+    need('様式の定義の注', x['tools/knighting-form.yml'], ['# 2026-11-30 からは、叙任の願い出を issue では受けないので、受付に戻してもこの定義を一覧に写さない。']);
+    /* 三、叙任の規程の二つの節と、ほかの節に足した文（日本語と英語）。 */
+    const kj = String(x['policies/knighting.md']), ke = String(x['policies/knighting.en.md']);
+    const rj = sec(kj, 'リアルで合法的な接点'), cj = sec(kj, 'issue での願い出を閉じる'), re = sec(ke, 'A real, lawful connection'), ce = sec(ke, 'Applications in issues are closed');
+    if (!rj || !cj || !re || !ce) return bad.concat(['叙任の規程に二つの節がない（日本語か英語）']);
+    const order = (t, a, b, c, d) => { const i = [a, b, c, d].map((h) => t.indexOf('\n## ' + h + '\n')); return i.every((n) => n > 0) && i[0] < i[1] && i[1] < i[2] && i[2] < i[3]; };
+    if (!order(kj, '会って話をする確かめ', 'リアルで合法的な接点', 'issue での願い出を閉じる', '外国の称号を縛る国') || !order(ke, 'Meeting and talking in person', 'A real, lawful connection', 'Applications in issues are closed', 'Countries that restrict foreign titles')) bad.push('叙任の規程の節の並び');
+    need('叙任の規程「リアルで合法的な接点」', rj, ['受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ります。', 'オンラインだけの知り合いは、この接点に当たりません。',
+      '接点を作るために会うことは、接点に数えません。', '「会って話をする確かめ」の場も、接点に数えません。', '日本の国籍、日本の外に出たことがないこと、18 歳以上、2 年に 1 人までなど、どの条件も外しません。',
+      '受付を止めているあいだは、この条件が効く場面はありません。', '受付に戻すには、これまでどおり「受付の停止」の確かめの行が要ります。', 'この条件は、' + DAY + ' に利用者が求め、Claude が決めました。']);
+    need('叙任の規程「issue での願い出を閉じる」', cj, [DAY + ' から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです。', '叙任の願い出の様式（`tools/knighting-form.yml`）は、issue の様式の一覧に戻しません。',
+      'issue で届いた叙任の願い出は、自動の確認が、題と本文を断りに替えて閉じます。受付に戻ったあとも同じです。', OPERATOR_JA,
+      '確かめの細目と、issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書きます。', 'issue に結び付いていた条件は、願い出の issue を開いた日から数える日数、アカウントの作られた日、同じアカウントの前の願い出と断った願い出、様式の印です。',
+      'いまは受付を止めているので、これらが効く場面はありません。', '削除・訂正・辞退の求めと、誤りの知らせは、これまでどおり GitHub の issue で受けます。', '騎士の名簿は、これまでどおりリポジトリとサイトに置きます。',
+      'リポジトリの issue の機能そのものを切るのは、GitHub の設定です。Claude には触れられません。', 'issue での願い出を閉じることは、' + DAY + ' に利用者が求め、Claude が決めました。']);
+    need('英語の叙任の規程「A real, lawful connection」', re, ['After applications reopen as well, only people whom the operator already knows outside the internet, in a way that breaks no law, are knighted.', 'Acquaintance only online is not this connection.',
+      'Meeting in order to make a connection does not count as the connection.', 'None of the conditions is removed', 'While applications are paused, there is no case in which this condition applies.', 'The owner asked for this condition on ' + DAY + ', and Claude decided it.']);
+    need('英語の叙任の規程「Applications in issues are closed」', ce, ['From ' + DAY + ', applications for knighting are not received in GitHub issues. This stays the same after applications reopen.', 'is not put back in the list of issue forms.', OPERATOR_EN,
+      'The details of the checks, and how the conditions tied to issues are read, will be written into these rules when applications reopen.', 'Applications are paused now, so there is no case in which these apply.',
+      'Requests for deletion, correction or withdrawal, and reports of errors, are still received in GitHub issues.', 'Turning off the issue feature of the repository itself is a GitHub setting. Claude cannot reach it.']);
+    need('叙任の規程のほかの節', kj, ['受付に戻ったあとは、「リアルで合法的な接点」の条件も、足した条件に加わります。', '受付に戻ったあとも、叙任するのは、運営者とオンラインの外で合法的な接点のある人に限ります（「リアルで合法的な接点」）。',
+      DAY + ' から、この節の手順では願い出を受けません（「issue での願い出を閉じる」）。', '- ' + DAY + ' から、GitHub の issue で届いた叙任の願い出（「issue での願い出を閉じる」）。', '- 受付に戻ったあと、運営者と「リアルで合法的な接点」の無い人。',
+      '受付に戻ったあとは、運営者が、確かめ終えた人だけを名簿に足し、官報の記事にします（「issue での願い出を閉じる」）。']);
+    need('英語の叙任の規程のほかの節', ke, ['After applications reopen, the condition in "A real, lawful connection" is also one of the added conditions.', 'From ' + DAY + ', applications are not received by the steps of this section ("Applications in issues are closed").',
+      '- From ' + DAY + ', an application for knighting that arrives in a GitHub issue ("Applications in issues are closed").', 'After applications reopen, the operator adds to the roll only those whose checks are complete, and writes it up as an article in the gazette ("Applications in issues are closed").']);
+    never('叙任の規程', kj, ['願い出は GitHub の issue で受け、', '願い出・記録・騎士の名簿は、すべてオンラインで行います。']);
+    never('英語の叙任の規程', ke, ['Applications are received as GitHub issues', 'Applications, records and the roll of knights are all done online.']);
+    /* 四、README・国の仕組み・利用規約・個人情報の取り扱い・免責・声明・適法性の説明（日本語と英語）。 */
+    const rd = String(x['README.md']), steps = sec(rd, '騎士になるには');
+    need('README「騎士になるには」', steps, ['2. 運営者と、オンラインの外で、法令に反しない形で既に知り合っている（[叙任の規程](policies/knighting.md)「リアルで合法的な接点」）。', '3. 受付に戻ったあと、運営者が規程の条件を運営者の側で確かめ、確かめ終えた人だけを[正誤表騎士団の名簿](KNIGHTS.md)に加え、官報の記事にする。',
+      DAY + ' から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです（[叙任の規程](policies/knighting.md)「issue での願い出を閉じる」）。']);
+    never('README「騎士になるには」', steps, ['叙任の願い出の様式で issue を開く。']);
+    const tl = rd.split('\n').filter((l) => l.startsWith('| ' + DAY + '（日本時間） | 受付に戻ったあとも、叙任するのは、運営者とオンラインの外で'));
+    if (tl.length !== 1) bad.push('年表の行');
+    else need('年表の行', tl[0], ['叙任の規程「リアルで合法的な接点」', '叙任の規程「issue での願い出を閉じる」', '運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを名簿に足し、官報の記事にする', '受付は止めたまま。', '"A real, lawful connection"', '"Applications in issues are closed"', 'Applications stay paused.']);
+    need('国の仕組み', x['INSTITUTIONS.md'], ['2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとは、運営者とオンラインの外で合法的な接点のある人だけを、運営者の側で確かめて叙任します', '- 叙任の願い出を、GitHub の issue では受けません。', '- 運営者とオンラインの外で合法的な接点の無い人を、叙任しません。']);
+    need('英語の国の仕組み', x['INSTITUTIONS.en.md'], ["only people who have a lawful connection with the operator outside the internet are knighted, after checks on the operator's side", '- Applications for knighting will not be received in GitHub issues.', '- No one without a lawful connection with the operator outside the internet will be knighted.']);
+    never('国の仕組み', x['INSTITUTIONS.md'], ['願い出は GitHub の issue で受け、']);
+    never('英語の国の仕組み', x['INSTITUTIONS.en.md'], ['Applications are received as GitHub issues']);
+    need('利用規約', x['policies/terms.md'], ['次の二つの定めも、2026-11-30 に示したものです。どちらも、2026-11-30 に利用者が求め、Claude が決めました。', '予告：受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ります。',
+      '2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです。受付に戻ったあとは、運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを騎士の名簿に足し、官報の記事にします。',
+      '求めは GitHub の issue で受け（2026-11-30 から、叙任の願い出は issue では受けません）、']);
+    need('英語の利用規約', x['policies/terms.en.md'], ['The two rules below were also shown on 2026-11-30.', 'Notice: after applications reopen as well, only people whom the operator already knows outside the internet, in a way that breaks no law, are knighted.',
+      "From 2026-11-30, applications for knighting are not received in GitHub issues. This stays the same after applications reopen. After applications reopen, the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll of knights, and writes it up as an article in the gazette."]);
+    never('利用規約', x['policies/terms.md'], ['願い出と求めは GitHub の issue で受け']);
+    never('英語の利用規約', x['policies/terms.en.md'], ['Applications and requests are received in GitHub issues']);
+    need('個人情報の取り扱い', x['policies/privacy.md'], ['2026-11-30 から、叙任の願い出を issue では受けません。受付に戻ったあとも同じです（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。', '受付に戻ったあとに、運営者が接点のある人について条件を運営者の側で確かめるとき、何を扱うかは、受付に戻すときにこの節に書きます。']);
+    need('英語の個人情報の取り扱い', x['policies/privacy.en.md'], ['From 2026-11-30, applications for knighthood are not received in issues.', "the operator checks the conditions on the operator's side for a person with the connection will be written into this section when applications reopen."]);
+    need('免責事項', x['policies/disclaimer.md'], ['2026-11-30 から、叙任の願い出を GitHub の issue では受けません（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。']);
+    need('英語の免責事項', x['policies/disclaimer.en.md'], ['From 2026-11-30, applications for knighting are not received in GitHub issues ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").']);
+    never('免責事項', x['policies/disclaimer.md'], ['叙任の願い出は、公開の issue で受けます。']);
+    need('声明', x['MISSION.md'], ['3. 誤りの知らせは、GitHub（米国）の公開の issue で受けます。2026-11-30 から、叙任の願い出は issue では受けません（叙任の規程「issue での願い出を閉じる」）。']);
+    need('英語の声明', x['MISSION.en.md'], ['3. Reports of mistakes are received as public issues on GitHub (United States). From 2026-11-30, applications for knighting are not received in issues (Rules on Knighting, "Applications in issues are closed").']);
+    need('適法性の説明', x['policies/legality.md'], ['求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。']);
+    need('英語の適法性の説明', x['policies/legality.en.md'], ['requests and reports are received in GitHub issues (from 2026-11-30, applications for knighting are not received in issues).']);
+    for (const f of ['policies/knighting.md', 'policies/knighting.en.md', 'policies/terms.md', 'policies/terms.en.md', 'policies/privacy.md', 'policies/privacy.en.md', 'policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'MISSION.md', 'MISSION.en.md']) {
+      if (!new RegExp('^(?:最終更新：' + DAY + '。|Last updated: ' + DAY + '\\.)$', 'm').test(String(x[f]))) bad.push(f + 'の最終更新の日');
+    }
+    /* 五、点検の記録の節：判定の数、効力の日、採らなかった案、弁護士の文、調べた法令の行。 */
+    const a = String(x[AUD]), i = a.indexOf(HEAD), j = a.indexOf('\n## 調べた法令\n');
+    if (i < 0 || j < i) return bad.concat(['点検の記録の節がないか、調べた法令の後にある']);
+    const s = a.slice(i, j);
+    const rows = s.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| 箇所 ') && !l.startsWith('| --- '));
+    const count = (v) => rows.filter((r) => r.split(' | ')[4] === v).length;
+    const m = /判定は、漏れ (\d+) 件、問題なし (\d+) 件で、合わせて (\d+) 件です。/.exec(s);
+    if (!m || +m[1] !== count('漏れ') || +m[2] !== count('問題なし') || +m[3] !== rows.length || count('表現') + count('誤り') + count('根拠不足') !== 0) bad.push('記録の判定の数');
+    need('記録', s, ['この節は、受付に戻すことを決めるものではありません。', 'issue で叙任の願い出を受けない定めは、2026-11-30（日本時間）から効きます。', '受付を止めているので、この定めが効いても、願い出ることのできる人は変わりません。',
+      'リアルで合法的な接点の条件は、受付に戻ったあとに効きます。', '- リポジトリの issue の機能そのものを切る案。', '2026-11-30 に Claude が決めました。', 'この節も、弁護士の確認は受けていません。']);
+    need('記録の調べた法令', a.slice(j), ['2026-11-30 の「リアルで合法的な接点と、issue での願い出を閉じること」では、民法第548条の4、個人情報保護法第21条を読み直しました。']);
+    return bad;
+  }
+  const now = verdict(real);
+  ok('受付に戻ったあとも運営者とオンラインの外で合法的な接点のある人だけを叙任し、2026-11-30 0 時（日本時間）から叙任の願い出を issue では受けず、受付のコードは受付に戻す決めに拠らずに閉じ、様式の一覧に叙任の様式を置かない。運営者の側で確かめた人だけを名簿と官報に足すと、規程・README・年表・国の仕組み・利用規約・個人情報の取り扱い・免責・声明・適法性の説明・記録が日本語と英語でそろう（2026-11-30 に示した）',
+    now.length === 0, now.join(' / '));
+  const mut = (f, a, b) => { const v = String(real[f] || ''); if (!(typeof a === 'string' ? v.includes(a) : a.test(v))) throw new Error('検査 102 の壊し方が当たらない：' + f + '：' + String(a).slice(0, 30)); return Object.assign({}, real, { [f]: v.replace(a, b) }); };
+  const breaks = [
+    ['閉じる時を一日遅らせる', mut('tools/knighting.js', "const ISSUE_CLOSED_FROM = '2026-11-30T00:00:00+09:00';", "const ISSUE_CLOSED_FROM = '2026-12-01T00:00:00+09:00';")],
+    ['閉じる時を受付に戻す決めで終わらせる', mut('tools/knighting.js', 'function issueClosed(opened) {\n  const t = Date.parse(opened);\n  return Number.isFinite(t) && t >= Date.parse(ISSUE_CLOSED_FROM);', 'function issueClosed(opened, reopen = REOPEN) {\n  const t = Date.parse(opened);\n  return Number.isFinite(t) && t >= Date.parse(ISSUE_CLOSED_FROM) && !reopen;')],
+    ['閉じる時を日付で終わらせる', mut('tools/knighting.js', 'return Number.isFinite(t) && t >= Date.parse(ISSUE_CLOSED_FROM);', "return Number.isFinite(t) && t >= Date.parse(ISSUE_CLOSED_FROM) && t < Date.parse('2027-01-01T00:00:00+09:00');")],
+    ['ラベルのない issue を受付に戻ったあと扱わない', mut('tools/knighting.js', '(paused(opened, reopen) || issueClosed(opened)) && formLike', 'paused(opened, reopen) && formLike')],
+    ['main から閉じる枝を外す', mut('tools/knighting.js', /\n  if \(issueClosed\(opened\)\) \{[\s\S]*?\n    return;\n  \}\n/, '\n')],
+    ['閉じる枝で閉じない', mut('tools/knighting.js', "    await github('PATCH', `/issues/${n}`, { state: 'closed', state_reason: 'not_planned' });\n", '')],
+    ['閉じる枝で書き込みを止めない', mut('tools/knighting.js', "    await github('PUT', `/issues/${n}/lock`, { lock_reason: 'resolved' });\n", '')],
+    ['閉じる枝で題と本文を替えない', mut('tools/knighting.js', "    await github('PATCH', `/issues/${n}`, { title: ISSUE_CLOSED_TITLE, body: issueClosedBody() });\n", '')],
+    ['閉じる断りに受付に戻れば受けると書く', mut('tools/knighting.js', '受付に戻ったあとも同じです。この願い出は受けず', '受付に戻れば受けます。この願い出は受けず')],
+    ['英語の閉じる断りから受付に戻ったあとの文を外す', mut('tools/knighting.js', ' This stays the same after applications reopen. This application is not accepted', ' This application is not accepted')],
+    ['替えたあとの本文にアカウント名と日のほかも残すと書く', mut('tools/knighting.js', '運営者が残すのは、開いた人のアカウント名と開いた日だけです（個人情報の取り扱い「保存の期間」）。\';\nconst ISSUE_CLOSED_BODY_EN', '運営者は、届いた本文も残します。\';\nconst ISSUE_CLOSED_BODY_EN')],
+    ['様式の一覧に叙任の様式を戻す', mut(TPL, '=== config.yml\n', '=== config.yml\n' + 'blank_issues_enabled: false\n=== knighting.yml\nname: 叙任の願い出\nlabels: ["叙任"]\n')],
+    ['様式の一覧から誤りの知らせを外す', mut(TPL, '=== error.yml\n', '=== error.yml.off\n')],
+    ['様式の定義の注を外す', mut('tools/knighting-form.yml', '# 2026-11-30 からは、叙任の願い出を issue では受けないので、受付に戻してもこの定義を一覧に写さない。', '#')],
+    ['規程の接点をオンラインの知り合いまで広げる', mut('policies/knighting.md', 'オンラインだけの知り合いは、この接点に当たりません。', 'オンラインの知り合いも、この接点に当たります。')],
+    ['規程の接点に会うことを数える', mut('policies/knighting.md', '接点を作るために会うことは、接点に数えません。', '接点を作るために会うことも、接点に数えます。')],
+    ['規程からほかの条件を外さない文を外す', mut('policies/knighting.md', '日本の国籍、日本の外に出たことがないこと、18 歳以上、2 年に 1 人までなど、どの条件も外しません。', '接点のある人には、ほかの条件を当てません。')],
+    ['規程に受付に戻れば issue で受けると書く', mut('policies/knighting.md', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです。\n叙任の願い出の様式', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻れば、issue で受けます。\n叙任の願い出の様式')],
+    ['規程に様式を戻すと書く', mut('policies/knighting.md', '叙任の願い出の様式（`tools/knighting-form.yml`）は、issue の様式の一覧に戻しません。', '叙任の願い出の様式（`tools/knighting-form.yml`）は、受付に戻すときに issue の様式の一覧に戻します。')],
+    ['規程の運営者の側で確かめる文を替える', mut('policies/knighting.md', OPERATOR_JA, '受付に戻ったあとは、接点のある人が運営者に直接伝える形で受けます。')],
+    ['規程から読み替えを先に送る文を外す', mut('policies/knighting.md', '確かめの細目と、issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書きます。\n', '')],
+    ['規程から求めを残す文を外す', mut('policies/knighting.md', '削除・訂正・辞退の求めと、誤りの知らせは、これまでどおり GitHub の issue で受けます。', '')],
+    ['規程に Claude が issue の機能を切ると書く', mut('policies/knighting.md', 'リポジトリの issue の機能そのものを切るのは、GitHub の設定です。Claude には触れられません。', 'Claude が、リポジトリの issue の機能を切ります。')],
+    ['規程の節の並びを入れ替える', mut('policies/knighting.md', /\n## リアルで合法的な接点\n[\s\S]*?(?=\n## issue での願い出を閉じる\n)/, '')],
+    ['規程の断ることから接点の行を外す', mut('policies/knighting.md', '- 受付に戻ったあと、運営者と「リアルで合法的な接点」の無い人。\n', '')],
+    ['規程の叙任とはに前の文を戻す', mut('policies/knighting.md', '記録と騎士の名簿は、オンラインで行います。叙任したことは、リポジトリとサイトの騎士の名簿と官報に記します。', '願い出・記録・騎士の名簿は、すべてオンラインで行います。願い出は GitHub の issue で受け、叙任したことは、その issue へのコメントと、リポジトリとサイトの騎士の名簿に記します。')],
+    ['英語の規程の運営者の側で確かめる文を替える', mut('policies/knighting.en.md', OPERATOR_EN, 'After applications reopen, a person with the connection tells the operator directly.')],
+    ['英語の規程にオンラインの知り合いを数える', mut('policies/knighting.en.md', 'Acquaintance only online is not this connection.', 'Acquaintance online also counts as this connection.')],
+    ['英語の規程に前の文を戻す', mut('policies/knighting.en.md', 'Records and the roll of knights are done online. A knighting is recorded on the roll of knights in the repository and on the site, and in the gazette.', 'Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the roll of knights in the repository and on the site.')],
+    ['README の手順に issue を戻す', mut('README.md', '2. 運営者と、オンラインの外で、法令に反しない形で既に知り合っている（[叙任の規程](policies/knighting.md)「リアルで合法的な接点」）。', '2. 受付に戻ってから、その訂正への公開のリンクを添えて、叙任の願い出の様式で issue を開く。')],
+    ['README の閉じる文を外す', mut('README.md', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません。受付に戻ったあとも同じです（[叙任の規程](policies/knighting.md)「issue での願い出を閉じる」）。\n', '')],
+    ['年表の行を外す', mut('README.md', /\n\| 2026-11-30（日本時間） \| 受付に戻ったあとも、叙任するのは[^\n]*/, '')],
+    ['国の仕組みの十年の見通しから接点を外す', mut('INSTITUTIONS.md', '- 運営者とオンラインの外で合法的な接点の無い人を、叙任しません。\n', '')],
+    ['英語の国の仕組みに前の文を戻す', mut('INSTITUTIONS.en.md', 'Records and the roll of knights are done online. A knighting is recorded on the [roll of knights](KNIGHTS.en.md) and in the gazette.', 'Applications, records and the roll of knights are all done online. Applications are received as GitHub issues, and a knighting is recorded as a comment on that issue and on the [roll of knights](KNIGHTS.en.md).')],
+    ['利用規約の予告を外す', mut('policies/terms.md', /\n予告：受付に戻ったあとも、叙任するのは[^\n]*/, '')],
+    ['利用規約に願い出も issue で受けると戻す', mut('policies/terms.md', '求めは GitHub の issue で受け（2026-11-30 から、叙任の願い出は issue では受けません）、', '願い出と求めは GitHub の issue で受け、')],
+    ['英語の利用規約の運営者の側の文を替える', mut('policies/terms.en.md', "the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll of knights", 'a person with the connection applies directly')],
+    ['個人情報の取り扱いから受付に戻すときに書く文を外す', mut('policies/privacy.md', '受付に戻ったあとに、運営者が接点のある人について条件を運営者の側で確かめるとき、何を扱うかは、受付に戻すときにこの節に書きます。', '')],
+    ['英語の個人情報の取り扱いに前の文を戻す', mut('policies/privacy.en.md', 'From 2026-11-30, applications for knighthood are not received in issues.', 'Applications for knighthood are received as public issues on GitHub.')],
+    ['免責事項に前の文を戻す', mut('policies/disclaimer.md', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。', '叙任の願い出は、公開の issue で受けます。')],
+    ['英語の免責事項の最終更新を戻す', mut('policies/disclaimer.en.md', 'Last updated: 2026-11-30.', 'Last updated: 2026-11-14.')],
+    ['声明に前の文を戻す', mut('MISSION.md', '3. 誤りの知らせは、GitHub（米国）の公開の issue で受けます。2026-11-30 から、叙任の願い出は issue では受けません（叙任の規程「issue での願い出を閉じる」）。', '3. 叙任の願い出と誤りの知らせは、GitHub（米国）の公開の issue で受けます。')],
+    ['適法性の説明に前の事実を戻す', mut('policies/legality.md', '求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。', '願い出・求め・知らせを、GitHub の issue で受ける。')],
+    ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 4 件、問題なし 2 件で、合わせて 6 件です。', '判定は、漏れ 3 件、問題なし 3 件で、合わせて 6 件です。')],
+    ['記録の効力の日を変える', mut(AUD, 'issue で叙任の願い出を受けない定めは、2026-11-30（日本時間）から効きます。', 'issue で叙任の願い出を受けない定めは、受付に戻ったあとに効きます。')],
+    ['記録から弁護士の文を外す', mut(AUD, 'この節も、弁護士の確認は受けていません。\n\n## 調べた法令', '\n## 調べた法令')],
+    ['記録の調べた法令の行を外す', mut(AUD, '2026-11-30 の「リアルで合法的な接点と、issue での願い出を閉じること」では、民法第548条の4、個人情報保護法第21条を読み直しました。\n', '')],
+  ];
+  const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
+  ok('壊して確かめる：受付のコード（閉じる時・受付に戻す決め・日付で終わる・ラベルのない issue・main の枝・閉じる・書き込みの停止・題と本文・断りの二つ・残すもの）・様式の一覧（叙任の様式を戻す・誤りの知らせを外す）・様式の注・規程（オンラインの知り合い・会うこと・ほかの条件・受付に戻れば受ける・様式を戻す・運営者の側の確かめ・読み替え・求め・Claude・節の並び・断ること・叙任とは、英語の三つ）・README（手順・閉じる文・年表）・国の仕組み（十年の見通し・英語）・利用規約（予告・求め・英語）・個人情報の取り扱い（日本語と英語）・免責事項（日本語と英語の最終更新）・声明・適法性の説明・記録（判定の数・効力の日・弁護士・調べた法令）のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
+    missed.length === 0, missed.join(' / '));
+  /* 受付に戻ったと仮に置いた写しの道具で main を通し、issue で届いた願い出を確かめずに閉じることを見る（外へは出さない）。 */
+  PENDING.push(['issue での願い出を閉じる main を試しの出来事で通す（受付に戻ったと仮に置き、外へは出さない）：叙任のラベルの付いた 2027-01-05 の願い出に、閉じる断りをコメントし、題と本文を替え、閉じて書き込みを止め、アカウントや前の願い出を読まない', async () => {
+    const src = real['tools/knighting.js'].replace('const REOPEN = null;', "const REOPEN = { at: '2026-12-01T00:00:00+09:00', record: 'x' };").replace(/const reopen = reopenProblem\(REOPEN, record\) === null \? REOPEN : null;/, 'const reopen = REOPEN;');
+    const K2 = load(src);
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'nusquama-102-'));
+    const ev = path.join(tmp, 'event.json');
+    fs.writeFileSync(ev, JSON.stringify({ issue: { number: 9, title: '叙任：someone', body: '### 訂正への公開のリンク\n\nhttps://example.org/x\n', labels: [{ name: K2.LABEL }], created_at: '2027-01-05T03:00:00Z', user: { login: 'someone' } } }));
+    const calls = [];
+    const KEYS = ['GITHUB_EVENT_PATH', 'GITHUB_TOKEN', 'GITHUB_REPOSITORY'], saved = { fetch: global.fetch, env: KEYS.map((k) => process.env[k]), log: console.log };
+    global.fetch = async (url, o = {}) => { calls.push([o.method || 'GET', String(url), o.body || null]); return { ok: true, status: 200, json: async () => [] }; };
+    process.env.GITHUB_EVENT_PATH = ev; process.env.GITHUB_TOKEN = 'x'; process.env.GITHUB_REPOSITORY = 'example/nusquama';
+    console.log = () => {};
+    try { await K2.main(); } finally { global.fetch = saved.fetch; KEYS.forEach((k, n) => { if (saved.env[n] === undefined) delete process.env[k]; else process.env[k] = saved.env[n]; }); console.log = saved.log; fs.rmSync(tmp, { recursive: true, force: true }); }
+    const body = (m, re) => calls.filter(([mm, u]) => mm === m && re.test(u)).map(([, , b]) => JSON.parse(b || '{}'));
+    const posted = body('POST', /\/issues\/9\/comments$/).map((b) => b.body).join('\n');
+    const patches = body('PATCH', /\/issues\/9$/);
+    const good = posted.includes(K2.ISSUE_CLOSED_TEXT) && !posted.includes(K2.PAUSE_TEXT) && !posted.includes('様式は整っています。')
+      && patches.some((p) => p.title === K2.ISSUE_CLOSED_TITLE && p.body === K2.issueClosedBody()) && patches.some((p) => p.state === 'closed' && p.state_reason === 'not_planned')
+      && calls.some(([m, u]) => m === 'PUT' && /\/issues\/9\/lock$/.test(u)) && !calls.some(([, u]) => /\/users\/|labels=/.test(u));
+    return good ? null : JSON.stringify(calls.map(([m, u]) => m + ' ' + u.replace('https://api.github.com/repos/example/nusquama', '')));
+  }]);
 }
 
 /* 非同期の確かめ（PENDING）を、同期の検査がすべて済んだ後に順に動かしてから集計する（2026-11-19、検査 90）。 */
