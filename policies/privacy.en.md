@@ -20,7 +20,9 @@ The site is served by Vercel (United States). To serve it, Vercel may process an
 
 ## What an application for knighthood involves
 
-Applications for knighthood are meant to be received as public issues on GitHub (United States).
+Applications for knighthood were meant to be received as public issues on GitHub (United States).
+From 2026-11-30, applications for knighthood are not received in issues. This stays the same after applications reopen ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").
+What is handled when, after applications reopen, the operator checks the conditions on the operator's side for a person with the connection will be written into this section when applications reopen. The list below is kept as the form used when applications are received in issues.
 Applications have been paused since 2026-11-12, and no information is now being received through applications for knighthood. While applications are paused, the application form is not offered either ([Rules on Knighting](./knighting.en.md), "Pause in receiving applications").
 Once applications reopen, an application involves:
 

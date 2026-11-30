@@ -1,6 +1,6 @@
 # Disclaimer
 
-Last updated: 2026-11-14.
+Last updated: 2026-11-30.
 
 This is an English translation. The [Japanese version](./disclaimer.md) governs; if the two differ, the Japanese version applies.
 
@@ -54,7 +54,7 @@ The pages of Nusquama do not link to the operator's research pages, and the rese
 
 ## Applications for knighting
 
-Applications for knighting are received as public issues.
+From 2026-11-30, applications for knighting are not received in GitHub issues ([Rules on Knighting](./knighting.en.md), "Applications in issues are closed").
 The operator does not vouch that the correction described in an application is right.
 A name on the roll does not mean the operator recommends that person's correction, research or character.
 

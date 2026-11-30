@@ -60,6 +60,7 @@
  *
  * 様式の定義は tools/knighting-form.yml に置く。受付を止めているあいだは、issue の様式の一覧（.github/ISSUE_TEMPLATE/）に置かない
  * （2026-11-13 に Claude が決めた。点検の記録「2026-11-13：十四度目の見落とし」）。受付に戻すときに、定義をそこへ写す。
+ * 2026-11-30 からは写さない（叙任の規程「issue での願い出を閉じる」）。定義は、受付に戻すときの読み替えのもとに残す。
  * 停止のあいだに叙任の願い出として届いた issue は、題と本文を短い断りに替え、閉じて、書き込みを止める（ロック）。
  * 届いた願い出のうち、アカウント名と開いた日のほかを、運営者の記録として残さないためである（同じ日に Claude が決めた）。
  *
@@ -68,6 +69,12 @@
  * API など、ほかの道で開かれた issue は様式を通らず、ラベルも付かない。そうした issue が受付の停止のあいだに開かれ、題か本文に
  * 叙任の願い出の様式の見出しや印（formMarkers）を持つときは、ラベルの付いた願い出と同じに、題と本文を断りに替え、閉じて、書き込みを止める。
  * ほかの issue には何もしない（運営者が読む）。ラベルのない issue の題と本文も、記録に写さない。
+ *
+ * issue での願い出を閉じる（2026-11-30 に利用者が求め、Claude が決めた。叙任の規程「issue での願い出を閉じる」）：
+ * ISSUE_CLOSED_FROM から後に開かれた叙任の願い出は、受付に戻ったあとも受けない。受付の停止のあいだは停止の扱いを先に当てる。
+ * 受付に戻ったあとは、上の確認をせずに、issue では受けないことをコメントし、題と本文を断りに替え、閉じて、書き込みを止める。
+ * 様式の目印を持つラベルのない issue も、同じに扱う。受付に戻ったあとは、運営者が接点のある人について条件を運営者の側で確かめ、
+ * 名簿の行と官報の記事を足す（叙任の規程「リアルで合法的な接点」）。ここはその確かめを扱わない。
  */
 'use strict';
 const fs = require('fs');
@@ -147,6 +154,13 @@ const LABEL = '叙任';
 const REOPEN = null;
 const PAUSE_TEXT = '2026-11-12 から、叙任の願い出の受付を止めています（叙任の規程「受付の停止」）。授けることに関わるイタリアの法令の一点が、条文からは決まらないためです。受付に戻る日は決めていません。この願い出は受けず、この issue を閉じます。';
 const PAUSE_TEXT_EN = 'Since 2026-11-12, applications for knighting are not received (Rules on Knighting, "Pause in receiving applications"), because a point of Italian law concerning conferral is not settled by the texts. No date for reopening has been set. This application is not accepted, and this issue is closed.';
+/* issue での願い出を閉じる時（2026-11-30 に利用者が求め、Claude が決めた）。日付で終わらず、受付に戻す決め（REOPEN）でも開かない。 */
+const ISSUE_CLOSED_FROM = '2026-11-30T00:00:00+09:00';
+const ISSUE_CLOSED_TEXT = '2026-11-30 から、叙任の願い出を GitHub の issue では受けていません（叙任の規程「issue での願い出を閉じる」）。受付に戻ったあとも同じです。この願い出は受けず、この issue を閉じます。';
+const ISSUE_CLOSED_TEXT_EN = 'Since 2026-11-30, applications for knighting are not received in GitHub issues (Rules on Knighting, "Applications in issues are closed"). This stays the same after applications reopen. This application is not accepted, and this issue is closed.';
+const ISSUE_CLOSED_TITLE = '叙任の願い出（issue では受けない） / Application not received in issues';
+const ISSUE_CLOSED_BODY = 'GitHub の issue で届いた叙任の願い出です（叙任の規程「issue での願い出を閉じる」）。issue では受けないので、自動の確認が題と本文をこの断りに替え、閉じました。運営者が残すのは、開いた人のアカウント名と開いた日だけです（個人情報の取り扱い「保存の期間」）。';
+const ISSUE_CLOSED_BODY_EN = 'This application for knighting arrived in a GitHub issue (Rules on Knighting, "Applications in issues are closed"). Applications are not received in issues, so the automatic check replaced its title and body with this note and closed it. The operator keeps only the account name of the person who opened it and the date it was opened (Privacy, "How long data is kept").';
 /* 様式の定義の置き場。受付を止めているあいだは .github/ISSUE_TEMPLATE/ に置かない。 */
 const FORM = path.join('tools', 'knighting-form.yml');
 /* 停止のあいだに届いた願い出の題と本文を替える断り。替えたあとに残るのは、GitHub が記す開いた人のアカウント名と開いた日である。 */
@@ -276,6 +290,34 @@ function paused(opened, reopen = REOPEN) {
   return !(reopen && Number.isFinite(Date.parse(reopen.at)) && t >= Date.parse(reopen.at));
 }
 
+/* 純：issue を開いた時が、issue での願い出を閉じた時から後か。受付に戻す決めには拠らない。 */
+function issueClosed(opened) {
+  const t = Date.parse(opened);
+  return Number.isFinite(t) && t >= Date.parse(ISSUE_CLOSED_FROM);
+}
+
+/* 純：issue で届いた願い出の、替えたあとの本文。 */
+function issueClosedBody() {
+  return `${MARK}
+${ISSUE_CLOSED_BODY}
+
+${ISSUE_CLOSED_BODY_EN}
+`;
+}
+
+/* 純：issue で届いた願い出へのコメント。 */
+function issueClosedComment() {
+  return `${MARK}
+**issue での願い出を閉じる**
+
+${ISSUE_CLOSED_TEXT}
+
+${ISSUE_CLOSED_TEXT_EN}
+
+これは創作であり、遊びです。称号に法的な効力はありません。
+`;
+}
+
 /* 純：停止のあいだに届いた願い出の、替えたあとの本文。 */
 function pauseBody() {
   return `${MARK}
@@ -346,7 +388,7 @@ function formLike(issue, markers = formMarkers()) {
 function target(issue, opened, reopen = REOPEN, markers) {
   const labels = ((issue && issue.labels) || []).map((l) => (typeof l === 'string' ? l : (l && l.name) || ''));
   if (labels.includes(LABEL)) return 'label';
-  if (labels.length === 0 && paused(opened, reopen) && formLike(issue, markers)) return 'formlike';
+  if (labels.length === 0 && (paused(opened, reopen) || issueClosed(opened)) && formLike(issue, markers)) return 'formlike';
   return null;
 }
 
@@ -675,7 +717,7 @@ async function main() {
   const kind = target(issue, opened, reopen);
   if (!kind) { console.log('扱わない issue'); return; }
   const mine0 = ((await github('GET', '/issues/' + n + '/comments?per_page=100')) || []).find((c) => c.user.type === 'Bot' && c.body.startsWith(MARK));
-  /* ラベルのない issue（'formlike'）は、target が停止のあいだに開かれたものに限っている。 */
+  /* ラベルのない issue（'formlike'）は、target が停止のあいだか、issue での願い出を閉じた時から後に開かれたものに限っている。 */
   if (paused(opened, reopen)) {
     /* 受付の停止のあいだに開かれた願い出：訂正へのリンクも開かず、停止を書いて閉じる（完了ではなく、受けないものとして）。 */
     const body = pauseComment();
@@ -686,6 +728,17 @@ async function main() {
     await github('PATCH', '/issues/' + n, { state: 'closed', state_reason: 'not_planned' });
     await github('PUT', '/issues/' + n + '/lock', { lock_reason: 'resolved' });
     console.log('受付の停止のあいだ');
+    return;
+  }
+  if (issueClosed(opened)) {
+    /* 受付に戻ったあとでも、issue で届いた願い出は受けない：確かめをせず、断りを書いて閉じる（叙任の規程「issue での願い出を閉じる」）。 */
+    const note = issueClosedComment();
+    if (mine0) await github('PATCH', `/issues/comments/${mine0.id}`, { body: note });
+    else await github('POST', `/issues/${n}/comments`, { body: note });
+    await github('PATCH', `/issues/${n}`, { title: ISSUE_CLOSED_TITLE, body: issueClosedBody() });
+    await github('PATCH', `/issues/${n}`, { state: 'closed', state_reason: 'not_planned' });
+    await github('PUT', `/issues/${n}/lock`, { lock_reason: 'resolved' });
+    console.log('issue では受けない');
     return;
   }
   const form = parse(issue.body);
@@ -706,7 +759,7 @@ async function main() {
   console.log(result.ok ? '整っている' : '整っていない');
 }
 
-module.exports = { DOCUMENT, DOCUMENT_LABEL, DOCUMENT_DAYS, DOCUMENT_PENDING, documentDue, addDocument, MEETING, MEETING_LABEL, MEETING_DAYS, MEETING_MAX_DAYS, MEETING_PENDING, addMeeting, STRICT_FROM, OWN, PUBLISHED_FIELD, PUBLISHED_DAYS, ACCOUNT_YEARS, QUOTA_YEARS, REFUSED_LABEL, VENUES, venueOf, realDay, publishedProblem, yearsAfter, accountProblem, refusedProblem, lastKnighted, quotaEarliest,
+module.exports = { ISSUE_CLOSED_FROM, ISSUE_CLOSED_TEXT, ISSUE_CLOSED_TEXT_EN, ISSUE_CLOSED_TITLE, ISSUE_CLOSED_BODY, ISSUE_CLOSED_BODY_EN, issueClosed, issueClosedBody, issueClosedComment, DOCUMENT, DOCUMENT_LABEL, DOCUMENT_DAYS, DOCUMENT_PENDING, documentDue, addDocument, MEETING, MEETING_LABEL, MEETING_DAYS, MEETING_MAX_DAYS, MEETING_PENDING, addMeeting, STRICT_FROM, OWN, PUBLISHED_FIELD, PUBLISHED_DAYS, ACCOUNT_YEARS, QUOTA_YEARS, REFUSED_LABEL, VENUES, venueOf, realDay, publishedProblem, yearsAfter, accountProblem, refusedProblem, lastKnighted, quotaEarliest,
   ACCOUNT_LABEL, addAccount, REFUSED_ROW, addRefused, addQuota, refusedApplications, accountCreated, githubApi, FINDING, FINDING_POINTS, READ_UNSETTLED, findingProblem, JAPANESE_FROM, JAPANESE, ABROAD_FROM, ABROAD, HURDLE_FROM, AGE, PLACES_FIELD, PLACE_WORDS, PLACES_MIN, INTERVAL_DAYS, WAIT_DAYS, placesNamed, intervalProblem, INTERVAL_LABEL, addInterval, earliestDecision, previousApplications, LABEL, formMarkers, formLike, target, PAUSE_FROM, REOPEN, reopenProblem, PAUSE_TEXT, PAUSE_TEXT_EN, paused, pauseComment, FORM, PAUSE_TITLE, PAUSE_BODY, PAUSE_BODY_EN, pauseBody, github, main, MARK, PRESENCE_FROM, PRESENCE, NATIONALITY_FROM, NATIONALITY, PREMISE_FROM, PREMISE, FOREIGN_FROM, FOREIGN, DATED, CLOSED, linkProblem, requiredOaths, parse, check, comment, jstDay };
 
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
