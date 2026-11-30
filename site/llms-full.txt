@@ -240,6 +240,7 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 | 2026-11-26（日本時間） | 受付に戻ったあと（受付に戻る日と 2026-12-15 の遅いほうから）、日本の国籍を、様式の印に加えて、運営者が戸籍の個人事項証明書の画像で確かめると叙任の規程に書き、利用規約で予告する。画像は願い出ごとに作る非公開のリポジトリで受け、7 日以内に削除し、issue には結果の一行だけを記す。氏名と本籍は隠したものだけを受け、旅券・住民票・個人番号カードは受けず、個人番号は受け取らない。電子メールは使わない。Claude は画像を見ない。受付は止めたまま。2026-11-26 に利用者が求め、Claude が決めました | After applications reopen (from the later of the day they reopen and 2026-12-15), the Rules on Knighting have the operator check Japanese nationality by an image of a personal record certificate of the family register, in addition to the tick in the form, and the Terms of Use give notice of it. The image is received in a private repository created for each application and deleted within 7 days, and only a one-line result is recorded in the issue. Only images with the name and permanent domicile masked are accepted; no passport, certificate of residence or Individual Number Card is accepted, and no Individual Number is received. Email is not used. Claude does not see the images. Applications stay paused. The owner asked for this on 2026-11-26, and Claude decided it |
 | 2026-11-30（日本時間） | 受付に戻ったあと（受付に戻る日と 2026-12-15 の遅いほうから）、運営者が願い出た人と日本の国内で会い、話をして確かめ、確かめられたときはその場で騎士の呼び名を口で贈って叙任すると、叙任の規程「会って話をする確かめ」に書き、利用規約で予告する。叙任の式典はせず、書状・記章・証書などの物を渡さず、送らない。願い出・記録・騎士の名簿は、これまでどおりオンラインで行う。会うのは人目のある公共の場所で、日本時間の 10 時から 17 時のあいだだけとし、日時と場所は願い出ごとの非公開のリポジトリでだけ決めて、会った日から 7 日以内（会わなかったときも作った日から 30 日以内）に削除する。確かめるのは、アカウントにログインした画面、書類の確かめで見た証明書の原本、訂正の説明、誓いの印が本人のものであることの四つで、写真・動画・音声は記録しない。issue には、会った日から 7 日以内に、結果の一行と叙任のコメントを記し、名簿に行を足す。電子メールと電話は使わない。Claude はリポジトリを開かない。受付は止めたまま。2026-11-30 に利用者が求め、叙任を会った場で行うことも利用者が決めました。細かな定めは Claude が決めました | After applications reopen (from the later of the day they reopen and 2026-12-15), the Rules on Knighting ("Meeting and talking in person") have the operator meet the applicant in Japan and check by talking in person, and, when the check succeeds, knight the applicant there by giving the name of knight by word of mouth; the Terms of Use give notice of it. There is no knighting ceremony, and no letter, insignia, certificate or other object is handed over or sent. Applications, records and the roll of knights stay online. The meeting is in a public place where other people are around, only between 10:00 and 17:00 Japan time; the date and place are agreed only in a private repository for each application, deleted within 7 days after the meeting (and in any case within 30 days of its creation). Four things are checked: a screen signed in to the account, the original of the certificate seen in the document check, an explanation of the correction, and that the ticks on the oaths are the applicant's own. No photograph, video or sound is recorded. Within 7 days after the meeting, the one-line result and the knighting comment are recorded in the issue, and the row is added to the roll. Email and telephone are not used. Claude does not open the repository. Applications stay paused. The owner asked for this on 2026-11-30 and also decided that knighting is done at the meeting. Claude decided the details |
 | 2026-11-30（日本時間） | 受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ると、叙任の規程「リアルで合法的な接点」に書き、利用規約で予告する。オンラインだけの知り合い、接点を作るために会うこと、会って話をする確かめの場は、接点に数えない。ほかの条件はどれも外さない。同じ日から、叙任の願い出を GitHub の issue では受けず、受付に戻ったあとも様式を issue の様式の一覧に戻さないと、叙任の規程「issue での願い出を閉じる」に書く。issue で届いた叙任の願い出は、受付に戻ったあとも、自動の確認が題と本文を断りに替えて閉じる。受付に戻ったあとは、運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを名簿に足し、官報の記事にする。確かめの細目と issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書く。求め・誤りの知らせ・名簿は変えない。受付は止めたまま。2026-11-30 に利用者が求め、Claude が決めました | After applications reopen as well, the Rules on Knighting ("A real, lawful connection") limit knighting to people whom the operator already knows outside the internet, in a way that breaks no law; the Terms of Use give notice of it. Acquaintance only online, meeting in order to make a connection, and the meeting of "Meeting and talking in person" do not count as the connection. None of the other conditions is removed. From the same day, the Rules on Knighting ("Applications in issues are closed") have applications for knighting not received in GitHub issues, and the form not put back in the list of issue forms after applications reopen. An application for knighting that arrives in an issue is closed by the automatic check, which replaces its title and body with a note, also after applications reopen. After applications reopen, the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll, and writes it up as an article in the gazette. The details of the checks, and how the conditions tied to issues are read, will be written into the rules when applications reopen. Requests, reports of mistakes and the roll do not change. Applications stay paused. The owner asked for this on 2026-11-30, and Claude decided it |
+| 2026-11-30（日本時間） | 規程を法令ごとに読み直し、免責事項に「SNS について」を足して、どの頁の下の欄にも同じ断りを置く。SNS だけは緩く運用し、運営者の SNS の投稿はこのサイトの規程と検査の外にあり、食い違うときはこのサイトの記載が正で、法令は SNS でも守る。SNS の名もリンクも書かない。適法性の説明に景品表示法第5条第3号の点を足し、個人情報の取り扱いに漏えいの報告と知らせの条（個人情報保護法第26条）を挙げる。免責・定型約款の変更・開示の手数料・合意管轄・作り方の開示は、読み直して変えない。2026-11-30 に利用者が求め、Claude が書きました | The rules were reread law by law. "Social media" was added to the Disclaimer, and the same notice was put in the footer of every page. Only social media is run loosely: the operator's social media posts are outside this site's policies and checks, this site prevails where they differ, and the law is observed on social media too. No social media name or link is given. Article 5(iii) of the premiums and representations act was added to the explanation of legality, and the article on reporting and notifying leaks (Article 26 of the Act on the Protection of Personal Information) was named in the privacy policy. Liability, changes to standard terms, fees for disclosure, the agreed jurisdiction and the disclosure of how this was made were reread and left unchanged. The owner asked for this on 2026-11-30, and Claude wrote it |
 
 ---
 
@@ -1573,6 +1574,15 @@ GitHub の規約は、GitHub が GitHub Actions の利用を制限すること�
 運営者は、法令が責任を負わせる場合を除き、そうした行いについて責任を負いません。
 そうした行いのうち法令の要件に近づくものと、運営者からの忠告は、[適法性の説明](./legality.md)「規程の外で、要件に近づく行い」に挙げています。
 
+## SNS について
+
+SNS だけは、緩く運用しています。
+運営者の SNS の投稿は、このサイトの規程と検査の対象の外にあり、このサイトほど厳密には確かめていません。
+SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。
+SNS の投稿は、このサイトの規程や約束の一部ではありません。
+緩いのは確かめの厳密さのことで、法令は SNS でも守ります。
+2026-11-30 に利用者が求め、Claude が書きました。
+
 ## 作り方の開示
 
 ヌスクァマの文・国章・サイトは、運営者の求めにより Claude Code（Anthropic）で書きました。
@@ -1762,6 +1772,7 @@ PR の会話は、この確認の外にあり、運営者が読みます。
 個人データの漏えい・滅失・毀損で、法律が報告を求める事態が起きたときは、個人情報保護委員会に報告します。
 そのときは、本人にも、願い出の issue か、名簿の頁で知らせます。
 運営者の GitHub アカウントが乗っ取られて名簿が書き換えられたり消されたりしたときも、この事態として扱います。
+委員会への報告は個人情報保護法第26条第1項、本人への知らせは同条第2項によります。
 
 ## 開示・訂正・利用停止・削除の求め
 
@@ -2882,6 +2893,7 @@ Source: https://nusquama.vercel.app/policies/legality.html
 - **当てはまらない理由**：これらの法令が前提とする取引がない。消費者契約法については、万一適用される場合に備えて、[免責事項](./disclaimer.md)「責任」で、同法が適用されるときは免責の文を適用せず、軽過失による損害を含めて責任を負うと書いている。同法第8条第1項は責任の全部の免除を、第3項は軽過失に限ることを明らかにしない一部の免除を、無効とする。免責事項は、そのどちらにも当たらない。
 - **保つための決め**：[利用規約](./terms.md)「費用」。
 - **点検で足したこと（2026-11-12）**：景品表示法の「表示」は、事業者が自己の供給する商品や役務の取引について行う広告その他の表示である（景品表示法第2条第4項）。ヌスクァマには、その取引がない。
+- **点検で足したこと（2026-11-30）**：第5条第3号は、前の二号のほかに、商品や役務の取引に関する事項について一般消費者に誤認されるおそれがある表示で、内閣総理大臣が指定するものを禁じる（景品表示法第5条第3号）。ヌスクァマは、商品も役務も供給せず、広告を載せず、ほかの事業者に頼まれた表示も載せない。運営者の SNS の投稿は、このサイトの規程と検査の外にあるが、法令は SNS でも守る（[免責事項](./disclaimer.md)「SNS について」）。
 - **点検で足したこと（2026-11-12）**：消費者契約法の「事業者」は、法人その他の団体と、事業として、または事業のために契約の当事者となる個人である（消費者契約法第2条第2項）。条文は、事業に営利が要るとは書いていない。誰からでも叙任の願い出を受け、利用規約への同意を得ることを繰り返す運営が「事業として」に当たるかは、条文からは決まらない。運営者は、同法が適用されるものとして扱い、条ごとに確かめた。第8条第1項は、責任の全部の免除のほか、故意または重大な過失による責任の一部の免除も無効とする（第2号・第4号）。免責事項は、故意と重大な過失を免除の外に置き、同法が適用されるときは免責の文を適用しない。第8条の2（解除権を放棄させる条項）と第8条の3（後見開始などを理由とする解除権）に当たる条項はない。第9条（損害賠償の額の予定と違約金）については、利用規約が、違約金も法令が定める以上の賠償も求めないと書いている。第10条に照らす条項は、利用規約の合意管轄の定めと変更の定めである。合意管轄は専属的でなく、不利な変更は効力の前に示すので、運営者は、どちらも消費者の利益を一方的に害する条項に当たらないものとして扱う。利用規約は、法令が制限を認めない権利を制限しないと書いている。
 
 <!-- 条文 特定商取引法 第2条、景品表示法 第5条、消費者契約法 第2条、消費者契約法 第8条、消費者契約法 第10条 -->
@@ -3455,6 +3467,15 @@ The responsibility for anything a knight, a reader or a third party does against
 Except where the law makes the operator responsible, the operator is not responsible for such acts.
 Those of such acts that come near a law's elements, and the operator's caution, are listed in the [Legality Statement](./legality.en.md), "Acts outside the rules that come near a law's elements".
 
+## Social media
+
+Only social media is run loosely.
+The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site.
+Where a social media post and this site differ, this site prevails.
+Social media posts form no part of this site's terms or commitments.
+The looseness concerns only how strictly posts are checked; the law is observed on social media too.
+The owner asked for this on 2026-11-30, and Claude wrote it.
+
 ## How this was made
 
 Nusquama's text, emblem and site were written with Claude Code (Anthropic) at the operator's request.
@@ -3646,6 +3667,7 @@ How handling in other countries is prepared for is set out above, under "Providi
 If a leak, loss or damage of personal data occurs that the law requires to be reported, the operator reports it to the Personal Information Protection Commission.
 The persons concerned are then told too, in their application issue or on the page of the roll.
 If the operator's GitHub account is taken over and the roll is altered or erased, this is treated in the same way.
+The report to the Commission is made under Article 26(1) of the Act on the Protection of Personal Information, and the notice to the persons concerned under Article 26(2).
 
 ## Requests for disclosure, correction, suspension of use and deletion
 
@@ -4776,6 +4798,7 @@ The analysis below rests on the following facts. Each can be checked in the publ
 - **Why the law does not apply**: the transactions these laws assume do not exist. In case the Consumer Contract Act ever applies, the "Liability" section of the [Disclaimer](./disclaimer.en.md) says that the exclusion does not apply and that the operator is liable, including for slight negligence. Article 8(1) of that Act voids full exclusions of liability, and Article 8(3) voids partial exclusions that do not make clear they apply only to slight negligence. The Disclaimer falls under neither.
 - **Rules that keep this true**: Terms of Use, "Fees".
 - **Added in the review (2026-11-12)**: under the premiums and representations act, a "representation" is an advertisement or other representation a business makes about the trade in goods or services it supplies itself (Article 2(4) of that Act). Nusquama has no such trade.
+- **Added in the review (2026-11-30)**: Article 5(iii) prohibits, besides the two preceding items, a representation concerning matters relating to the trade in goods or services that is likely to be misunderstood by general consumers and that the Prime Minister designates (Article 5(iii) of the premiums and representations act). Nusquama supplies no goods or services, carries no advertisement, and carries no representation made at the request of another business. The operator's social media posts are outside this site's policies and checks, but the law is observed on social media too ([Disclaimer](./disclaimer.en.md), "Social media").
 - **Added in the review (2026-11-12)**: under the Consumer Contract Act, a "business" is a corporation or other body, or an individual who becomes a party to a contract as a business or for a business (Article 2(2) of that Act). The text does not say that a business must be run for profit. Whether running Nusquama, which repeatedly takes applications from anyone and obtains agreement to the Terms, counts as acting "as a business" cannot be settled from the text. The operator treats the Act as applying, and checked it article by article. Article 8(1) voids not only full exclusions of liability but also partial exclusions of liability for intent or gross negligence (items 2 and 4); the Disclaimer leaves intent and gross negligence outside the exclusion, and does not apply the exclusion where the Act applies. No clause falls under Article 8-2 (waiving the right to cancel) or Article 8-3 (cancellation because of guardianship and the like). On Article 9 (liquidated damages and penalties), the Terms say no penalty and no damages beyond what the law provides are asked for. The clauses to be weighed against Article 10 are the agreed court and the clause on changes. The agreed court is not exclusive, and a change to anyone's disadvantage is shown before it takes effect, so the operator treats neither as a clause that harms a consumer's interests one-sidedly. The Terms say they restrict no right that the law does not allow to be restricted.
 
 <!-- 条文 特定商取引法 第2条、景品表示法 第5条、消費者契約法 第2条、消費者契約法 第8条、消費者契約法 第10条 -->
