@@ -242,6 +242,7 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 | 2026-11-30（日本時間） | 受付に戻ったあとも、叙任するのは、運営者とオンラインの外で、法令に反しない形で既に知り合っている人に限ると、叙任の規程「リアルで合法的な接点」に書き、利用規約で予告する。オンラインだけの知り合い、接点を作るために会うこと、会って話をする確かめの場は、接点に数えない。ほかの条件はどれも外さない。同じ日から、叙任の願い出を GitHub の issue では受けず、受付に戻ったあとも様式を issue の様式の一覧に戻さないと、叙任の規程「issue での願い出を閉じる」に書く。issue で届いた叙任の願い出は、受付に戻ったあとも、自動の確認が題と本文を断りに替えて閉じる。受付に戻ったあとは、運営者が、接点のある人について規程の条件を運営者の側で確かめ、確かめ終えた人だけを名簿に足し、官報の記事にする。確かめの細目と issue に結び付いていた条件の読み替えは、受付に戻すときに規程に書く。求め・誤りの知らせ・名簿は変えない。受付は止めたまま。2026-11-30 に利用者が求め、Claude が決めました | After applications reopen as well, the Rules on Knighting ("A real, lawful connection") limit knighting to people whom the operator already knows outside the internet, in a way that breaks no law; the Terms of Use give notice of it. Acquaintance only online, meeting in order to make a connection, and the meeting of "Meeting and talking in person" do not count as the connection. None of the other conditions is removed. From the same day, the Rules on Knighting ("Applications in issues are closed") have applications for knighting not received in GitHub issues, and the form not put back in the list of issue forms after applications reopen. An application for knighting that arrives in an issue is closed by the automatic check, which replaces its title and body with a note, also after applications reopen. After applications reopen, the operator checks the conditions of the rules on the operator's side for a person with the connection, adds only those whose checks are complete to the roll, and writes it up as an article in the gazette. The details of the checks, and how the conditions tied to issues are read, will be written into the rules when applications reopen. Requests, reports of mistakes and the roll do not change. Applications stay paused. The owner asked for this on 2026-11-30, and Claude decided it |
 | 2026-11-30（日本時間） | 規程を法令ごとに読み直し、免責事項に「SNS について」を足して、どの頁の下の欄にも同じ断りを置く。SNS だけは緩く運用し、運営者の SNS の投稿はこのサイトの規程と検査の外にあり、食い違うときはこのサイトの記載が正で、法令は SNS でも守る。SNS の名もリンクも書かない。適法性の説明に景品表示法第5条第3号の点を足し、個人情報の取り扱いに漏えいの報告と知らせの条（個人情報保護法第26条）を挙げる。免責・定型約款の変更・開示の手数料・合意管轄・作り方の開示は、読み直して変えない。2026-11-30 に利用者が求め、Claude が書きました | The rules were reread law by law. "Social media" was added to the Disclaimer, and the same notice was put in the footer of every page. Only social media is run loosely: the operator's social media posts are outside this site's policies and checks, this site prevails where they differ, and the law is observed on social media too. No social media name or link is given. Article 5(iii) of the premiums and representations act was added to the explanation of legality, and the article on reporting and notifying leaks (Article 26 of the Act on the Protection of Personal Information) was named in the privacy policy. Liability, changes to standard terms, fees for disclosure, the agreed jurisdiction and the disclosure of how this was made were reread and left unchanged. The owner asked for this on 2026-11-30, and Claude wrote it |
 | 2026-11-30（日本時間） | 運営者のほかの人が書いたもの（issue の題・本文・コメント、メールの中身）を、同意があっても、どの言語モデルにも渡さないと、個人情報の取り扱いに書く。権利者の知らせの様式から、言語モデルに渡すことへの同意の欄を外し、渡さないと様式に書く。扱いを狭める変更なので、予告をせずにその日から効かせる。2026-11-29 までに同意のもとで渡したことがあった事実は、記録から消さない。2026-11-30 に利用者が求め、Claude が書きました | Nothing written by anyone other than the operator (the title, text and comments of an issue, or the content of an email) is given to any language model, even with consent, as the privacy policy now says. The box of consent to giving an issue to a language model was removed from the form for notices from rights holders, and the form now says that nothing is given. The change narrows the handling, so it took effect that day without notice. The fact that issues were given with consent up to 2026-11-29 stays in the record. The owner asked for this on 2026-11-30, and Claude wrote it |
+| 2026-12-01（日本時間） | 頁の見た目に装飾を足す。頁の上と下の欄に斜めの細い格子、広い画面の紙に細い枠と四隅の金の鉤、見出しに金の棒と細い線、区切りの線と国是と下の欄に菱形を置く。どれも線と色の面と菱形だけで、ここで書いたスタイルの規則から描き、ほかの者の紋章・旗・記章・サイトの見た目を写さない。日本語の見出しはかなを詰めて組み、本文の禁則を厳しくする。印刷では見出しと表の行を割らない。文は変えない。デザインに関する法的な扱いの「配色と配置」に記す。2026-12-01 に利用者が求め、Claude が決めました | The pages gain ornaments. The bands at the top and bottom of the page carry a fine diagonal lattice; on wide screens the sheet has a fine inner frame with gold brackets at its four corners; headings have a gold bar and a hairline; and lozenges mark dividing lines, the national motto and the band at the bottom. All are drawn only with lines, flat colour and lozenges, from style rules written here, and none copies the arms, flags, insignia or website look of anyone else. Japanese headings are set with proportional kana, and the body text follows stricter line-breaking rules. In print, headings and table rows are not split. No text changes. This is recorded under "Colours and layout" in the legal handling of the design. The owner asked for this on 2026-12-01, and Claude decided it |
 
 ---
 
@@ -2623,7 +2624,7 @@ Source: https://nusquama.vercel.app/policies/design.html
 
 # デザインに関する法的な扱い
 
-最終更新：2026-11-23。
+最終更新：2026-12-01。
 
 ## この頁について
 
@@ -2687,6 +2688,15 @@ Source: https://nusquama.vercel.app/policies/design.html
 幅が **840** px 以上の画面では、本文を紙の面に載せ、一行を全角でおよそ **37** 字にします。
 印刷では、影とぼかしと面の色の移り変わりを外し、平らに戻します。
 奥行きは、2026-11-23 に利用者が求め、Claude が決めました。
+
+装飾は、同じスタイルの中で、線と色の面と、45 度回した正方形（菱形）だけで描きます。
+装飾は **5** つです。頁の上と下の欄の斜めの細い格子、広い画面の紙の内側の細い枠と四隅の金の鉤、見出しの金の棒と細い線、区切りの線の中央の菱形、国是と下の欄の菱形です。
+どの装飾も、ほかの者の紋章・印章・旗・記章・ウェブサイトの見た目を写していません。画像のファイルも、生成した画像も使わず、ここで書いたスタイルの規則だけでできています。
+日本語の見出し・案内・入口の札・国是は、かなを詰める組み（palt）にし、本文は全角のまま組みます。
+本文は、行頭と行末の約物の禁則を厳しく取り（line-break: strict）、行頭の括弧の余白を詰めます。
+表の数字は、桁をそろえた字形（tabular-nums）で組みます。
+印刷では、見出しを次の段落から離さず、表の行・引用・断りの枠を頁の境で割りません。紙の枠と四隅の鉤は外します。
+装飾は、2026-12-01 に利用者が求め、Claude が決めました。
 
 ## 著作権
 
@@ -4523,7 +4533,7 @@ Source: https://nusquama.vercel.app/policies/design.en.html
 
 # Legal handling of the design
 
-Last updated: 2026-11-23.
+Last updated: 2026-12-01.
 
 This is an English translation. The [Japanese version](./design.md) governs; if the two differ, the Japanese version applies.
 
@@ -4589,6 +4599,15 @@ Spacing is taken from **7** steps of variables, and the rounding of corners from
 On screens **840** px wide or wider, the text sits on a sheet, and a line holds about **37** full-width characters.
 In print, shadows, blurs and gradients of surfaces are removed, and the page is flat again.
 The owner asked for the depth on 2026-11-23, and Claude decided it.
+
+Ornaments are drawn in the same style, only with lines, flat areas of colour and squares turned by 45 degrees (lozenges).
+There are **5** ornaments: the fine diagonal lattice on the bands at the top and bottom of the page; the fine inner frame of the sheet on wide screens, with gold brackets at its four corners; the gold bar and hairline under headings; the lozenge in the middle of a dividing line; and the lozenges beside the national motto and in the band at the bottom of the page.
+No ornament copies the arms, seal, flag, insignia or website look of anyone else. No image file and no generated image is used; the ornaments consist only of style rules written here.
+Japanese headings, the navigation, the entry cards and the national motto are set with proportional kana (palt); the body text keeps full-width spacing.
+The body text follows strict line-breaking rules for punctuation at the start and end of lines (line-break: strict), and trims the space of an opening bracket at the start of a line.
+Figures in tables are set as tabular figures (tabular-nums).
+In print, headings are kept with the paragraph that follows, and table rows, quotations and notice boxes are not split across pages. The frame of the sheet and its corner brackets are removed.
+The owner asked for the ornaments on 2026-12-01, and Claude decided them.
 
 ## Copyright
 
