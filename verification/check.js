@@ -5024,7 +5024,7 @@ console.log('\n87. 適法性の説明を頁に分ける（文に手を入れず�
     missed.length === 0, missed.join(' / '));
 }
 
-console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の権利の様式、任意の言語モデルの同意の欄、これまでの非公開の道だけ、名称と権利と適法性の説明と README と個人情報の取り扱いからつなぎ、研究の系列へつながない');
+console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の権利の様式、言語モデルに渡さないこと（2026-11-30 に同意の欄を外した）、これまでの非公開の道だけ、名称と権利と適法性の説明と README と個人情報の取り扱いからつなぎ、研究の系列へつながない');
 {
   /* 2026-11-18 に利用者が求め、Claude が書いた。名の商標の調べは、EUIPO で Nusquama と Nusquamae に当たるものがなく、J-PlatPat は確かめていない。
    * 調べを重ねずに進め、権利者からの知らせを受ける窓口を置く。非公開の道は、求めの様式の「非公開の連絡を求める」だけで、新しい道を作らない。
@@ -5033,17 +5033,19 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
   const FORM = '.github/ISSUE_TEMPLATE/rights.yml', URL = 'https://github.com/cpsbvbng26-dotcom/nusquama/issues/new?template=rights.yml';
   const PHRASE = 'I consent to the operator giving the title and text of this issue to Claude';
   const BOX = '        - label: この issue の題と本文を、運営者が Claude（Anthropic、米国）に渡すことに同意します。 / ' + PHRASE + ' (Anthropic, United States).\n          required: false\n';
+  /* 2026-11-30 に利用者が求め、Claude が決めた：同意の欄を外し、渡さないと様式と個人情報の取り扱いに書く。欄が戻れば落とす。 */
+  const NOGIVE = ['        この issue の題・本文・コメントは、どの言語モデルにも渡しません。運営者が自分で読みます。2026-11-30 に、言語モデルに渡すことへの同意の欄を外しました。\n', '        The title, text and comments of this issue are given to no language model. The operator reads them in person.'];
   const NEED = ['labels: ["求め"]', '      label: どの権利か\n', '        - 商標、または紛らわしい名\n        - 著作権\n        - 肖像やパブリシティ\n        - そのほかの権利\n',
     '      label: どこにあるか\n', '      label: どんな権利か\n', '登録されていればその登録番号と登録した官庁', '      label: 何を求めるか\n', '      label: どう関わるか\n',
     '        - 権利を持っている\n        - 権利者の代理をしている\n', 'この国は創作であり、遊びです。', 'この issue は公開されます。本名・住所・所属・連絡先は書きません。',
     '種類に「非公開の連絡を求める」を選び、ほかは空のまま出します。運営者が非公開で答えるのは、GitHub のプロフィールに連絡先を公開している人にだけです。https://github.com/cpsbvbng26-dotcom/nusquama/issues/new?template=request.yml',
-    '印がなければ、運営者は、Claude にもほかの言語モデルにも渡さずに知らせを扱います。この issue のコメントは、言語モデルに渡しません。'];
+    ...NOGIVE];
   const SEC = { 'policies/names.md': '## 権利者の方へ', 'policies/names.en.md': '## For rights holders' };
   const SAY = { 'policies/names.md': ['[削除・訂正・辞退の求め](./requests.md)の「公開できない求め」の手順によります。', '権利が確かめられたときは、運営者が名を変えるか、その文や国章を使うのをやめます。', '変えたことは[年表](../README.md)と官報に記します。'],
     'policies/names.en.md': ['"Requests that cannot be made in public" in [Requests for removal, correction or withdrawal](./requests.en.md) apply.', 'If the right is confirmed, the operator changes the name, or stops using the text or the emblem.'] };
   const LEG = { 'policies/legality.md': ['### 商標と表示', '- **権利者の方へ（2026-11-18）**：', '[名称と権利](./names.md)の「権利者の方へ」'], 'policies/legality.en.md': ['### Trademarks and indications', '- **For rights holders (2026-11-18)**: ', '[Names and rights](./names.en.md), "For rights holders"'] };
-  const PRIV = { 'policies/privacy.md': ['2026-11-18 から、[権利者の知らせ](' + URL + ')の様式で開かれた issue のうち、言語モデルに渡ることへの同意の欄に印があるものは', '印がなければ、運営者は、Claude にもほかの言語モデルにも渡さずに知らせを扱います。issue のコメントは、言語モデルに渡しません。'],
-    'policies/privacy.en.md': ['From 2026-11-18, for an issue opened with the form [Notice from a rights holder](' + URL + ') whose box of consent to a language model is ticked', 'Without it, the operator handles the notice without giving it to Claude or to any other language model. Comments on the issue are not given to a language model.'] };
+  const PRIV = { 'policies/privacy.md': ['2026-11-30 から、運営者のほかの人が書いたものは、どの言語モデルにも渡しません。', '同意があっても渡しません。', '[権利者の知らせ](' + URL + ')の様式からも、言語モデルに渡すことへの同意の欄を外しました。', '2026-11-18 から 2026-11-29 までは、その様式で開かれた issue のうち、同意の欄に印があるものの題と本文を、運営者が Claude（Anthropic、米国）に渡すことがありました。', 'この期間の事実は、記録から消しません。'],
+    'policies/privacy.en.md': ['From 2026-11-30, nothing written by anyone other than the operator is given to any language model.', 'Nothing is given even with consent.', 'The box of consent to giving an issue to a language model was also removed from the form [Notice from a rights holder](' + URL + ').', 'From 2026-11-18 to 2026-11-29, for an issue opened with that form whose consent box was ticked, the operator could give its title and text to Claude (Anthropic, United States).', 'The facts of that period stay in the record.'] };
   const README_SAY = '名や国章、サイトの文が権利を侵していると考える権利者は、[権利者の知らせ](' + URL + ')の様式で知らせることができます。扱いは[名称と権利](policies/names.md)の「権利者の方へ」にあります。';
   const ROW = '| 2026-11-18（日本時間） | 権利者の知らせの様式を置き、名称と権利に「権利者の方へ」を書く。';
   const BUILT = ['site/policies/names.html', 'site/policies/names.en.html', 'site/index.html'];
@@ -5058,9 +5060,7 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
     const y = x[FORM];
     if (y === null || y === undefined) bad.push('様式がない');
     else {
-      const consent = (y.split('\n  - type: ').find((s) => /^checkboxes\n    id: consent\n/.test(s)) || '') + '\n';
-      if (!consent.includes(BOX)) bad.push('任意の同意の欄と決まった文がない');
-      if (/required: true/.test(consent)) bad.push('同意の欄が必須');
+      if (/\n    id: consent\n/.test(y) || y.includes(PHRASE) || y.includes(BOX.trim())) bad.push('言語モデルに渡すことへの同意の欄が残っている');
       for (const s of NEED) if (!y.includes(s)) bad.push('様式：' + s.trim().slice(0, 20));
       if (RESEARCH.test(y)) bad.push('様式が研究の系列につなぐ');
       if (/@[a-z0-9-]+\.[a-z]/i.test(y)) bad.push('様式にメールアドレス');
@@ -5081,7 +5081,7 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
       if (!b || !b.includes('](' + URL + ')') || !b.includes(link)) bad.push(f + '：商標と表示から様式と節へつながない');
       parts.push(b);
     }
-    for (const [f, ws] of Object.entries(PRIV)) { const s = String(x[f] || ''); for (const w of ws) if (!s.includes(w)) bad.push(f + '：' + w.slice(0, 24)); const i = s.indexOf(ws[0]); parts.push(i < 0 ? '' : s.slice(i, s.indexOf('\n', s.indexOf(ws[1])))); }
+    for (const [f, ws] of Object.entries(PRIV)) { const s = String(x[f] || ''); for (const w of ws) if (!s.includes(w)) bad.push(f + '：' + w.slice(0, 24)); const i = s.indexOf(ws[0]); parts.push(i < 0 ? '' : s.slice(i, s.indexOf('\n', s.indexOf(ws[ws.length - 1])))); }
     const rd = String(x['README.md'] || '');
     if (!sectionOf(rd, '## 規程\n').includes(README_SAY)) bad.push('README の規程の節から様式へつながない');
     parts.push(README_SAY);
@@ -5093,13 +5093,13 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
     return bad;
   }
   const now = verdict(real);
-  ok('権利者の知らせの様式が、どの権利か・どこにあるか・どんな権利か・何を求めるか・どう関わるかを尋ね、任意の同意の欄に決まった文を持ち、非公開は求めの様式の「非公開の連絡を求める」だけに案内し、名称と権利（日本語と英語）・適法性の説明の「商標と表示」（日本語と英語）・README・個人情報の取り扱い（日本語と英語）・生成した頁からつながり、年表に行があり、どれも ORCID にも研究のサイトにもつながない',
+  ok('権利者の知らせの様式が、どの権利か・どこにあるか・どんな権利か・何を求めるか・どう関わるかを尋ね、言語モデルに渡すことへの同意の欄を持たずに渡さないと書き、非公開は求めの様式の「非公開の連絡を求める」だけに案内し、名称と権利（日本語と英語）・適法性の説明の「商標と表示」（日本語と英語）・README・個人情報の取り扱い（日本語と英語）・生成した頁からつながり、年表に行があり、どれも ORCID にも研究のサイトにもつながない',
     now.length === 0, now.slice(0, 6).join(' / '));
   const mut = (f, a, b) => Object.assign({}, real, { [f]: String(real[f] || '').replace(a, b) });
   const breaks = [
     ['様式を外す', Object.assign({}, real, { [FORM]: null })],
-    ['同意の欄を必須にする', mut(FORM, '(Anthropic, United States).\n          required: false', '(Anthropic, United States).\n          required: true')],
-    ['決まった文を変える', mut(FORM, ' / ' + PHRASE, ' / I agree that the operator gives the title and text of this issue to Claude')],
+    ['同意の欄を戻す', mut(FORM, '\n  - type: markdown\n    attributes:\n      value: |\n' + NOGIVE[0], '\n  - type: checkboxes\n    id: consent\n    attributes:\n      label: x\n      options:\n' + BOX + '  - type: markdown\n    attributes:\n      value: |\n' + NOGIVE[0])],
+    ['様式の渡さない文を変える', mut(FORM, NOGIVE[1], '        The title and text of this issue may be given to Claude.')],
     ['欄を一つ外す', mut(FORM, '      label: どう関わるか\n', '      label: 立場\n')],
     ['新しい非公開の道を作る', mut(FORM, '種類に「非公開の連絡を求める」を選び、ほかは空のまま出します。', 'メールで送ります。')],
     ['様式から ORCID につなぐ', mut(FORM, '      label: どう関わるか\n', '      label: どう関わるか\n      description: ORCID iD を添えます。\n')],
@@ -5109,7 +5109,8 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
     ['節に答えの日数を約束する', mut('policies/names.md', '運営者は、すべての知らせを読みます。', '運営者は、すべての知らせを 7 日以内に読みます。')],
     ['商標と表示の行を外す', mut('policies/legality.md', '- **権利者の方へ（2026-11-18）**：', '- **権利者へ**：')],
     ['英語の商標と表示から節へのつなぎを外す', mut('policies/legality.en.md', '[Names and rights](./names.en.md), "For rights holders"', '[Names and rights](./names.en.md)')],
-    ['個人情報の取り扱いから印の条件を外す', mut('policies/privacy.md', '印がなければ、運営者は、Claude にもほかの言語モデルにも渡さずに知らせを扱います。', '')],
+    ['個人情報の取り扱いから「同意があっても渡しません」を外す', mut('policies/privacy.md', '同意があっても渡しません。', '')],
+    ['英語の個人情報の取り扱いから前の期間を外す', mut('policies/privacy.en.md', 'The facts of that period stay in the record.', '')],
     ['README から様式を外す', mut('README.md', README_SAY, '')],
     ['年表から求めた人と書いた者を外す', mut('README.md', '。2026-11-18 に利用者が求め、Claude が書きました |', ' |')],
     ['足した文から研究の ORCID につなぐ', mut('policies/names.md', '運営者は、すべての知らせを読みます。', '運営者は、すべての知らせを読みます。https://orcid.org/0000-0000-0000-0000')],
@@ -5117,7 +5118,7 @@ console.log('\n88. 権利者の知らせ（2026-11-18）：名・国章・文の
     ['ラベルをそろえない', mut('.github/workflows/labels.yml', 'gh label create "求め"', 'gh label create "願い"')],
   ];
   const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
-  ok('壊して確かめる：様式・同意の欄の必須・決まった文・欄・非公開の道・様式の ORCID と研究のサイト・節・英語のリンク・日数の約束・商標と表示（日本語と英語）・個人情報の取り扱い・README・年表・足した文の ORCID・生成した頁・ラベルのどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
+  ok('壊して確かめる：様式・同意の欄が戻ること・渡さない文・欄・非公開の道・様式の ORCID と研究のサイト・節・英語のリンク・日数の約束・商標と表示（日本語と英語）・個人情報の取り扱い・README・年表・足した文の ORCID・生成した頁・ラベルのどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
     missed.length === 0, missed.join(' / '));
 }
 
