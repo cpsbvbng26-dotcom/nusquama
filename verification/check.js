@@ -6004,7 +6004,7 @@ console.log('\n93. デザインに関する法的な扱い（2026-11-23）：部
     ['規程の一覧から外す', Object.assign({}, real, { __policies: real.__policies.filter((p) => p !== 'design') })],
     ['README の一覧から外す', w('README.md', '- [デザインに関する法的な扱い](policies/design.md)\n', '')],
     ['年表から求めた人を外す', w('README.md', 'を、取り寄せた条文とともに書く。2026-11-22 に利用者が求め、Claude が書きました |', 'を、取り寄せた条文とともに書く |')],
-    ['最終更新の日をずらす', w('policies/design.en.md', 'Last updated: 2026-11-23.', 'Last updated: 2026-11-22.')],
+    ['最終更新の日をずらす', w('policies/design.en.md', 'Last updated: 2026-12-01.', 'Last updated: 2026-11-30.')],
   ];
   const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
   ok('壊して確かめる：節・一覧と配る画像・許諾・書体のファイルと規則と数と総称・動き・フォーカス・配色の比・区画の形・本文へのリンク・下の欄・拡大・図の形・条文の印と文と写し・「」の語句・取り寄せた日・LICENSE・要旨の断り・確かめていない文・事業者・弁護士・研究の系列・規程の一覧・README・年表・最終更新のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
@@ -7692,6 +7692,100 @@ console.log('\n103. 法の詰めと、SNS の断り（2026-11-30）：免責事�
   ];
   const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
   ok('壊して確かめる：免責事項（三つの文・所在・節の並び、英語の二つ）・下の欄の文（日本語と英語）・下の欄に置くこと（日本語と英語）・生成した頁（日本語と英語の断り・SNS の名）・適法性の説明（日本語と英語）・個人情報の取り扱い（日本語と英語）・最終更新・年表（行・名を書かない文）・記録（判定の数・記していない条・公記号・弁護士・調べた法令）のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
+    missed.length === 0, missed.join(' / '));
+}
+
+console.log('\n104. 装飾（2026-12-01）：装飾の数と形（線・色の面・菱形だけ）、帯の格子の淡さ、紙の枠と四隅の鉤、かなを詰める組みの及ぶ所、禁則、表の数字、印刷で割らないことと枠を外すことが、スタイルとデザインの記録（日本語と英語）で合う');
+{
+  /* 2026-12-01 に利用者が求め、Claude が決めた。デザインの記録「配色と配置」に書いた装飾の数と約束を、スタイル（build.js の STYLE）から数え直す。
+   * 確かめる関数に壊した入力を渡し、落ちることも確かめる（壊して確かめる）。 */
+  const real = { style: B.STYLE, ja: read('policies/design.md'), en: read('policies/design.en.md'), readme: read('README.md') };
+  const LATTICE = 'repeating-linear-gradient(45deg, var(--lattice) 0 1px, transparent 1px 10px), repeating-linear-gradient(-45deg, var(--lattice) 0 1px, transparent 1px 10px)';
+  const CORNER = 'linear-gradient(var(--rule), var(--rule))';
+  const PALT = 'h1, h2, h3, header .name, header nav a, .entries b, .motto { font-feature-settings: "palt"; }';
+  const SAY = {
+    ja: ['装飾は、同じスタイルの中で、線と色の面と、45 度回した正方形（菱形）だけで描きます。', 'どの装飾も、ほかの者の紋章・印章・旗・記章・ウェブサイトの見た目を写していません。画像のファイルも、生成した画像も使わず、ここで書いたスタイルの規則だけでできています。',
+      '日本語の見出し・案内・入口の札・国是は、かなを詰める組み（palt）にし、本文は全角のまま組みます。', '本文は、行頭と行末の約物の禁則を厳しく取り（line-break: strict）、行頭の括弧の余白を詰めます。', '表の数字は、桁をそろえた字形（tabular-nums）で組みます。',
+      '印刷では、見出しを次の段落から離さず、表の行・引用・断りの枠を頁の境で割りません。紙の枠と四隅の鉤は外します。', '装飾は、2026-12-01 に利用者が求め、Claude が決めました。'],
+    en: ['Ornaments are drawn in the same style, only with lines, flat areas of colour and squares turned by 45 degrees (lozenges).', 'No ornament copies the arms, seal, flag, insignia or website look of anyone else. No image file and no generated image is used; the ornaments consist only of style rules written here.',
+      'Japanese headings, the navigation, the entry cards and the national motto are set with proportional kana (palt); the body text keeps full-width spacing.', 'Figures in tables are set as tabular figures (tabular-nums).',
+      'In print, headings are kept with the paragraph that follows, and table rows, quotations and notice boxes are not split across pages. The frame of the sheet and its corner brackets are removed.', 'The owner asked for the ornaments on 2026-12-01, and Claude decided them.'],
+  };
+  const COUNT = { ja: /^装飾は \*\*(\d+)\*\* つです。(.+)$/m, en: /^There are \*\*(\d+)\*\* ornaments: (.+)$/m };
+  function verdict(x) {
+    const bad = [], css = String(x.style || '');
+    /* 同じ選び方の規則が二つ以上あれば、中身をつないで読む。 */
+    const rule = (sel) => [...css.matchAll(new RegExp('(?:^|\\n|\\} )' + sel.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' \\{([^}]*)\\}', 'g'))].map((m) => m[1]).join(' ');
+    const sheet = (/^@media \(min-width: 840px\) \{ body \{[^}]*\} main \{([^}]*)\} \}$/m.exec(css) || [])[1] || '';
+    /* 装飾ごとに、スタイルにあるかどうか。 */
+    const ORN = [
+      ['帯の格子', rule('header').includes(LATTICE) && rule('footer').includes(LATTICE)],
+      ['紙の枠と四隅の鉤', sheet.split(CORNER).length - 1 === 8 && sheet.includes('outline: 1px solid var(--line); outline-offset: -12px;')],
+      ['見出しの金の棒と細い線', /\/ 3rem 3px no-repeat, linear-gradient\(var\(--line\), var\(--line\)\) 0 100% \/ 100% 1px no-repeat;/.test(rule('h1::after'))],
+      ['区切りの菱形', /transform: rotate\(45deg\)/.test(rule('hr::after'))],
+      ['国是と下の欄の菱形', /transform: rotate\(45deg\)/.test(rule('.motto::before, .motto::after')) && /transform: rotate\(45deg\)/.test(rule('footer .seal::before'))],
+    ];
+    for (const [k, v] of ORN) if (!v) bad.push('スタイルに装飾がない：' + k);
+    /* 形：回すのは 45 度だけ（菱形）。外のもの・画像・書体を読まない。 */
+    const rot = [...css.matchAll(/rotate\(([^)]*)\)/g)].map((m) => m[1]);
+    if (rot.some((r) => r !== '45deg')) bad.push('45 度でない回転：' + rot.filter((r) => r !== '45deg').join(','));
+    if (/url\(|@import|@font-face|image-set|element\(/i.test(css)) bad.push('スタイルが外のものか画像を読む');
+    /* 帯の格子は淡く、二つの配色で金の色の rgba だけ（文字の比を変えない）。 */
+    for (const [name, re] of [['明るい', /^:root \{[^}]*--lattice: rgba\((\d+), (\d+), (\d+), ([\d.]+)\);/m], ['暗い', /prefers-color-scheme: dark\) \{ :root \{[^}]*--lattice: rgba\((\d+), (\d+), (\d+), ([\d.]+)\);/]]) {
+      const m = re.exec(css);
+      if (!m || m.slice(1, 4).join(',') !== '232,207,116' || !(Number(m[4]) > 0 && Number(m[4]) <= 0.06)) bad.push(name + '配色の格子の色か淡さ');
+    }
+    /* かなを詰める組みは、見出し・案内・札・国是だけ。本文には及ぼさない。 */
+    const palts = css.split('\n').filter((l) => /"palt"/.test(l));
+    if (palts.length !== 1 || palts[0] !== PALT) bad.push('かなを詰める組みの及ぶ所');
+    if (/font-feature-settings/.test(rule('body')) || /font-feature-settings/.test(rule('p, li'))) bad.push('本文にかなを詰める組み');
+    if (!/line-break: strict; text-spacing-trim: trim-start;/.test(rule('body'))) bad.push('本文の禁則');
+    if (!rule('th, td').includes('font-variant-numeric: lining-nums tabular-nums;')) bad.push('表の数字');
+    /* 印刷：割らないことと、紙の枠を外すこと（四隅の鉤は main の面を平らにすると消える）。 */
+    const print = (/^@media print \{ (.*) \}$/m.exec(css) || [])[1] || '';
+    if (!print.includes('h1, h2, h3 { break-after: avoid; } tr, blockquote, figure, .notice { break-inside: avoid; }')) bad.push('印刷で割る');
+    if (!print.includes('main { margin: 0; padding: 0; border: 0; outline: 0; }')) bad.push('印刷で紙の枠を残す');
+    if (!/ ([^{}]*\bmain\b[^{}]*) \{ background: none; \}/.test(print)) bad.push('印刷で四隅の鉤を残す');
+    if (/animation|transition|@keyframes/i.test(css)) bad.push('スタイルに動きがある');
+    /* 記録：数と並べた装飾、約束の文、年表の行。 */
+    for (const lang of ['ja', 'en']) {
+      const t = String(x[lang] || ''), m = COUNT[lang].exec(t);
+      if (!m) { bad.push(lang + '：装飾の数の文がない'); continue; }
+      const listed = lang === 'ja' ? m[2].replace(/です。$/, '').split('、') : m[2].replace(/\.$/, '').split(/; (?:and )?/);
+      if (Number(m[1]) !== ORN.length || listed.length !== ORN.length) bad.push(lang + '：装飾の数 ' + m[1] + '（並べたもの ' + listed.length + '）が、スタイルの ' + ORN.length + ' と違う');
+      for (const w of SAY[lang]) if (!t.includes(w)) bad.push(lang + '：' + w.slice(0, 24));
+    }
+    const row = String(x.readme || '').split('\n').find((l) => l.startsWith('| 2026-12-01（日本時間） | 頁の見た目に装飾を足す。')) || '';
+    if (!row.includes('ほかの者の紋章・旗・記章・サイトの見た目を写さない') || !row.includes('none copies the arms, flags, insignia or website look of anyone else') || !row.includes('2026-12-01 に利用者が求め、Claude が決めました')) bad.push('年表の行');
+    return bad;
+  }
+  const now = verdict(real);
+  ok('装飾：数（' + 5 + '）と形、帯の格子の淡さ、紙の枠と四隅の鉤、かなを詰める組みの及ぶ所、禁則、表の数字、印刷で割らず枠を外すこと、記録（日本語と英語）と年表が、スタイルと合う', now.length === 0, now.slice(0, 6).join(' / '));
+  const st = (a, b) => Object.assign({}, real, { style: real.style.replace(a, b) });
+  const rec = (k, a, b) => Object.assign({}, real, { [k]: real[k].replace(a, b) });
+  const breaks = [
+    ['下の欄から格子を外す', st('footer { margin-top: 32px; background: ' + LATTICE + ', ', 'footer { margin-top: 32px; background: ')],
+    ['四隅の鉤を一本外す', st(CORNER + ' left 11px top 11px / 22px 2px no-repeat, ', '')],
+    ['紙の内側の枠を外す', st(' outline: 1px solid var(--line); outline-offset: -12px;', '')],
+    ['見出しの細い線を外す', st(', linear-gradient(var(--line), var(--line)) 0 100% / 100% 1px no-repeat; }', '; }')],
+    ['区切りの菱形を 30 度にする', st('margin: 2.5px auto 0; background: var(--rule); transform: rotate(45deg);', 'margin: 2.5px auto 0; background: var(--rule); transform: rotate(30deg);')],
+    ['下の欄の菱形を外す', st(/\nfooter \.seal::before \{[^}]*\}/, '')],
+    ['格子を濃くする', st('--lattice: rgba(232, 207, 116, 0.05);', '--lattice: rgba(232, 207, 116, 0.3);')],
+    ['暗い配色の格子を別の色にする', st('--lattice: rgba(232, 207, 116, 0.035);', '--lattice: rgba(255, 0, 0, 0.035);')],
+    ['本文にかなを詰める組みを及ぼす', st('h1, h2, h3, header .name', 'p, h1, h2, h3, header .name')],
+    ['本文の禁則を外す', st('line-break: strict; ', '')],
+    ['表の数字の字形を外す', st('th, td { font-variant-numeric: lining-nums tabular-nums; }', 'th, td { }')],
+    ['印刷で表の行を割る', st('tr, blockquote, figure, .notice { break-inside: avoid; }', 'blockquote, figure, .notice { break-inside: avoid; }')],
+    ['印刷で紙の枠を残す', st('main { margin: 0; padding: 0; border: 0; outline: 0; }', 'main { margin: 0; padding: 0; border: 0; }')],
+    ['画像を読む装飾を足す', Object.assign({}, real, { style: real.style + '\n.motto { background: url(x.png); }' })],
+    ['日本語の記録の装飾の数を変える', rec('ja', '装飾は **5** つです。', '装飾は **6** つです。')],
+    ['英語の記録の並べた装飾を一つ外す', rec('en', '; the lozenge in the middle of a dividing line', '')],
+    ['日本語の記録から写さない文を外す', rec('ja', 'どの装飾も、ほかの者の紋章・印章・旗・記章・ウェブサイトの見た目を写していません。', '')],
+    ['英語の記録から印刷の文を外す', rec('en', 'In print, headings are kept with the paragraph that follows,', 'In print,')],
+    ['年表の行を外す', rec('readme', /\n\| 2026-12-01（日本時間） \| 頁の見た目に装飾を足す。[^\n]*/, '')],
+  ];
+  const missed = breaks.filter(([, y]) => verdict(y).length === 0).map(([k]) => k);
+  ok('壊して確かめる：格子・四隅の鉤・紙の枠・見出しの線・菱形の角度・下の欄の菱形・格子の濃さと色・かなを詰める組みの及ぶ所・禁則・表の数字・印刷で割ることと枠・画像・記録の数と並び・写さない文・印刷の文・年表の行のどれでも落ちる（' + (breaks.length - missed.length) + ' / ' + breaks.length + '）',
     missed.length === 0, missed.join(' / '));
 }
 
