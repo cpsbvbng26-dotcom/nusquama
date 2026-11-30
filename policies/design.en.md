@@ -1,6 +1,6 @@
 # Legal handling of the design
 
-Last updated: 2026-11-23.
+Last updated: 2026-12-01.
 
 This is an English translation. The [Japanese version](./design.md) governs; if the two differ, the Japanese version applies.
 
@@ -66,6 +66,15 @@ Spacing is taken from **7** steps of variables, and the rounding of corners from
 On screens **840** px wide or wider, the text sits on a sheet, and a line holds about **37** full-width characters.
 In print, shadows, blurs and gradients of surfaces are removed, and the page is flat again.
 The owner asked for the depth on 2026-11-23, and Claude decided it.
+
+Ornaments are drawn in the same style, only with lines, flat areas of colour and squares turned by 45 degrees (lozenges).
+There are **5** ornaments: the fine diagonal lattice on the bands at the top and bottom of the page; the fine inner frame of the sheet on wide screens, with gold brackets at its four corners; the gold bar and hairline under headings; the lozenge in the middle of a dividing line; and the lozenges beside the national motto and in the band at the bottom of the page.
+No ornament copies the arms, seal, flag, insignia or website look of anyone else. No image file and no generated image is used; the ornaments consist only of style rules written here.
+Japanese headings, the navigation, the entry cards and the national motto are set with proportional kana (palt); the body text keeps full-width spacing.
+The body text follows strict line-breaking rules for punctuation at the start and end of lines (line-break: strict), and trims the space of an opening bracket at the start of a line.
+Figures in tables are set as tabular figures (tabular-nums).
+In print, headings are kept with the paragraph that follows, and table rows, quotations and notice boxes are not split across pages. The frame of the sheet and its corner brackets are removed.
+The owner asked for the ornaments on 2026-12-01, and Claude decided them.
 
 ## Copyright
 
