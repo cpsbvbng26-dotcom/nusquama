@@ -1157,6 +1157,24 @@
       "article": "18",
       "sha256": "d27ce9ee83b22307a8d97616bed1c67565ae6b1366480e4c2e7b66e4b42fd104",
       "title": "旅券法"
+    },
+    {
+      "name": "医師法",
+      "label": "第17条",
+      "law_id": "323AC0000000201",
+      "article": "17"
+    },
+    {
+      "name": "薬機法",
+      "label": "第66条",
+      "law_id": "335AC0000000145",
+      "article": "66"
+    },
+    {
+      "name": "薬機法",
+      "label": "第68条",
+      "law_id": "335AC0000000145",
+      "article": "68"
     }
   ],
   "policies": [
