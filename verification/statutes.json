@@ -1157,6 +1157,30 @@
       "article": "18",
       "sha256": "d27ce9ee83b22307a8d97616bed1c67565ae6b1366480e4c2e7b66e4b42fd104",
       "title": "旅券法"
+    },
+    {
+      "name": "医師法",
+      "label": "第17条",
+      "law_id": "323AC0000000201",
+      "article": "17",
+      "sha256": "beeea36d7d92097d64a1e44936bb211bd1398f71192560c7fc4a12473fff12a7",
+      "title": "医師法"
+    },
+    {
+      "name": "薬機法",
+      "label": "第66条",
+      "law_id": "335AC0000000145",
+      "article": "66",
+      "sha256": "d5ffbc7c78ec5e84868f31fc1870f2011e4862122cf316a22497d7d8299a0169",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律"
+    },
+    {
+      "name": "薬機法",
+      "label": "第68条",
+      "law_id": "335AC0000000145",
+      "article": "68",
+      "sha256": "a2850ff3edf39c408902ff487e98bad6e20cfe972f8f6619d691592aa0e8ee17",
+      "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律"
     }
   ],
   "policies": [
@@ -1179,5 +1203,5 @@
       "commit": "166eb97e485b7de3cd5dbaf8c8d16e4310fda46c"
     }
   ],
-  "recorded": "2026-11-26"
+  "recorded": "2026-12-01"
 }
