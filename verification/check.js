@@ -5919,8 +5919,9 @@ console.log('\n93. デザインに関する法的な扱い（2026-11-23）：部
       if (!e || !TX[k] || crypto.createHash('sha256').update(TX[k], 'utf8').digest('hex') !== e.sha256) bad.push(k + ' を見張りが記していない');
       if (!CT || CT[k] !== TX[k]) bad.push(k + ' がコミット 85dd680 の写しと違う');
     }
-    /* 頁の日はコミット 85dd680 の写しの日（2026-11-22）。2026-11-26 に、見張りが逃亡犯罪人引渡法第2条を記して、表の記した日が改まった（検査 99）。 */
-    if (ST.recorded !== '2026-11-26' || !x['policies/design.md'].includes('（コミット 85dd680、e-Gov 法令 API から 2026-11-22 に取り寄せ）')) bad.push('写しの取り寄せた日が頁の文と違う');
+    /* 頁の日はコミット 85dd680 の写しの日（2026-11-22）。2026-11-26 に、見張りが逃亡犯罪人引渡法第2条を記して、表の記した日が改まった（検査 99）。
+     * 2026-12-01 に、医師法第17条と薬機法第66条・第68条を見張りと同じ手順で記して、また改まった。頁の日（85dd680 の写し）は動かない。 */
+    if (ST.recorded !== '2026-12-01' || !x['policies/design.md'].includes('（コミット 85dd680、e-Gov 法令 API から 2026-11-22 に取り寄せ）')) bad.push('写しの取り寄せた日が頁の文と違う');
     const law = /法第\d+条|同法第|同項/;
     let quotes = 0;
     for (const l of x['policies/design.md'].split('\n').filter((y) => law.test(y))) for (const m of l.matchAll(/「([^」]+)」/g)) {
@@ -5994,7 +5995,7 @@ console.log('\n93. デザインに関する法的な扱い（2026-11-23）：部
     ['写しのコミットの文が違う', Object.assign({}, real, { __commit: String(real.__commit || '').replace('（同一性保持権）', '（同一性）') })],
     ['生成した頁の条文を変える', w('site/policies/design.html', '第二十三条 意匠権者は、業として', '第二十三条 意匠権者は、')],
     ['「」の語句を言い換える', w('policies/design.md', '「絵画、版画、彫刻その他の美術の著作物」', '「絵画その他の美術の著作物」')],
-    ['取り寄せた日を変える', Object.assign({}, real, { 'verification/statutes.json': String(real['verification/statutes.json']).replace('"recorded": "2026-11-26"', '"recorded": "2026-11-29"') })],
+    ['取り寄せた日を変える', Object.assign({}, real, { 'verification/statutes.json': String(real['verification/statutes.json']).replace('"recorded": "2026-12-01"', '"recorded": "2026-11-29"') })],
     ['LICENSE の人格権の文を外す', w('LICENSE', '1. Moral rights, such as the right of integrity, are not licensed', '1. Moral rights are not licensed')],
     ['英語の要旨の断りを外す', w('policies/design.en.md', 'are summaries, not translations', 'are translations')],
     ['意匠の確かめていない文を外す', w('policies/design.md', '他人の登録意匠と突き合わせた記録もありません。確かめていません。', '他人の登録意匠とは似ていません。')],
