@@ -1,10 +1,12 @@
 # Founding Declaration, Basic Law and Ten Precepts
 
-Last updated: 2026-11-19.
+Last updated: 2026-12-04.
 
 This is an English translation of three parts of the top page. The [Japanese version](./README.md) governs; if the two differ, the Japanese version applies.
 
 Because Nusquama is run by one individual, its barriers to participation are set extremely high. The conditions for each way of taking part are in [Institutions](./INSTITUTIONS.en.md), "Barriers to participation".
+
+Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations; having an article there does not mean recognition or registration.
 
 ## The founding declaration
 
