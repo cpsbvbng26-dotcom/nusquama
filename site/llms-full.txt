@@ -243,6 +243,7 @@ English: Because Nusquama is run by one individual, its barriers to participatio
 | 2026-11-30（日本時間） | 規程を法令ごとに読み直し、免責事項に「SNS について」を足して、どの頁の下の欄にも同じ断りを置く。SNS だけは緩く運用し、運営者の SNS の投稿はこのサイトの規程と検査の外にあり、食い違うときはこのサイトの記載が正で、法令は SNS でも守る。SNS の名もリンクも書かない。適法性の説明に景品表示法第5条第3号の点を足し、個人情報の取り扱いに漏えいの報告と知らせの条（個人情報保護法第26条）を挙げる。免責・定型約款の変更・開示の手数料・合意管轄・作り方の開示は、読み直して変えない。2026-11-30 に利用者が求め、Claude が書きました | The rules were reread law by law. "Social media" was added to the Disclaimer, and the same notice was put in the footer of every page. Only social media is run loosely: the operator's social media posts are outside this site's policies and checks, this site prevails where they differ, and the law is observed on social media too. No social media name or link is given. Article 5(iii) of the premiums and representations act was added to the explanation of legality, and the article on reporting and notifying leaks (Article 26 of the Act on the Protection of Personal Information) was named in the privacy policy. Liability, changes to standard terms, fees for disclosure, the agreed jurisdiction and the disclosure of how this was made were reread and left unchanged. The owner asked for this on 2026-11-30, and Claude wrote it |
 | 2026-11-30（日本時間） | 運営者のほかの人が書いたもの（issue の題・本文・コメント、メールの中身）を、同意があっても、どの言語モデルにも渡さないと、個人情報の取り扱いに書く。権利者の知らせの様式から、言語モデルに渡すことへの同意の欄を外し、渡さないと様式に書く。扱いを狭める変更なので、予告をせずにその日から効かせる。2026-11-29 までに同意のもとで渡したことがあった事実は、記録から消さない。2026-11-30 に利用者が求め、Claude が書きました | Nothing written by anyone other than the operator (the title, text and comments of an issue, or the content of an email) is given to any language model, even with consent, as the privacy policy now says. The box of consent to giving an issue to a language model was removed from the form for notices from rights holders, and the form now says that nothing is given. The change narrows the handling, so it took effect that day without notice. The fact that issues were given with consent up to 2026-11-29 stays in the record. The owner asked for this on 2026-11-30, and Claude wrote it |
 | 2026-12-01（日本時間） | 頁の見た目に装飾を足す。頁の上と下の欄に斜めの細い格子、広い画面の紙に細い枠と四隅の金の鉤、見出しに金の棒と細い線、区切りの線と国是と下の欄に菱形を置く。どれも線と色の面と菱形だけで、ここで書いたスタイルの規則から描き、ほかの者の紋章・旗・記章・サイトの見た目を写さない。日本語の見出しはかなを詰めて組み、本文の禁則を厳しくする。印刷では見出しと表の行を割らない。文は変えない。デザインに関する法的な扱いの「配色と配置」に記す。2026-12-01 に利用者が求め、Claude が決めました | The pages gain ornaments. The bands at the top and bottom of the page carry a fine diagonal lattice; on wide screens the sheet has a fine inner frame with gold brackets at its four corners; headings have a gold bar and a hairline; and lozenges mark dividing lines, the national motto and the band at the bottom. All are drawn only with lines, flat colour and lozenges, from style rules written here, and none copies the arms, flags, insignia or website look of anyone else. Japanese headings are set with proportional kana, and the body text follows stricter line-breaking rules. In print, headings and table rows are not split. No text changes. This is recorded under "Colours and layout" in the legal handling of the design. The owner asked for this on 2026-12-01, and Claude decided it |
+| 2026-12-03（日本時間） | 免責事項と、どの頁の下の欄の断りを、「学術の研究ではなく、研究の成果を示すものでもない」に改める。運営者は個人で王の役を務めると書き、GitHub のアカウント名を運営者の説明から外す。国の設定は変えない。 | The Disclaimer and the notice in the band at the foot of every page now say that Nusquama is not academic research and does not present research results. The operator is described as an individual who plays the King, and the name of the GitHub account is taken out of that description. The setting of the kingdom does not change. |
 
 ---
 
@@ -1194,7 +1195,7 @@ Source: https://nusquama.vercel.app/mission.html
 
 # 運営理念・声明
 
-最終更新：2026-11-30。
+最終更新：2026-12-03。
 
 > これは創作であり、遊びです。ヌスクァマは国家ではなく、いかなる実在の国家・王室・騎士団・叙勲・称号とも関係がありません。この声明は、創作の国を遊びとして運営する個人が、運営の考え方を述べたものです。
 
@@ -1284,9 +1285,9 @@ Source: https://nusquama.vercel.app/mission.html
 
 ## 第 12 条（運営者と、ほかとの関係）
 
-1. 運営者は、現在、GitHub のアカウント cpsbvbng26-dotcom の持ち主である個人で、王の役を務めています。
+1. 運営者は、現在、個人で、王の役を務めています。
 2. ヌスクァマは、国家・政府・自治体・王室・貴族の家・騎士団・宗教団体・叙勲や栄典の制度のいずれでもありません（免責事項「創作であること」）。
-3. ヌスクァマは、運営者の研究とは別のもので、その一部ではありません。運営者がほかに行っている活動とも関係がありません（免責事項「運営者の研究との関係」「この国の外での発言」）。
+3. ヌスクァマは、学術の研究ではなく、研究の成果を示すものでもありません。運営者がほかに行っている活動とも関係がありません（免責事項「研究との関係」「この国の外での発言」）。
 4. 騎士の名簿に名があることは、その人の訂正や研究や人柄を、運営者が推薦することを意味しません。
 5. ミクロネーションの wiki に記事があることは、承認や登録を意味しません（README「ほかの場所」）。
 
@@ -1492,7 +1493,7 @@ Source: https://nusquama.vercel.app/policies/disclaimer.html
 
 # 免責事項
 
-最終更新：2026-11-30。
+最終更新：2026-12-03。
 
 この頁は、ヌスクァマが約束しないことと、ヌスクァマが何でないかを、一か所にまとめたものです。
 この頁は、[利用規約](./terms.md)の一部です。この頁と利用規約の本文が食い違う場合は、利用規約の本文が適用されます。
@@ -1536,11 +1537,11 @@ Source: https://nusquama.vercel.app/policies/disclaimer.html
 
 「ヌスクァマ」「ネモ」「無何有」の語の由来は[名称と権利](./names.md)に書いてあります。どれも、特定の作品や団体との結び付きを示すものではありません。
 
-## 運営者の研究との関係
+## 研究との関係
 
-ヌスクァマは、運営者の研究とは別のもので、その一部ではありません。
+ヌスクァマは、学術の研究ではなく、研究の成果を示すものでもありません。
 ヌスクァマを、研究の成果として示すことはありません。
-ヌスクァマの頁から運営者の研究の頁へはつながず、研究の頁からもヌスクァマへはつなぎません。
+ヌスクァマの頁と学術の研究の頁は、どちらの向きにもつなぎません。
 
 ## 叙任の願い出について
 
@@ -1597,11 +1598,11 @@ Source: https://nusquama.vercel.app/policies/privacy.html
 
 # 個人情報の取り扱い
 
-最終更新：2026-11-30。
+最終更新：2026-12-03。
 
 ## 取り扱う者
 
-ヌスクァマの運営者です。運営者は、GitHub のアカウント cpsbvbng26-dotcom の持ち主である個人です。
+ヌスクァマの運営者です。運営者は個人です。
 運営者は、日本の個人情報保護法の定めに沿って取り扱います。
 運営者の氏名と住所は、求めた人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。
 求めるときは、[削除・訂正・辞退の求め](./requests.md)の様式の種類で「非公開の連絡を求める」を選びます。
@@ -3391,7 +3392,7 @@ Source: https://nusquama.vercel.app/policies/disclaimer.en.html
 
 # Disclaimer
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 This is an English translation. The [Japanese version](./disclaimer.md) governs; if the two differ, the Japanese version applies.
 
@@ -3437,11 +3438,11 @@ A site under another domain that calls itself Nusquama is outside the kingdom an
 
 Where the words "Nusquama", "Nemo" and "Mukau" come from is written in [Names and rights](./names.en.md). None of them shows a tie to any particular work or organisation.
 
-## The operator's research
+## Research
 
-Nusquama is separate from the operator's research and is not part of it.
+Nusquama is not academic research and does not present research results.
 Nusquama is never presented as a research output.
-The pages of Nusquama do not link to the operator's research pages, and the research pages do not link to Nusquama.
+The pages of Nusquama and the pages of academic research do not link to each other, in either direction.
 
 ## Applications for knighting
 
@@ -3498,13 +3499,13 @@ Source: https://nusquama.vercel.app/policies/privacy.en.html
 
 # Privacy
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 This is an English translation. The [Japanese version](./privacy.md) governs; if the two differ, the Japanese version applies.
 
 ## Who handles the data
 
-The operator of Nusquama, an individual who owns the GitHub account cpsbvbng26-dotcom.
+The operator of Nusquama, an individual.
 The operator handles personal data in line with Japan's Act on the Protection of Personal Information.
 The operator's name and address are given without delay to the person who asks for them, at a contact that person has made public on their own GitHub profile.
 To ask, choose 「非公開の連絡を求める」 ("Ask for a private contact") as the kind in the [Requests](./requests.en.md) form.
@@ -6124,7 +6125,7 @@ Source: https://nusquama.vercel.app/mission.en.html
 
 # Statement of Purpose
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 > This is a work of fiction, written for fun. Nusquama is not a state and is not related to any real state, royal house, order of knighthood, honour or title. This statement sets out how the individual who runs this fictional country as play thinks about running it.
 
@@ -6216,9 +6217,9 @@ Where this statement says "at present", it means as of the date this page was la
 
 ## Article 12 (The operator, and relations with others)
 
-1. At present, the operator is the individual who owns the GitHub account cpsbvbng26-dotcom, and who plays the King.
+1. At present, the operator is an individual, who plays the King.
 2. Nusquama is not a state, government, local authority, royal house, noble family, order of knighthood, religious body, or system of decorations or honours (Disclaimer, "A work of fiction").
-3. Nusquama is separate from the operator's research and is not part of it. It has no relation to the operator's other activities either (Disclaimer, "The operator's research" and "Statements outside the kingdom").
+3. Nusquama is not academic research and does not present research results. It has no relation to the operator's other activities either (Disclaimer, "Research" and "Statements outside the kingdom").
 4. A name on the roll does not mean the operator recommends that person's correction, research or character.
 5. An article on a micronation wiki does not mean recognition or registration (README, section "ほかの場所", Other places).
 
