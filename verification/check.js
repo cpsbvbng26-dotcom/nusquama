@@ -56,7 +56,7 @@ console.log('\n3. 規程の約束（消せば落ちる）');
       '運営者がこの規約の及ぶ人に訴えを起こすときは、宇都宮地方裁判所・宇都宮簡易裁判所か、訴える相手の普通裁判籍の所在地を管轄する裁判所にだけ起こします。',
       '相手方が宇都宮地方裁判所または宇都宮簡易裁判所に訴えを起こしたときは、運営者は、どの紛争でも管轄を争いません。', '裁判所の合意は、叙任の願い出の様式で同意した人との間にだけ置きます（「準拠法と紛争」）。'],
     'policies/disclaimer.md': ['国際法上の国家ではなく、国家としての承認を求めず、どの国の領土も主張しません。', '叙任は、現実の栄誉の授与ではありません。', 'アーサー王伝説を題材とする小説・映画・ゲーム・アニメなどの作品と、その権利者', 'Claude は騎士でも王でもなく、ヌスクァマの著者でもありません。',
-      '## 運営者の研究との関係\n\n' + B.SEPARATE + '\n', 'ヌスクァマの頁から運営者の研究の頁へはつながず、研究の頁からもヌスクァマへはつなぎません。'],
+      '## 研究との関係\n\n' + B.SEPARATE + '\n', 'ヌスクァマの頁と学術の研究の頁は、どちらの向きにもつなぎません。'],
     'policies/privacy.md': ['サイトは、cookie を使わず、アクセス解析も広告も置いていません。', '本名・住所・所属・連絡先は求めません。', '16 歳未満の人は、叙任を願い出ることができません。',
       'ただし、訂正へのリンクの先に本名や所属が書かれている場合は、名簿と issue によって、アカウント名とその人が結び付いて公開されます。',
       '米国には、日本の個人情報保護法に当たる、個人情報を包括して扱う連邦の法律はありません。',
@@ -359,7 +359,7 @@ console.log('\n15. 規程の英語版（日本語の版を正とする訳）');
       'the operator brings it only in the Utsunomiya District Court or the Utsunomiya Summary Court, or in the court with jurisdiction over the place of that person\'s general forum.',
       'the operator does not contest jurisdiction, whatever the dispute.', 'The agreement on courts is made only with those who agreed in the application form for knighting ("Governing law and disputes").'],
     'policies/disclaimer.en.md': ['Nusquama has no plan to obtain a domain of its own. Its only site is https://nusquama.vercel.app/.', 'A site under another domain that calls itself Nusquama is outside the kingdom and has no relation to the operator.', 'A post or statement not listed there is outside the kingdom, even if the operator wrote it.', 'The titles of Nusquama are not used in those activities, and Nusquama does not recommend them.', 'Where the Japanese Consumer Contract Act applies, the previous sentence does not apply.', 'Knighting is not the award of a real honour.', 'Claude is neither a knight nor a king, and is not an author of Nusquama.',
-      "## The operator's research\n\n" + B.SEPARATE_EN + '\n', 'The pages of Nusquama do not link to the operator\'s research pages, and the research pages do not link to Nusquama.'],
+      '## Research\n\n' + B.SEPARATE_EN + '\n', 'The pages of Nusquama and the pages of academic research do not link to each other, in either direction.'],
     'policies/legality.en.md': ['This page sets out the operator\'s understanding; it is neither legal advice nor a guarantee.', 'It has not been reviewed by a lawyer.', 'This is not a legal guarantee. If the facts relied on change, so does the conclusion.',
       'It collects no documents to check age, country of residence or real name.', 'For nationality, a document is looked at only after applications reopen, in the form of the document check of Japanese nationality, and neither the document nor the image is kept.'],
   };
@@ -1263,8 +1263,8 @@ console.log('\n47. 頁の形（言語の切り替え・下の欄・代替テキ�
     if (lang.length !== 1 || !head.includes(lang[0][0]) || (en ? lang[0][4] !== '日本語' || lang[0][2] !== 'ja' : lang[0][4] !== 'English' || lang[0][2] !== 'en') || !fs.existsSync(path.join(ROOT, 'site', target))) bad.lang.push(f);
     const foot = (/<footer>([\s\S]*?)<\/footer>/.exec(t) || [])[1] || '';
     /* 運営者・連絡・免責の欄は、下の欄の頁の一覧とは別の一文で書く（一覧の中のリンクでは足りない）。 */
-    const need = en ? [/<p>Operator: the individual who owns the GitHub account cpsbvbng26-dotcom, and who plays the King\. Contact: <a href="[^"]*policies\/requests\.en\.html">Requests<\/a>, <a href="[^"]*\?template=error\.yml">Report a mistake<\/a>, <a href="[^"]*SECURITY\.md">Reporting a security issue<\/a>\. Disclaimer: <a href="[^"]*policies\/disclaimer\.en\.html">Disclaimer<\/a>\.<\/p>/, /Written with Claude Code \(Anthropic\)\./, new RegExp('<p>' + B.SEPARATE_EN + '</p>')]
-      : [/<p>運営者は、GitHub のアカウント cpsbvbng26-dotcom の持ち主である個人で、王の役を務めます。連絡は、<a href="[^"]*policies\/requests\.html">削除・訂正・辞退の求め<\/a>、<a href="[^"]*\?template=error\.yml">誤りの知らせ<\/a>、<a href="[^"]*SECURITY\.md">安全の問題の知らせ方<\/a>で受けます。免責は、<a href="[^"]*policies\/disclaimer\.html">免責事項<\/a>にあります。<\/p>/, /Claude Code（Anthropic）で書きました。/, new RegExp('<p>' + B.SEPARATE + '</p>')];
+    const need = en ? [/<p>Operator: an individual, who plays the King\. Contact: <a href="[^"]*policies\/requests\.en\.html">Requests<\/a>, <a href="[^"]*\?template=error\.yml">Report a mistake<\/a>, <a href="[^"]*SECURITY\.md">Reporting a security issue<\/a>\. Disclaimer: <a href="[^"]*policies\/disclaimer\.en\.html">Disclaimer<\/a>\.<\/p>/, /Written with Claude Code \(Anthropic\)\./, new RegExp('<p>' + B.SEPARATE_EN + '</p>')]
+      : [/<p>運営者は個人で、王の役を務めます。連絡は、<a href="[^"]*policies\/requests\.html">削除・訂正・辞退の求め<\/a>、<a href="[^"]*\?template=error\.yml">誤りの知らせ<\/a>、<a href="[^"]*SECURITY\.md">安全の問題の知らせ方<\/a>で受けます。免責は、<a href="[^"]*policies\/disclaimer\.html">免責事項<\/a>にあります。<\/p>/, /Claude Code（Anthropic）で書きました。/, new RegExp('<p>' + B.SEPARATE + '</p>')];
     if (!need.every((x) => x.test(foot)) || /github\.com\/cpsbvbng26-dotcom\/(?!nusquama[/"])|cpsbvbng26-dotcom\.github\.io/.test(t)) bad.foot.push(f);
     const imgs = [...t.matchAll(/<img ([^>]*)>/g)].map((m) => m[1]);
     const deco = imgs.filter((a) => /alt=""/.test(a));
@@ -1386,7 +1386,8 @@ console.log('\n51. 官報の号の台帳・記念の号・騎士の号');
   ok('同じ日に後から年表の行を足しても、いまの号は動かず、新しい行は次の号（' + (items.length + 1) + '）になり、日付の順と号の順がそろう', same(t1) && t1[0].no === items.length + 1 && t1[0].text === '試しの行' && chain(t1));
   const t2 = B.gazetteItems(Object.assign({}, base, { timeline: base.timeline.concat([['2026-11-08（日本時間）', '過去の日付の行', 'A past row']]) }));
   ok('過去の日付の行を後から足すと、日付の順と号の順が食い違い、号の並びの検査（30）が落ちる', same(t2) && !chain(t2));
-  const fill = (n) => Array.from({ length: n }, (_, i) => base.errata[i] || [String(i + 1), '2026-12-01', '試し', '誤', '正', '先', '数', '']);
+  /* 試しの行の日付は、いまの最も新しい号の日に合わせる。日付を固定すると、それより新しい年表の行ができた日に並びが崩れる（2026-12-03）。 */
+  const fill = (n) => Array.from({ length: n }, (_, i) => base.errata[i] || [String(i + 1), last.slice(0, 10), '試し', '誤', '正', '先', '数', '']);
   const e99 = B.gazetteItems(Object.assign({}, base, { errata: fill(99) })), e100 = B.gazetteItems(Object.assign({}, base, { errata: fill(100) }));
   const m = e100.find((x) => x.key === 'M:100'), at = e100.find((x) => x.key === 'E:100');
   ok('王の正誤表が ' + B.MILESTONE + ' 件に達すると、記念の号がその件の号のすぐ後に一つでき、99 件ではできない。いまの号は動かない',
@@ -4049,17 +4050,17 @@ console.log('\n81. 運営理念・声明：拘束しない声明、国の数、�
   const NOW_JA = ['運営者は、現在、この創作を、誰からも料金を取らずに運営しています。', 'どの頁も、現在、創作であることを断っています。', 'ヌスクァマは、現在、誰からも料金を取っていません。',
     '現在、寄付を受けず、広告を出さず、何も販売していません', '叙任の願い出にも、名簿への記載にも、現在、費用はかかりません。', '叙任の願い出の受付は、2026-11-12 から現在まで止めています。',
     '受付に戻る日は、現在、決めていません', '国籍で除く国は、現在、19 か国です。', 'ヌスクァマは、現在、Anthropic と提携しておらず、推薦も受けていません。',
-    '運営者は、現在、GitHub のアカウント cpsbvbng26-dotcom の持ち主である個人で、王の役を務めています。', '運営者は、現在、弁護士その他の専門家に依頼していません。', 'この声明と利用規約・各規程は、現在、弁護士の確認を受けていません。',
+    '運営者は、現在、個人で、王の役を務めています。', '運営者は、現在、弁護士その他の専門家に依頼していません。', 'この声明と利用規約・各規程は、現在、弁護士の確認を受けていません。',
     /* 2026-11-19：第 8 条の参加のハードルの注（点検の記録「2026-11-19：参加のハードル」）。 */
     'ヌスクァマは、現在、個人で運営しているため、参加のハードルを極端に高くしています。'];
   const NOW_EN = ['At present, the operator runs this fiction without charging anyone anything.', 'At present, every page says that it is a work of fiction.', 'At present, Nusquama charges no one anything.',
     'At present, it takes no donations, shows no advertising and sells nothing', 'At present, applying for knighting and being listed on the roll are free.',
     'At present, applications for knighting are not received; they have not been received since 2026-11-12.', 'At present, no date for reopening has been set', 'At present the countries excluded by nationality number 19',
-    'At present, Nusquama is not affiliated with Anthropic and is not endorsed by it.', 'At present, the operator is the individual who owns the GitHub account cpsbvbng26-dotcom, and who plays the King.',
+    'At present, Nusquama is not affiliated with Anthropic and is not endorsed by it.', 'At present, the operator is an individual, who plays the King.',
     'At present, the operator has not retained a lawyer or any other professional.', 'At present, this statement, the Terms of Use and the rules have not been reviewed by a lawyer.',
     'At present, because Nusquama is run by one individual, its barriers to participation are set extremely high.'];
   /* 約束と創作の断りは「現在」を持たない（称号を売らないこと、国家ではないこと、研究とは別のものであること、ライセンス）。 */
-  const RULES_JA = ['称号を売りません。', '1. ヌスクァマは国家ではありません。', '1. ヌスクァマの文と国章は、CC BY 4.0 で公開しています', '3. ヌスクァマは、運営者の研究とは別のもので、その一部ではありません。'];
+  const RULES_JA = ['称号を売りません。', '1. ヌスクァマは国家ではありません。', '1. ヌスクァマの文と国章は、CC BY 4.0 で公開しています', '3. ヌスクァマは、学術の研究ではなく、研究の成果を示すものでもありません。'];
   const sec = (txt, head) => { const i = txt.indexOf('\n## ' + head + '\n'); if (i < 0) return ''; const j = txt.indexOf('\n## ', i + 5); return txt.slice(i, j < 0 ? undefined : j); };
   const items = (s) => s.split('\n').filter((l) => /^\d+\. /.test(l));
   const unq = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
@@ -6615,7 +6616,7 @@ console.log('\n96. 参加の条件を七つ厳しくする（2026-11-24 に示�
     ['紹介の頁の年数を変える', mut('PRESS.md', 'アカウントは 2 年以上前に作られたものに限り、断った', 'アカウントは 1 年以上前に作られたものに限り、断った')],
     ['王の正誤表から 30 日の文を外す', mut('ERRATA.en.md', ' From 2026-12-15, a report is received at most once in 30 days from the same GitHub account.', '')],
     ['適法性の説明の行を外す', mut('policies/legality.md', /\n- 2026-12-15 から、叙任の願い出では、訂正を公開した日も様式で受ける。[^\n]*/, '')],
-    ['声明の最終更新を戻す', mut('MISSION.md', '最終更新：2026-11-30。', '最終更新：2026-11-23。')],
+    ['声明の最終更新を戻す', mut('MISSION.md', /最終更新：\d{4}-\d{2}-\d{2}。/, '最終更新：2026-11-23。')],
     ['年表から決めた者を外す', mut('README.md', '2026-11-23 に利用者が七つの条件を採ると決め、細かな定めは Claude が決めました |', '2026-11-23 に決めました |')],
     ['記録の七つの案を一つ外す', mut(AUD, '- 叙任は 2 年に 1 人までにする。\n', '')],
     ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 3 件、問題なし 7 件で、合わせて 10 件です。\n\n### 効力の日\n\n立場を狭める条件は、2026-12-15（日本時間）から効きます。その日以後に開かれた issue にだけ当てます。\n利用規約', '判定は、漏れ 2 件、問題なし 8 件で、合わせて 10 件です。\n\n### 効力の日\n\n立場を狭める条件は、2026-12-15（日本時間）から効きます。その日以後に開かれた issue にだけ当てます。\n利用規約')],
@@ -7500,7 +7501,8 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
     need('適法性の説明', x['policies/legality.md'], ['求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。']);
     need('英語の適法性の説明', x['policies/legality.en.md'], ['requests and reports are received in GitHub issues (from 2026-11-30, applications for knighting are not received in issues).']);
     for (const f of ['policies/knighting.md', 'policies/knighting.en.md', 'policies/terms.md', 'policies/terms.en.md', 'policies/privacy.md', 'policies/privacy.en.md', 'policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'MISSION.md', 'MISSION.en.md']) {
-      if (!new RegExp('^(?:最終更新：' + DAY + '。|Last updated: ' + DAY + '\\.)$', 'm').test(String(x[f]))) bad.push(f + 'の最終更新の日');
+      /* その日か、それより後（2026-12-03 に、日付を一つに固定する形から改めた）。 */
+      if (!((/^(?:最終更新：|Last updated: )(\d{4}-\d{2}-\d{2})[。.]$/m.exec(String(x[f])) || [])[1] >= DAY)) bad.push(f + 'の最終更新の日');
     }
     /* 五、点検の記録の節：判定の数、効力の日、採らなかった案、弁護士の文、調べた法令の行。 */
     const a = String(x[AUD]), i = a.indexOf(HEAD), j = i < 0 ? -1 : a.indexOf('\n## ', i + HEAD.length - 1), k = a.indexOf('\n## 調べた法令\n');
@@ -7560,7 +7562,7 @@ console.log('\n102. リアルで合法的な接点と、issue での願い出を
     ['個人情報の取り扱いから受付に戻すときに書く文を外す', mut('policies/privacy.md', '受付に戻ったあとに、運営者が接点のある人について条件を運営者の側で確かめるとき、何を扱うかは、受付に戻すときにこの節に書きます。', '')],
     ['英語の個人情報の取り扱いに前の文を戻す', mut('policies/privacy.en.md', 'From 2026-11-30, applications for knighthood are not received in issues.', 'Applications for knighthood are received as public issues on GitHub.')],
     ['免責事項に前の文を戻す', mut('policies/disclaimer.md', '2026-11-30 から、叙任の願い出を GitHub の issue では受けません（[叙任の規程](./knighting.md)「issue での願い出を閉じる」）。', '叙任の願い出は、公開の issue で受けます。')],
-    ['英語の免責事項の最終更新を戻す', mut('policies/disclaimer.en.md', 'Last updated: 2026-11-30.', 'Last updated: 2026-11-14.')],
+    ['英語の免責事項の最終更新を戻す', mut('policies/disclaimer.en.md', /Last updated: \d{4}-\d{2}-\d{2}\./, 'Last updated: 2026-11-14.')],
     ['声明に前の文を戻す', mut('MISSION.md', '3. 誤りの知らせは、GitHub（米国）の公開の issue で受けます。2026-11-30 から、叙任の願い出は issue では受けません（叙任の規程「issue での願い出を閉じる」）。', '3. 叙任の願い出と誤りの知らせは、GitHub（米国）の公開の issue で受けます。')],
     ['適法性の説明に前の事実を戻す', mut('policies/legality.md', '求め・知らせを、GitHub の issue で受ける（2026-11-30 から、叙任の願い出は issue では受けない）。', '願い出・求め・知らせを、GitHub の issue で受ける。')],
     ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 4 件、問題なし 2 件で、合わせて 6 件です。', '判定は、漏れ 3 件、問題なし 3 件で、合わせて 6 件です。')],
@@ -7640,7 +7642,8 @@ console.log('\n103. 法の詰めと、SNS の断り（2026-11-30）：免責事�
     need('個人情報の取り扱い', sec(x['policies/privacy.md'], '漏えいなどが起きたとき'), ['委員会への報告は個人情報保護法第26条第1項、本人への知らせは同条第2項によります。']);
     need('英語の個人情報の取り扱い', sec(x['policies/privacy.en.md'], 'If a leak or the like occurs'), ['The report to the Commission is made under Article 26(1) of the Act on the Protection of Personal Information, and the notice to the persons concerned under Article 26(2).']);
     for (const f of ['policies/disclaimer.md', 'policies/disclaimer.en.md', 'policies/legality.md', 'policies/legality.en.md', 'policies/privacy.md', 'policies/privacy.en.md']) {
-      if (!new RegExp('^(?:最終更新：' + DAY + '。|Last updated: ' + DAY + '\\.)$', 'm').test(String(x[f]))) bad.push(f + 'の最終更新の日');
+      /* その日か、それより後（2026-12-03 に、日付を一つに固定する形から改めた）。 */
+      if (!((/^(?:最終更新：|Last updated: )(\d{4}-\d{2}-\d{2})[。.]$/m.exec(String(x[f])) || [])[1] >= DAY)) bad.push(f + 'の最終更新の日');
     }
     /* 四、年表の行。 */
     const tl = String(x['README.md']).split('\n').filter((l) => l.startsWith('| ' + DAY + '（日本時間） | 規程を法令ごとに読み直し、免責事項に「SNS について」を足して'));
@@ -7682,7 +7685,7 @@ console.log('\n103. 法の詰めと、SNS の断り（2026-11-30）：免責事�
     ['英語の適法性の説明から点を外す', mut('policies/legality.en.md', 'Nusquama supplies no goods or services, carries no advertisement, and carries no representation made at the request of another business.', '')],
     ['個人情報の取り扱いから第26条を外す', mut('policies/privacy.md', '委員会への報告は個人情報保護法第26条第1項、本人への知らせは同条第2項によります。\n', '')],
     ['英語の個人情報の取り扱いの項を変える', mut('policies/privacy.en.md', 'under Article 26(2).', 'under Article 26(3).')],
-    ['免責事項の最終更新を戻す', mut('policies/disclaimer.md', '最終更新：2026-11-30。', '最終更新：2026-11-14。')],
+    ['免責事項の最終更新を戻す', mut('policies/disclaimer.md', /最終更新：\d{4}-\d{2}-\d{2}。/, '最終更新：2026-11-14。')],
     ['年表の行を外す', mut('README.md', /\n\| 2026-11-30（日本時間） \| 規程を法令ごとに読み直し[^\n]*/, '')],
     ['年表の行から SNS の名を書かない文を外す', mut('README.md', 'SNS の名もリンクも書かない。適法性の説明に', '適法性の説明に')],
     ['記録の判定の数を変える', mut(AUD, '判定は、漏れ 2 件、表現 1 件、問題なし 5 件で、合わせて 8 件です。', '判定は、漏れ 1 件、表現 1 件、問題なし 6 件で、合わせて 8 件です。')],

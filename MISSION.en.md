@@ -1,6 +1,6 @@
 # Statement of Purpose
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 > This is a work of fiction, written for fun. Nusquama is not a state and is not related to any real state, royal house, order of knighthood, honour or title. This statement sets out how the individual who runs this fictional country as play thinks about running it.
 
@@ -92,9 +92,9 @@ Where this statement says "at present", it means as of the date this page was la
 
 ## Article 12 (The operator, and relations with others)
 
-1. At present, the operator is the individual who owns the GitHub account cpsbvbng26-dotcom, and who plays the King.
+1. At present, the operator is an individual, who plays the King.
 2. Nusquama is not a state, government, local authority, royal house, noble family, order of knighthood, religious body, or system of decorations or honours (Disclaimer, "A work of fiction").
-3. Nusquama is separate from the operator's research and is not part of it. It has no relation to the operator's other activities either (Disclaimer, "The operator's research" and "Statements outside the kingdom").
+3. Nusquama is not academic research and does not present research results. It has no relation to the operator's other activities either (Disclaimer, "Research" and "Statements outside the kingdom").
 4. A name on the roll does not mean the operator recommends that person's correction, research or character.
 5. An article on a micronation wiki does not mean recognition or registration (README, section "ほかの場所", Other places).
 

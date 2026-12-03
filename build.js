@@ -45,10 +45,11 @@ const GENERATED = /^(territory(-\d{4})?\.svg|calendar\.ics|(errata|gazette|story
 const NOTICE = 'これは創作であり、遊びです。ヌスクァマは国家ではなく、いかなる実在の国家・王室・騎士団・叙勲・称号とも関係がありません。ここで贈る騎士の呼び名は、勲章・栄典・騎士の位ではなく、法的な効力もありません。';
 const NOTICE_EN = 'This is a work of fiction, written for fun. Nusquama is not a state and is not related to any real state, royal house, order of knighthood, honour or title. The knightly names it gives are not decorations, honours or ranks of knighthood, and have no legal effect.';
 
-/* どの頁の下の欄にも出す一文。この国は運営者の研究とは別のもので、その一部ではない（免責事項「運営者の研究との関係」）。
+/* どの頁の下の欄にも出す一文。この国は学術の研究ではなく、研究の成果を示すものでもない（免責事項「研究との関係」）。
+ * 2026-12-03 まで「運営者の研究とは別のもの」と書いていた。運営者が研究者だという手がかりになるので、利用者が求めて改めた。
  * 研究の系列の名もリンクも書かない（決めごと 4）。 */
-const SEPARATE = 'ヌスクァマは、運営者の研究とは別のもので、その一部ではありません。';
-const SEPARATE_EN = "Nusquama is separate from the operator's research and is not part of it.";
+const SEPARATE = 'ヌスクァマは、学術の研究ではなく、研究の成果を示すものでもありません。';
+const SEPARATE_EN = 'Nusquama is not academic research and does not present research results.';
 /* どの頁の下の欄にも出す SNS の断り（免責事項「SNS について」と同じ文）。SNS の名もリンクも書かない。2026-11-30 に利用者が求め、Claude が書いた。検査 103 が確かめる。 */
 const SNS = 'SNS だけは、緩く運用しています。運営者の SNS の投稿は、このサイトの規程と検査の対象の外にあり、このサイトほど厳密には確かめていません。SNS の投稿とこのサイトの記載が食い違うときは、このサイトの記載が正です。SNS の投稿は、このサイトの規程や約束の一部ではありません。緩いのは確かめの厳密さのことで、法令は SNS でも守ります。';
 const SNS_EN = "Only social media is run loosely. The operator's social media posts are outside this site's policies and checks, and are not verified as strictly as this site. Where a social media post and this site differ, this site prevails. Social media posts form no part of this site's terms or commitments. The looseness concerns only how strictly posts are checked; the law is observed on social media too.";
@@ -941,11 +942,11 @@ ${outRel === 'index.html' ? '' : `<p class="notice">${esc(en ? NOTICE_EN : NOTIC
 <footer><div class="wrap">
 <p class="seal"><span class="la" lang="la">Regnum Nusquamae</span> · <span lang="la">Errata servo, me ipsum rego.</span></p>
 <ul>${links.map(([h, t]) => `<li><a href="${pre}${h}">${esc(t)}</a></li>`).join('')}<li><a href="${REPO}">GitHub</a></li></ul>
-${en ? `<p>Operator: the individual who owns the GitHub account cpsbvbng26-dotcom, and who plays the King. Contact: <a href="${pre}policies/requests.en.html">Requests</a>, <a href="${REPO}/issues/new?template=error.yml">Report a mistake</a>, <a href="${REPO}/blob/main/SECURITY.md">Reporting a security issue</a>. Disclaimer: <a href="${pre}policies/disclaimer.en.html">Disclaimer</a>.</p>
+${en ? `<p>Operator: an individual, who plays the King. Contact: <a href="${pre}policies/requests.en.html">Requests</a>, <a href="${REPO}/issues/new?template=error.yml">Report a mistake</a>, <a href="${REPO}/blob/main/SECURITY.md">Reporting a security issue</a>. Disclaimer: <a href="${pre}policies/disclaimer.en.html">Disclaimer</a>.</p>
 <p>Text and emblem: CC BY 4.0. This page is generated from ${esc(srcRel)} in the repository. The Japanese version governs.</p>
 <p>Written with Claude Code (Anthropic). The operator checked it and is responsible for it. Claude is neither a knight nor a king.</p>
 <p>${SEPARATE_EN}</p>
-<p>${esc(SNS_EN)}</p>` : `<p>運営者は、GitHub のアカウント cpsbvbng26-dotcom の持ち主である個人で、王の役を務めます。連絡は、<a href="${pre}policies/requests.html">削除・訂正・辞退の求め</a>、<a href="${REPO}/issues/new?template=error.yml">誤りの知らせ</a>、<a href="${REPO}/blob/main/SECURITY.md">安全の問題の知らせ方</a>で受けます。免責は、<a href="${pre}policies/disclaimer.html">免責事項</a>にあります。</p>
+<p>${esc(SNS_EN)}</p>` : `<p>運営者は個人で、王の役を務めます。連絡は、<a href="${pre}policies/requests.html">削除・訂正・辞退の求め</a>、<a href="${REPO}/issues/new?template=error.yml">誤りの知らせ</a>、<a href="${REPO}/blob/main/SECURITY.md">安全の問題の知らせ方</a>で受けます。免責は、<a href="${pre}policies/disclaimer.html">免責事項</a>にあります。</p>
 <p>文と国章は CC BY 4.0 です。この頁は、リポジトリの ${esc(srcRel)} から生成しています。</p>
 <p>Claude Code（Anthropic）で書きました。運営者が確かめ、責任を負います。Claude は騎士でも王でもありません。</p>
 <p>${SEPARATE}</p>
