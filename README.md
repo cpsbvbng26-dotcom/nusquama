@@ -20,6 +20,10 @@
 
 English: Because Nusquama is run by one individual, its barriers to participation are set extremely high. The conditions for each way of taking part are in [Institutions](INSTITUTIONS.en.md), "Barriers to participation".
 
+MicroWiki（日本語版）に、ヌスクァマの記事があります：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。MicroWiki は自称国家の記事を集める wiki で、記事があることは承認や登録を意味しません。
+
+English: Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations; having an article there does not mean recognition or registration.
+
 ![ヌスクァマの国章（創作）](assets/emblem.svg)
 
 **国是**：Errata servo, me ipsum rego. ―― 誤りは守り、己を治める。
