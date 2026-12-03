@@ -1,12 +1,12 @@
 # Privacy
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 This is an English translation. The [Japanese version](./privacy.md) governs; if the two differ, the Japanese version applies.
 
 ## Who handles the data
 
-The operator of Nusquama, an individual who owns the GitHub account cpsbvbng26-dotcom.
+The operator of Nusquama, an individual.
 The operator handles personal data in line with Japan's Act on the Protection of Personal Information.
 The operator's name and address are given without delay to the person who asks for them, at a contact that person has made public on their own GitHub profile.
 To ask, choose 「非公開の連絡を求める」 ("Ask for a private contact") as the kind in the [Requests](./requests.en.md) form.

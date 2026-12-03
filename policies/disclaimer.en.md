@@ -1,6 +1,6 @@
 # Disclaimer
 
-Last updated: 2026-11-30.
+Last updated: 2026-12-03.
 
 This is an English translation. The [Japanese version](./disclaimer.md) governs; if the two differ, the Japanese version applies.
 
@@ -46,11 +46,11 @@ A site under another domain that calls itself Nusquama is outside the kingdom an
 
 Where the words "Nusquama", "Nemo" and "Mukau" come from is written in [Names and rights](./names.en.md). None of them shows a tie to any particular work or organisation.
 
-## The operator's research
+## Research
 
-Nusquama is separate from the operator's research and is not part of it.
+Nusquama is not academic research and does not present research results.
 Nusquama is never presented as a research output.
-The pages of Nusquama do not link to the operator's research pages, and the research pages do not link to Nusquama.
+The pages of Nusquama and the pages of academic research do not link to each other, in either direction.
 
 ## Applications for knighting
 
