@@ -30,9 +30,9 @@ Source: https://nusquama.vercel.app/
 
 English: Because Nusquama is run by one individual, its barriers to participation are set extremely high. The conditions for each way of taking part are in [Institutions](INSTITUTIONS.en.md), "Barriers to participation".
 
-MicroWiki（日本語版）に、ヌスクァマの記事があります：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。MicroWiki は自称国家の記事を集める wiki で、記事があることは承認や登録を意味しません。
+MicroWiki（日本語版）に、ヌスクァマの記事があります：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。MicroWiki は、自称国家や創作の国の記事を集める wiki です。ヌスクァマは国家ではなく、記事があることは承認や登録を意味しません。
 
-English: Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations; having an article there does not mean recognition or registration.
+English: Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations and invented countries. Nusquama is not a state, and having an article there does not mean recognition or registration.
 
 ![ヌスクァマの国章（創作）](assets/emblem.svg)
 
@@ -282,7 +282,7 @@ Internet Archive に、頁の写しを頼みます（`tools/wayback.js`）。頼
 
 ## ほかの場所
 
-- MicroWiki（日本語版）：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。2026-11-08（日本時間）に、王が自ら書いた記事です。記事の名は、のちにほかの編集者が「ヌスクァマ」から「Nusquama」に移しました。もとの名の所在は、この記事へ転送されます。MicroWiki は自称国家の記事を集める wiki で、記事があることは承認や登録を意味しません。
+- MicroWiki（日本語版）：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。2026-11-08（日本時間）に、王が自ら書いた記事です。記事の名は、のちにほかの編集者が「ヌスクァマ」から「Nusquama」に移しました。もとの名の所在は、この記事へ転送されます。MicroWiki は、自称国家や創作の国の記事を集める wiki です。ヌスクァマは国家ではなく、記事があることは承認や登録を意味しません。
 
 ---
 
@@ -1602,13 +1602,13 @@ Source: https://nusquama.vercel.app/policies/privacy.html
 
 # 個人情報の取り扱い
 
-最終更新：2026-12-03。
+最終更新：2026-12-10。
 
 ## 取り扱う者
 
 ヌスクァマの運営者です。運営者は個人です。
 運営者は、日本の個人情報保護法の定めに沿って取り扱います。
-運営者の氏名と住所は、求めた人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。
+運営者の氏名と住所は、ヌスクァマが個人データを持つ本人から求めがあれば、その人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。
 求めるときは、[削除・訂正・辞退の求め](./requests.md)の様式の種類で「非公開の連絡を求める」を選びます。
 そうした連絡先がない人も、連絡先を自分のプロフィールに一時的に公開すれば、そこで受け取れます。氏名と住所は、issue には書きません（[削除・訂正・辞退の求め](./requests.md)「公開できない求め」）。
 
@@ -3503,7 +3503,7 @@ Source: https://nusquama.vercel.app/policies/privacy.en.html
 
 # Privacy
 
-Last updated: 2026-12-03.
+Last updated: 2026-12-10.
 
 This is an English translation. The [Japanese version](./privacy.md) governs; if the two differ, the Japanese version applies.
 
@@ -3511,7 +3511,7 @@ This is an English translation. The [Japanese version](./privacy.md) governs; if
 
 The operator of Nusquama, an individual.
 The operator handles personal data in line with Japan's Act on the Protection of Personal Information.
-The operator's name and address are given without delay to the person who asks for them, at a contact that person has made public on their own GitHub profile.
+The operator's name and address are given without delay to a person whose personal data Nusquama holds, on their request, at a contact that person has made public on their own GitHub profile.
 To ask, choose 「非公開の連絡を求める」 ("Ask for a private contact") as the kind in the [Requests](./requests.en.md) form.
 A person with no such contact can receive them by making a contact public on their own GitHub profile for a while. The name and address are not written in the issue ([Requests](./requests.en.md), "Requests that cannot be made in public").
 
@@ -5133,13 +5133,13 @@ Source: https://nusquama.vercel.app/founding.en.html
 
 # Founding Declaration, Basic Law and Ten Precepts
 
-Last updated: 2026-12-04.
+Last updated: 2026-12-10.
 
 This is an English translation of three parts of the top page. The [Japanese version](./README.md) governs; if the two differ, the Japanese version applies.
 
 Because Nusquama is run by one individual, its barriers to participation are set extremely high. The conditions for each way of taking part are in [Institutions](./INSTITUTIONS.en.md), "Barriers to participation".
 
-Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations; having an article there does not mean recognition or registration.
+Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations and invented countries. Nusquama is not a state, and having an article there does not mean recognition or registration.
 
 ## The founding declaration
 

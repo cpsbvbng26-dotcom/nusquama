@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated: 2026-12-03.
+Last updated: 2026-12-10.
 
 This is an English translation. The [Japanese version](./privacy.md) governs; if the two differ, the Japanese version applies.
 
@@ -8,7 +8,7 @@ This is an English translation. The [Japanese version](./privacy.md) governs; if
 
 The operator of Nusquama, an individual.
 The operator handles personal data in line with Japan's Act on the Protection of Personal Information.
-The operator's name and address are given without delay to the person who asks for them, at a contact that person has made public on their own GitHub profile.
+The operator's name and address are given without delay to a person whose personal data Nusquama holds, on their request, at a contact that person has made public on their own GitHub profile.
 To ask, choose 「非公開の連絡を求める」 ("Ask for a private contact") as the kind in the [Requests](./requests.en.md) form.
 A person with no such contact can receive them by making a contact public on their own GitHub profile for a while. The name and address are not written in the issue ([Requests](./requests.en.md), "Requests that cannot be made in public").
 
