@@ -20,9 +20,9 @@
 
 English: Because Nusquama is run by one individual, its barriers to participation are set extremely high. The conditions for each way of taking part are in [Institutions](INSTITUTIONS.en.md), "Barriers to participation".
 
-MicroWiki（日本語版）に、ヌスクァマの記事があります：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。MicroWiki は自称国家の記事を集める wiki で、記事があることは承認や登録を意味しません。
+MicroWiki（日本語版）に、ヌスクァマの記事があります：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。MicroWiki は、自称国家や創作の国の記事を集める wiki です。ヌスクァマは国家ではなく、記事があることは承認や登録を意味しません。
 
-English: Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations; having an article there does not mean recognition or registration.
+English: Nusquama has an article on MicroWiki (Japanese edition): [Nusquama](https://jp.micronations.wiki/wiki/Nusquama). MicroWiki is a wiki of articles on self-declared nations and invented countries. Nusquama is not a state, and having an article there does not mean recognition or registration.
 
 ![ヌスクァマの国章（創作）](assets/emblem.svg)
 
@@ -272,7 +272,7 @@ Internet Archive に、頁の写しを頼みます（`tools/wayback.js`）。頼
 
 ## ほかの場所
 
-- MicroWiki（日本語版）：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。2026-11-08（日本時間）に、王が自ら書いた記事です。記事の名は、のちにほかの編集者が「ヌスクァマ」から「Nusquama」に移しました。もとの名の所在は、この記事へ転送されます。MicroWiki は自称国家の記事を集める wiki で、記事があることは承認や登録を意味しません。
+- MicroWiki（日本語版）：[Nusquama](https://jp.micronations.wiki/wiki/Nusquama)。2026-11-08（日本時間）に、王が自ら書いた記事です。記事の名は、のちにほかの編集者が「ヌスクァマ」から「Nusquama」に移しました。もとの名の所在は、この記事へ転送されます。MicroWiki は、自称国家や創作の国の記事を集める wiki です。ヌスクァマは国家ではなく、記事があることは承認や登録を意味しません。
 
 ---
 
