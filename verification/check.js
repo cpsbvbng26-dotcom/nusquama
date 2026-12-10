@@ -1479,8 +1479,8 @@ console.log('\n55. 規程の分かりにくい文の言い直し（王の正誤�
   ok('交流の規程は相手の国を相手が作ったものとして尊重し、その主張を認めも否みもしない。運営者の氏名と住所は、求めた人がプロフィールに公開した連絡先へ知らせ、連絡先がなければ非公開の道はないと書き、求め方は求めの頁の手順による（日本語と英語）',
     xj.includes('- 相手の国は、相手が自ら作ったものとして尊重します。その国の主張を、ヌスクァマは認めも否みもしません。')
     && xe.includes("- The other party's country is respected as the other party's own creation. Nusquama neither accepts nor denies that country's claims.")
-    && pj.includes('運営者の氏名と住所は、求めた人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。\n求めるときは、[削除・訂正・辞退の求め](./requests.md)の様式の種類で「非公開の連絡を求める」を選びます。\nそうした連絡先がない人も、連絡先を自分のプロフィールに一時的に公開すれば、そこで受け取れます。')
-    && pe.includes("The operator's name and address are given without delay to the person who asks for them, at a contact that person has made public on their own GitHub profile.")
+    && pj.includes('運営者の氏名と住所は、ヌスクァマが個人データを持つ本人から求めがあれば、その人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。\n求めるときは、[削除・訂正・辞退の求め](./requests.md)の様式の種類で「非公開の連絡を求める」を選びます。\nそうした連絡先がない人も、連絡先を自分のプロフィールに一時的に公開すれば、そこで受け取れます。')
+    && pe.includes("The operator's name and address are given without delay to a person whose personal data Nusquama holds, on their request, at a contact that person has made public on their own GitHub profile.")
     && pe.includes('A person with no such contact can receive them by making a contact public on their own GitHub profile for a while.')
     && read('policies/requests.md').includes('様式の種類で「非公開の連絡を求める」を選び') && read('.github/ISSUE_TEMPLATE/request.yml').includes('        - 非公開の連絡を求める\n'));
 }
@@ -2308,7 +2308,7 @@ console.log('\n67. 非公開の連絡の約束を、ある道に合わせる（2
    * 固定した文の語が変わったので、規程の側の期待値だけを動かす。SECURITY.md の文は変わらない。 */
   const PVR_REQ_JA = 'この窓口が使えるのは、このリポジトリでこの機能が有効になってからです。2026-11-15 に GitHub の API で確かめたとき、有効になっていませんでした。';
   const PVR_REQ_EN = 'The route can be used only once the feature is enabled for this repository. When checked through the GitHub API on 2026-11-15, it was not enabled.';
-  const NAME_JA = '運営者の氏名と住所は、求めた人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。';
+  const NAME_JA = '運営者の氏名と住所は、ヌスクァマが個人データを持つ本人から求めがあれば、その人が自分の GitHub のプロフィールに公開している連絡先へ、遅滞なく知らせます。';
   const KINDS67 = ['誤り', '根拠不足', '漏れ', '表現', '問題なし'];
   const T67 = JSON.parse(read('verification/statutes-texts.json'));
   const S67 = JSON.parse(read('verification/statutes.json'));
