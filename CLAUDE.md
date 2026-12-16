@@ -65,3 +65,10 @@ node verification/check_layout.js   # 要 playwright と Chromium
 サイトは Vercel の `nusquama` プロジェクトが `site/` を根にして配る。
 IndexNow の鍵のファイル `site/<鍵>.txt` も生成物で、`build.js` の `INDEXNOW_KEY` から作る（中身は鍵そのもの。秘密ではない）。`site/sitemap.xml` が変わった main への push のあと、`.github/workflows/indexnow.yml` が `tools/indexnow.js` で変わった頁を送る（`node tools/indexnow.js --dry-run` で送らずに見る）。形は検査 97 が見る。Google は IndexNow を読まず、サイトマップを読む。
 Internet Archive の写しは、手で起こす `.github/workflows/wayback.yml` が `tools/wayback.js` で頼む（offset と limit で分ける）。頼むのは `tools/wayback.json` の read（全文を読んで確かめた頁と見える文の SHA-256）にあり、外す名と名簿の騎士の名を持たない頁だけ。写しは消せないので、読まずに read に足さない。頁の文が変われば頼まなくなるので、読み直してから値を改める。形は検査 98 が見る。
+
+## 法務の書き方（2026-12-16）
+
+**法に触れないことは、書く理由にならない。** 法務の点検（適法性・権利・個人情報・名の扱い）では、違法かどうかで止めない。
+書く必要の無い第三者の名（団体・流派・会社・個人）と、運営者の経歴の細目（学校・稽古した武術・勤め先）は、法に触れなくても省く。迷ったら書かない。
+各リポジトリの「書かない」の決めは、サイトの頁だけでなく、外に出す稿・本・登録の記述・README・PR にも掛かる。
+2026-12-16 に、創作武術のサイトの Zenodo の稿が、運営者が稽古した武術の団体の名を経歴として書いた。違法ではなかったが、利用者は本来は省くべきだったと言い、すべての法務に掛けるよう求めた。同じ日に、利用者がその稿のファイルを差し替えて名を外した。
